@@ -45,7 +45,7 @@ const INITIATIVES = [
   {
     icon: GraduationCap,
     title: "Shiksha Sewa",
-    tagline: "Har Ghar Shiksha — Young Mind Movement",
+    tagline: "Har Ghar Shiksha, Young Mind Movement",
     achieved: 300000,
     goal: 1000000,
     donateUrl: RAZORPAY_DONATION_LINK,
@@ -63,7 +63,7 @@ const INITIATIVES = [
   {
     icon: UtensilsCrossed,
     title: "Annapurna Sewa",
-    tagline: "Nourishing Communities — Food for All",
+    tagline: "Nourishing Communities, Food for All",
     achieved: 350000,
     goal: 1000000,
     donateUrl: RAZORPAY_DONATION_LINK,
@@ -88,7 +88,7 @@ const INITIATIVES = [
     knowMoreSlug: "nirman-sewa",
     image: "/images/nirman-sewa/vrindavan-ashram-building.webp",
     imagePosition: "center center",
-    desc: "Building and maintaining sacred spaces like Sakshi Dhaam (Ghaziabad & Vrindavan) where thousands come to meditate, heal, and experience spiritual awakening.",
+    desc: "Building and maintaining sacred spaces like Sakshi Dham (Ghaziabad & Vrindavan) where thousands come to meditate, heal, and experience spiritual awakening.",
     bulletPoints: [
       "Developing state-of-the-art Dhyan Kendras & retreat halls",
       "Free stay and accommodation for serious spiritual seekers",
@@ -120,7 +120,7 @@ const IMPACT_STATS = [
   { value: "10,000+", label: "Children Educated", desc: "Through Har Ghar Shiksha" },
   { value: "500,000+", label: "Meals Served", desc: "Via Annapurna Sewa" },
   { value: "120+", label: "Free Dhyan Camps", desc: "Across India & Abroad" },
-  { value: "2 Dhaams", label: "Sakshi Dhaam Centers", desc: "Ghaziabad & Vrindavan" },
+  { value: "2 Dhams", label: "Sakshi Dham Centers", desc: "Ghaziabad & Vrindavan" },
 ];
 
 const GALLERY = [
@@ -142,7 +142,7 @@ const GALLERY = [
   },
   {
     url: "/images/initiatives/gallery-gathering.png",
-    caption: "Sakshi Dhaam Spiritual Gathering",
+    caption: "Sakshi Dham Spiritual Gathering",
   },
 ];
 
@@ -249,7 +249,7 @@ export default function Page() {
           <p className="text-[#634E50] text-sm sm:text-base leading-relaxed max-w-3xl mx-auto font-medium">
             Sakshi Shree walks this path selflessly for all. The teachings, the energy, and the spiritual awakening
             reach seekers everywhere through tireless sewa. Your support and seva ensure that this divine mission
-            reaches every home — spreading peace, health, and enlightenment.
+            reaches every home, spreading peace, health, and enlightenment.
           </p>
         </div>
       </section>

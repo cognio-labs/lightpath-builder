@@ -30,7 +30,7 @@ export function DonationForm({
   const [error, setError] = useState("");
   const [status, setStatus] = useState<"idle" | "loading" | "success">("idle");
   const amount = selected === "custom" ? Number(customAmount) : selected;
-  const formattedAmount = Number.isFinite(amount) && amount > 0 ? amount.toLocaleString("en-IN") : "—";
+  const formattedAmount = Number.isFinite(amount) && amount > 0 ? amount.toLocaleString("en-IN") : "-";
 
   const choosePreset = (value: number) => {
     setSelected(value);

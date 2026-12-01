@@ -306,7 +306,7 @@ export default function InspirationalQuotesSection() {
   };
 
   return (
-    <section className="iq-editorial-section" aria-label="Words of Wisdom — Inspirational Quotes">
+    <section className="iq-editorial-section" aria-label="Words of Wisdom, Inspirational Quotes">
       <style>{`
         /* ── Typography & Global Styles ── */
         .iq-editorial-section {
@@ -964,7 +964,7 @@ export default function InspirationalQuotesSection() {
                   <div className="iq-portrait-frame-1">
                     <img
                       src={item.portrait}
-                      alt="Sakshi Shree — Inner Wisdom portrait"
+                      alt="Sakshi Shree, Inner Wisdom portrait"
                       width={280}
                       height={360}
                       className="iq-portrait-img w-full h-full"
@@ -981,7 +981,7 @@ export default function InspirationalQuotesSection() {
                     <div className="iq-medallion-circle">
                       <img
                         src={item.portrait}
-                        alt="Sakshi Shree — Intelligent Living portrait"
+                        alt="Sakshi Shree, Intelligent Living portrait"
                         width={180}
                         height={180}
                         className="iq-portrait-img w-full h-full"
@@ -1033,7 +1033,7 @@ export default function InspirationalQuotesSection() {
                     <div className="iq-portrait-stamp">
                       <img
                         src={item.portrait}
-                        alt="Sakshi Shree — Learn from Mistakes portrait"
+                        alt="Sakshi Shree, Learn from Mistakes portrait"
                         width={150}
                         height={180}
                         className="iq-portrait-img w-full h-full"
@@ -1051,7 +1051,7 @@ export default function InspirationalQuotesSection() {
                     <div className="iq-botanical-portrait">
                       <img
                         src={item.portrait}
-                        alt="Sakshi Shree — Become Your Best Self portrait"
+                        alt="Sakshi Shree, Become Your Best Self portrait"
                         width={160}
                         height={208}
                         className="iq-portrait-img w-full h-full"
@@ -1094,7 +1094,7 @@ export default function InspirationalQuotesSection() {
                   <div className="iq-cinematic-banner">
                     <img
                       src={item.portrait}
-                      alt="Sakshi Shree — Master Your Mind cinematic profile"
+                      alt="Sakshi Shree, Master Your Mind cinematic profile"
                       width={500}
                       height={280}
                       className="iq-portrait-img w-full h-full"
@@ -1115,7 +1115,7 @@ export default function InspirationalQuotesSection() {
                     <div className="iq-midnight-portrait">
                       <img
                         src={item.portrait}
-                        alt="Sakshi Shree — The Power of Inspiration portrait"
+                        alt="Sakshi Shree, The Power of Inspiration portrait"
                         width={172}
                         height={212}
                         className="iq-portrait-img w-full h-full"
@@ -1160,7 +1160,7 @@ export default function InspirationalQuotesSection() {
                     <div className="iq-olive-portrait">
                       <img
                         src={item.portrait}
-                        alt="Sakshi Shree — Learn from Others portrait"
+                        alt="Sakshi Shree, Learn from Others portrait"
                         width={164}
                         height={200}
                         className="iq-portrait-img w-full h-full"
@@ -1204,7 +1204,7 @@ export default function InspirationalQuotesSection() {
                     <div className="iq-rose-portrait">
                       <img
                         src={item.portrait}
-                        alt="Sakshi Shree — Positive Mindset portrait"
+                        alt="Sakshi Shree, Positive Mindset portrait"
                         width={172}
                         height={172}
                         className="iq-portrait-img w-full h-full"
@@ -1248,7 +1248,7 @@ export default function InspirationalQuotesSection() {
                     <div className="iq-arched-portrait">
                       <img
                         src={item.portrait}
-                        alt="Sakshi Shree — Continuous Growth portrait"
+                        alt="Sakshi Shree, Continuous Growth portrait"
                         width={168}
                         height={220}
                         className="iq-portrait-img w-full h-full"
@@ -1398,7 +1398,7 @@ export default function InspirationalQuotesSection() {
               <div className="iq-modal-portrait-wrap">
                 <img
                   src={INSPIRATIONAL_QUOTES[activeModalIndex].portrait}
-                  alt={`Sakshi Shree — ${INSPIRATIONAL_QUOTES[activeModalIndex].label}`}
+                  alt={`Sakshi Shree, ${INSPIRATIONAL_QUOTES[activeModalIndex].label}`}
                   width={280}
                   height={280}
                   className="w-full h-full object-cover"

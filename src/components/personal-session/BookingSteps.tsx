@@ -36,7 +36,7 @@ export default function BookingSteps() {
                     rel="noopener noreferrer"
                     className="mt-3 flex items-center justify-center gap-1 text-[12px] font-semibold text-gold-600 underline decoration-gold-300 underline-offset-4 hover:text-ink-900"
                   >
-                    Contribute {donation.amount} →
+                    Continue with {donation.amount} →
                   </a>
                 )}
               </li>

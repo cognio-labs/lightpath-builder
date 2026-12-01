@@ -108,6 +108,9 @@ export default function SewaLanding({ initiative }: { initiative: keyof typeof s
         <p className={styles.intro}>{data.intro}</p>
         <a className={styles.goldButton} href="#contribution">Donate Now</a>
       </div>
+      <div className={styles.heroMobileMedia}>
+        <Image src={`${assets}/hero.webp`} alt={data.name} width={1600} height={960} priority sizes="100vw" />
+      </div>
     </section>
 
     <div className={styles.pillars}>{data.pillars.map(pillar => <span key={pillar}>{pillar}</span>)}</div>

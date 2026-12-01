@@ -293,6 +293,8 @@ const nextConfig: NextConfig = {
       // ─────────────────────────────────────────────
       { source: "/design-your-destiny-2", destination: "/design-your-destiny", permanent: true },
       { source: "/design-your-destiny-2/", destination: "/design-your-destiny", permanent: true },
+      { source: "/design-yourdestiny-2", destination: "/design-your-destiny", permanent: true },
+      { source: "/design-yourdestiny-2/", destination: "/design-your-destiny", permanent: true },
       { source: "/designyourdestiny", destination: "/design-your-destiny", permanent: true },
       { source: "/designyourdestiny/", destination: "/design-your-destiny", permanent: true },
       { source: "/design-your-destiny-event-landing-page", destination: "/design-your-destiny", permanent: true },

@@ -55,7 +55,7 @@ export default function Page() {
 
               <div style={{ display: "flex", flexDirection: "column", gap: "12px", color: "rgba(255,255,255,0.75)", fontSize: "0.875rem", marginBottom: "32px" }}>
                 <div style={{ display: "flex", gap: "10px" }}><Calendar size={15} style={{ color: G, flexShrink: 0, marginTop: "1px" }} /><span>14th December, 2025 at 10:00 AM</span></div>
-                <div style={{ display: "flex", gap: "10px" }}><MapPin size={15} style={{ color: G, flexShrink: 0, marginTop: "1px" }} /><span>Siddha Sudarshan Sakshi Dham 9, Avanthika Rd, Chiranjiv Vihar, Shastri Nagar, Ghaziabad, UP 201002</span></div>
+                <div style={{ display: "flex", gap: "10px" }}><MapPin size={15} style={{ color: G, flexShrink: 0, marginTop: "1px" }} /><span>Siddha Sudarshan Sakshi Dham, 8, Avantika Rd, Chiranjiv Vihar, Shastri Nagar, Ghaziabad, UP 201002</span></div>
                 <div style={{ display: "flex", gap: "10px", alignItems: "center" }}><Gift size={15} style={{ color: G, flexShrink: 0 }} /><span style={{ color: "#4ADE80", fontWeight: 700 }}>FREE Entry (Registration Mandatory)</span></div>
               </div>
 
@@ -148,7 +148,7 @@ export default function Page() {
                 <div style={{ display: "flex", flexDirection: "column", gap: "16px" }}>
                   {[
                     { icon: "📅", label: "Date & Time", val: "14th December, 2025 | 10:00 AM" },
-                    { icon: "📍", label: "Location", val: "Siddha Sudarshan Sakshi Dham 9, Avanthika Rd, Chiranjiv Vihar, Shastri Nagar, Ghaziabad, UP 201002" },
+                    { icon: "📍", label: "Location", val: "Siddha Sudarshan Sakshi Dham, 8, Avantika Rd, Chiranjiv Vihar, Shastri Nagar, Ghaziabad, UP 201002" },
                     { icon: "🎫", label: "Entry Fee", val: "Free (Registration Mandatory)" },
                   ].map((d, i) => (
                     <div key={i} style={{ display: "flex", gap: "14px" }}>

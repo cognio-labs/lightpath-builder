@@ -1,8 +1,7 @@
 import Link from "next/link";
 import { ArrowRight } from "lucide-react";
-import { TestimonialMarquee } from "@/components/marquee";
 import { YouTubeThumb } from "@/components/YouTubeEmbed";
-import { MARQUEE_TESTIMONIALS, TESTIMONIAL_VIDEOS } from "@/data/content";
+import { TESTIMONIAL_VIDEOS } from "@/data/content";
 import { SectionHeading } from "./ui";
 
 /**
@@ -31,10 +30,6 @@ export default function Testimonials() {
         <SectionHeading className="mb-10 text-center text-[1.5rem] sm:text-[1.9rem]">
           What People Say After Their <span className="sd-gold-text">Personal Session</span>
         </SectionHeading>
-
-        <div className="mb-14">
-          <TestimonialMarquee testimonials={MARQUEE_TESTIMONIALS} />
-        </div>
 
         <div className="mb-10 grid grid-cols-1 gap-6 sm:grid-cols-2 md:gap-8 lg:grid-cols-3">
           {TESTIMONIAL_VIDEOS.slice(0, 6).map((v) => (

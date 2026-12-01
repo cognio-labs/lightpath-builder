@@ -154,7 +154,7 @@ export default function Page() {
                 : Overcoming Addiction
               </h1>
               <p style={{ fontSize: "1.05rem", color: "#4B5563", lineHeight: 1.8, maxWidth: "620px", marginBottom: "32px" }}>
-                Addiction can happen for many reasons — often as a way to cope with difficult emotions. With compassion, understanding, and under Sakshi Shree&apos;s guidance, we offer a helping hand. Break free from the grip of addiction and reclaim control of your life.
+                Addiction can happen for many reasons, often as a way to cope with difficult emotions. With compassion, understanding, and under Sakshi Shree&apos;s guidance, we offer a helping hand. Break free from the grip of addiction and reclaim control of your life.
               </p>
               <div style={{ display: "flex", flexWrap: "wrap", gap: "14px" }}>
                 <Link
@@ -385,7 +385,7 @@ export default function Page() {
           {
             question: "How does Sakshi Sadhna support addiction recovery?",
             answer:
-              "Spiritual practice elevates bio-energy, reduces the mental craving loop, and restores a sense of inner fulfilment — naturally reducing the pull towards external substances or behaviours. Daily breathwork and Sakshi Bhav create a powerful inner anchor.",
+              "Spiritual practice elevates bio-energy, reduces the mental craving loop, and restores a sense of inner fulfilment, naturally reducing the pull towards external substances or behaviours. Daily breathwork and Sakshi Bhav create a powerful inner anchor.",
           },
           {
             question: "Can I practice these techniques alongside a formal treatment programme?",

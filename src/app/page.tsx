@@ -3,7 +3,10 @@ import Image from "next/image";
 
 import * as React from "react";
 import { SectionHeading } from "@/components/PageHero";
-import { NewsCarouselArrow } from "@/components/NewsCarouselArrow";
+import { NewsCarouselSection } from "@/components/NewsCarouselSection";
+import { LeadersSection } from "@/components/LeadersSection";
+import { InitiativesSection } from "@/components/InitiativesSection";
+import { ZoomableImageButton } from "@/components/ZoomableImageButton";
 import { getAllPostSummaries } from "@/lib/blog.server";
 import { YouTubeThumb } from "@/components/YouTubeEmbed";
 import { Counter } from "@/lib/useCounter";
@@ -14,17 +17,14 @@ import GlareHover from "@/components/ui/GlareHover";
 import SolutionsCarousel from "@/components/SolutionsCarousel";
 import ExclusiveContentCard from "@/components/ExclusiveContentCard";
 import MarqueeTestimonials from "@/components/ui/marquee-card";
-import { TestimonialMarquee } from "@/components/marquee";
 import {
   COURSES,
   EVENTS,
   TESTIMONIALS,
   TESTIMONIAL_VIDEOS,
-  MARQUEE_TESTIMONIALS,
   SOCIALS,
-  LEADERS,
 } from "@/data/content";
-import { ArrowRight, Calendar, MapPin, Clock, Heart, BookOpen, Building2, Sparkles, Users, User, Mail, MessageCircle, CheckCircle2 } from "lucide-react";
+import { ArrowRight, Calendar, MapPin, Clock, Heart, BookOpen, Users, User, Mail, MessageCircle, CheckCircle2 } from "lucide-react";
 import { Facebook, Youtube, Instagram, Linkedin } from "@/components/SocialIcons";
 
 
@@ -479,7 +479,7 @@ export default async function Page() {
               </p>
               <div className="pt-3">
                 <Link
-                  href="/about-movement"
+                  href="/about-sakshi-shree"
                   className="inline-flex items-center gap-2 font-bold text-sm text-[#4E1321] hover:text-[#B8860B] transition-colors"
                 >
                   Know Sakshi Shree <ArrowRight size={16} />
@@ -535,17 +535,29 @@ export default async function Page() {
                 className="group flex flex-col rounded-[2rem] p-5 sm:p-6 lg:p-7 bg-white border border-amber-200/80 shadow-[0_12px_30px_rgba(66,38,22,0.08)] hover:shadow-[0_20px_45px_rgba(66,38,22,0.15)] transition-all duration-300 hover:-translate-y-2 text-center w-full"
               >
                 {/* Landscape Image Container with clean breathing space */}
-                <div className="relative w-full aspect-[16/10] sm:aspect-[16/9] overflow-hidden rounded-2xl bg-amber-50 mb-5 sm:mb-6 border border-amber-200/60 shadow-xs">
-                  <Image
-                    src={p.image}
-                    alt={p.alt}
-                    fill
-                    quality={85}
+                <ZoomableImageButton
+                  item={{
+                    src: p.image,
+                    alt: p.alt,
+                    title: p.title,
+                    subtitle: p.desc,
+                    width: 1600,
+                    height: 1200,
+                  }}
+                  className="w-full rounded-2xl mb-5 sm:mb-6"
+                >
+                  <div className="relative w-full aspect-[16/10] sm:aspect-[16/9] overflow-hidden rounded-2xl bg-amber-50 border border-amber-200/60 shadow-xs">
+                    <Image
+                      src={p.image}
+                      alt={p.alt}
+                      fill
+                      quality={85}
 
-                    sizes="(max-width: 640px) calc(100vw - 32px), (max-width: 1024px) 46vw, 31vw"
-                    className="h-full w-full object-cover object-center transition-transform duration-500 group-hover:scale-105"
-                  />
-                </div>
+                      sizes="(max-width: 640px) calc(100vw - 32px), (max-width: 1024px) 46vw, 31vw"
+                      className="h-full w-full object-cover object-center transition-transform duration-500 group-hover:scale-105"
+                    />
+                  </div>
+                </ZoomableImageButton>
                 <div className="flex flex-1 flex-col justify-between px-2 pb-2">
                   <div>
                     <h3 className="font-serif text-2xl sm:text-3xl font-bold text-[#521623] mb-2.5">
@@ -587,22 +599,34 @@ export default async function Page() {
             {/* Left Image Column with Sadguru Sakshi Shree Photo */}
             <div className="lg:col-span-5 flex justify-center items-end relative">
               {/* Backplate Decorative Arch Frame */}
-              <div className="relative w-full max-w-[440px] sm:max-w-[480px] lg:max-w-[520px] aspect-[4/4.3] rounded-[3.5rem] bg-gradient-to-b from-amber-100/90 via-white/90 to-amber-50/80 border border-amber-300/60 shadow-[0_25px_60px_rgba(82,22,35,0.12)] flex justify-center items-end group pt-6 sm:pt-8 pb-0 px-4 overflow-hidden">
-                <div
-                  className="absolute inset-x-4 top-4 bottom-0 rounded-t-[3rem] pointer-events-none opacity-40"
-                  style={{ background: "radial-gradient(circle at 50% 30%, rgba(212,175,55,0.35), transparent 70%)" }}
-                />
-                <Image
-                  src="/images/sakshi-hero-xZkLLJeV.png"
-                  alt="Sadguru Sakshi Shree - Words of Divine Wisdom"
-                  width={611}
-                  height={720}
-                  quality={85}
+              <ZoomableImageButton
+                item={{
+                  src: "/images/sakshi-hero-xZkLLJeV.png",
+                  alt: "Sadguru Sakshi Shree - Words of Divine Wisdom",
+                  title: "Sakshi Shree",
+                  subtitle: "Words of Divine Wisdom",
+                  width: 611,
+                  height: 720,
+                }}
+                className="w-full max-w-[440px] sm:max-w-[480px] lg:max-w-[520px] rounded-[3.5rem]"
+              >
+                <div className="relative w-full aspect-[4/4.3] rounded-[3.5rem] bg-gradient-to-b from-amber-100/90 via-white/90 to-amber-50/80 border border-amber-300/60 shadow-[0_25px_60px_rgba(82,22,35,0.12)] flex justify-center items-end group pt-6 sm:pt-8 pb-0 px-4 overflow-hidden">
+                  <div
+                    className="absolute inset-x-4 top-4 bottom-0 rounded-t-[3rem] pointer-events-none opacity-40"
+                    style={{ background: "radial-gradient(circle at 50% 30%, rgba(212,175,55,0.35), transparent 70%)" }}
+                  />
+                  <Image
+                    src="/images/sakshi-hero-xZkLLJeV.png"
+                    alt="Sadguru Sakshi Shree - Words of Divine Wisdom"
+                    width={611}
+                    height={720}
+                    quality={85}
 
-                  sizes="(max-width: 1024px) calc(100vw - 48px), 480px"
-                  className="relative z-10 w-full h-full max-h-[95%] object-contain object-bottom origin-bottom transition-transform duration-700 group-hover:scale-[1.03] drop-shadow-sm"
-                />
-              </div>
+                    sizes="(max-width: 1024px) calc(100vw - 48px), 480px"
+                    className="relative z-10 w-full h-full max-h-[95%] object-contain object-bottom origin-bottom transition-transform duration-700 group-hover:scale-[1.03] drop-shadow-sm"
+                  />
+                </div>
+              </ZoomableImageButton>
             </div>
 
             {/* Right Quote & Content Column */}
@@ -660,84 +684,10 @@ export default async function Page() {
           />
 
           {/* Leaders Cards */}
-          <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-6">
-            {LEADERS.map((l) => (
-              <div key={l.name} className="card-premium rounded-2xl overflow-hidden group">
-                <div className="aspect-[4/3] overflow-hidden">
-                  <LensImage src={l.image} alt={l.name} />
-                </div>
-                <div className="p-5 border-t" style={{ borderColor: "rgba(212,175,55,0.2)" }}>
-                  <h3 className="font-display font-bold text-gray-900 text-sm leading-tight mb-1">
-                    {l.name}
-                  </h3>
-                  <p className="text-xs text-gray-500">{l.title}</p>
-                </div>
-              </div>
-            ))}
-          </div>
+          <LeadersSection />
 
           {/* Newspaper Media Cards – Horizontal Carousel */}
-          <div className="pt-6 border-t border-amber-200/50">
-            <div className="relative">
-              <NewsCarouselArrow direction="left" />
-
-              {/* Scrollable Cards Row */}
-              <div
-                id="news-carousel"
-                className="flex gap-4 overflow-x-auto scroll-smooth pb-2 px-1"
-                style={{ scrollbarWidth: "none", msOverflowStyle: "none" }}
-              >
-                {[
-                  {
-                    outlet: "Page 3 News",
-                    date: "July 10, 2024",
-                    image: "/images/media/page3-news.webp",
-                  },
-                  {
-                    outlet: "Dainik Bhaskar",
-                    date: "July 23, 2024",
-                    image: "/images/media/dainik-bhaskar-guru-purnima.webp",
-                  },
-                  {
-                    outlet: "Dainik Bhaskar",
-                    date: "December 13, 2021",
-                    image: "/images/media/dainik-bhaskar-shiksha-seva.webp",
-                  },
-                  {
-                    outlet: "Science Divine",
-                    date: "July 13, 2024",
-                    image: "/images/media/news-meditation-workshop.webp",
-                  },
-                  {
-                    outlet: "Science Divine",
-                    date: "July 26, 2024",
-                    image: "/images/media/news-guru-purnima-event.webp",
-                  },
-                ].map((news, idx) => (
-                  <div
-                    key={idx}
-                    className="card-premium rounded-2xl overflow-hidden bg-white border border-amber-200/80 shadow-sm hover:shadow-lg transition-all duration-300 group flex-none"
-                    style={{ width: "calc(25% - 18px)", minWidth: "220px" }}
-                  >
-                    {/* Image — same aspect-[4/3] as leader cards */}
-                    <div className="aspect-[4/3] bg-[#FAF7F2] relative overflow-hidden flex items-center justify-center p-2">
-                      <Image
-                        src={news.image}
-                        alt={news.outlet}
-                        fill
-                        quality={85}
-
-                        sizes="(max-width: 640px) calc(100vw - 48px), (max-width: 1024px) 46vw, 23vw"
-                        className="w-full h-full object-contain rounded-lg transition-transform duration-500 group-hover:scale-105"
-                      />
-                    </div>
-                  </div>
-                ))}
-              </div>
-
-              <NewsCarouselArrow direction="right" />
-            </div>
-          </div>
+          <NewsCarouselSection />
         </div>
       </section>
 
@@ -785,9 +735,6 @@ export default async function Page() {
                       <div>
                         <span className="font-display text-xl font-bold" style={{ color: "#D4AF37" }}>
                           ₹{c.price}
-                        </span>
-                        <span className="text-xs text-gray-400 line-through ml-2">
-                          ₹{c.originalPrice.toLocaleString()}
                         </span>
                       </div>
                       <ArrowRight
@@ -878,12 +825,6 @@ export default async function Page() {
 
 
           {/* ── Premium Infinite Testimonials Marquee ── */}
-          <div className="mb-14">
-            <TestimonialMarquee
-              testimonials={MARQUEE_TESTIMONIALS}
-            />
-          </div>
-
           {/* Video testimonials */}
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 md:gap-8 mb-10">
             {TESTIMONIAL_VIDEOS.slice(0, 6).map((v) => (
@@ -913,146 +854,11 @@ export default async function Page() {
               center
               eyebrow="Science Divine Foundation"
               title="Our Initiatives"
-              subtitle="Enriching Lives Through Compassionate Initiatives — Empowering Education, Nourishing Communities, Ashram Sanctuaries, and Conscious Living."
+              subtitle="Enriching Lives Through Compassionate Initiatives, Empowering Education, Nourishing Communities, Ashram Sanctuaries, and Conscious Living."
             />
           </div>
 
-          <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-5 sm:gap-6 mt-6 md:mt-8">
-            {/* Shiksha Sewa */}
-            <div className="card-premium rounded-2xl overflow-hidden flex flex-col">
-              <div className="aspect-[16/10] overflow-hidden">
-                <LensImage
-                  src="/images/initiatives/shiksha-sewa-study.jpg"
-                  alt="Shiksha Sewa - Free Education for Underprivileged Children"
-                />
-              </div>
-              <div className="p-6 flex flex-col flex-1">
-                <div className="flex items-center gap-2 mb-3">
-                  <div
-                    className="w-8 h-8 rounded-lg grid place-items-center"
-                    style={{ background: "rgba(212,175,55,0.15)" }}
-                  >
-                    <BookOpen size={16} className="text-amber-600" />
-                  </div>
-                  <h3 className="font-display font-bold text-gray-900">Shiksha Sewa</h3>
-                </div>
-                <p className="text-xs text-amber-700 uppercase tracking-wider font-semibold mb-2">
-                  Har Ghar Shiksha, Har Ghar Dhyan
-                </p>
-                <p className="text-sm text-gray-600 leading-relaxed mb-5 flex-1">
-                  Science Divine provides free schooling for underprivileged children, aiming to
-                  shape brighter futures and break the cycle of poverty through quality education.
-                </p>
-                <Link
-                  href="/shiksha-sewa"
-                  className="btn-gold rounded-full px-5 py-2.5 text-sm font-semibold flex items-center justify-center text-center w-full mt-auto"
-                >
-                  Donate Now
-                </Link>
-              </div>
-            </div>
-
-            {/* Annapurna Sewa */}
-            <div className="card-premium rounded-2xl overflow-hidden flex flex-col">
-              <div className="aspect-[16/10] overflow-hidden">
-                <LensImage
-                  src="/images/initiatives/annapurna-sewa-serving.jpg"
-                  alt="Annapurna Sewa - Free Meals for the Needy"
-                />
-              </div>
-              <div className="p-6 flex flex-col flex-1">
-                <div className="flex items-center gap-2 mb-3">
-                  <div
-                    className="w-8 h-8 rounded-lg grid place-items-center"
-                    style={{ background: "rgba(212,175,55,0.15)" }}
-                  >
-                    <Heart size={16} className="text-amber-600" />
-                  </div>
-                  <h3 className="font-display font-bold text-gray-900">Annapurna Sewa</h3>
-                </div>
-                <p className="text-xs text-amber-700 uppercase tracking-wider font-semibold mb-2">
-                  Feeding hearts, one meal at a time
-                </p>
-                <p className="text-sm text-gray-600 leading-relaxed mb-5 flex-1">
-                  Annapurna Bhog initiative offers free meals to ensure no one goes hungry,
-                  fostering unity and compassion within communities.
-                </p>
-                <Link
-                  href="/annapurna-sewa"
-                  className="btn-gold rounded-full px-5 py-2.5 text-sm font-semibold flex items-center justify-center text-center w-full mt-auto"
-                >
-                  Donate Now
-                </Link>
-              </div>
-            </div>
-
-            {/* Nirman Sewa */}
-            <div className="card-premium rounded-2xl overflow-hidden flex flex-col">
-              <div className="aspect-[16/10] overflow-hidden">
-                <LensImage
-                  src="/images/nirman-sewa/vrindavan-ashram-building.webp"
-                  alt="Nirman Sewa - Spiritual Retreat & Meditation Ashrams"
-                />
-              </div>
-              <div className="p-6 flex flex-col flex-1">
-                <div className="flex items-center gap-2 mb-3">
-                  <div
-                    className="w-8 h-8 rounded-lg grid place-items-center"
-                    style={{ background: "rgba(212,175,55,0.15)" }}
-                  >
-                    <Building2 size={16} className="text-amber-600" />
-                  </div>
-                  <h3 className="font-display font-bold text-gray-900">Nirman Sewa</h3>
-                </div>
-                <p className="text-xs text-amber-700 uppercase tracking-wider font-semibold mb-2">
-                  Spiritual Retreat & Meditation Ashrams
-                </p>
-                <p className="text-sm text-gray-600 leading-relaxed mb-5 flex-1">
-                  Building and maintaining sacred spaces like Sakshi Dhaam (Ghaziabad & Vrindavan)
-                  where thousands come to meditate, heal, and experience spiritual awakening.
-                </p>
-                <Link
-                  href="/nirman-sewa"
-                  className="btn-gold rounded-full px-5 py-2.5 text-sm font-semibold flex items-center justify-center text-center w-full mt-auto"
-                >
-                  Donate Now
-                </Link>
-              </div>
-            </div>
-
-            {/* Living the Gita movement */}
-            <div className="card-premium rounded-2xl overflow-hidden flex flex-col">
-              <div className="aspect-[16/10] overflow-hidden">
-                <LensImage
-                  src="/images/initiatives/living-the-gita.jpg"
-                  alt="Living the Gita movement - Practical Gita Wisdom"
-                />
-              </div>
-              <div className="p-6 flex flex-col flex-1">
-                <div className="flex items-center gap-2 mb-3">
-                  <div
-                    className="w-8 h-8 rounded-lg grid place-items-center"
-                    style={{ background: "rgba(212,175,55,0.15)" }}
-                  >
-                    <Sparkles size={16} className="text-amber-600" />
-                  </div>
-                  <h3 className="font-display font-bold text-gray-900">Living the Gita movement</h3>
-                </div>
-                <p className="text-xs text-amber-700 uppercase tracking-wider font-semibold mb-2">
-                  Timeless wisdom for conscious living
-                </p>
-                <p className="text-sm text-gray-600 leading-relaxed mb-5 flex-1">
-                  Bringing the practical wisdom of the Bhagavad Gita into modern daily life through guided meditations, enlightening discourses, and self-realization workshops.
-                </p>
-                <Link
-                  href="/living-the-gita"
-                  className="btn-gold rounded-full px-5 py-2.5 text-sm font-semibold flex items-center justify-center text-center w-full mt-auto"
-                >
-                  Donate Now
-                </Link>
-              </div>
-            </div>
-          </div>
+          <InitiativesSection />
 
           <div className="text-center mt-10">
             <Link
@@ -1091,7 +897,7 @@ export default async function Page() {
           </div>
 
           <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
-            {EVENTS.slice(0, 3).map((e, i) => (
+            {EVENTS.filter((event) => event.status === "Available Now").slice(0, 3).map((e, i) => (
               <div
                 key={i}
                 className="card-premium rounded-3xl overflow-hidden flex flex-col justify-between transition-all duration-300 hover:-translate-y-2 group"
@@ -1105,21 +911,31 @@ export default async function Page() {
                 <div>
                   {/* Event Card Image */}
                   <div className="relative aspect-[16/10] overflow-hidden bg-amber-50">
-                    <Image
-                      src={e.image}
-                      alt={e.title}
-                      fill
-                      quality={85}
+                    <ZoomableImageButton
+                      item={{
+                        src: e.image,
+                        alt: e.title,
+                        title: e.title,
+                        subtitle: `${e.date} • ${e.location}`,
+                        width: 1600,
+                        height: 1000,
+                      }}
+                      className="w-full h-full"
+                    >
+                      <Image
+                        src={e.image}
+                        alt={e.title}
+                        fill
+                        quality={85}
 
-                      sizes="(max-width: 768px) calc(100vw - 48px), (max-width: 1024px) 46vw, 31vw"
-                      className="w-full h-full object-cover object-top group-hover:scale-105 transition-transform duration-500"
-                    />
-                    <div className="absolute top-3 left-3 z-10">
+                        sizes="(max-width: 768px) calc(100vw - 48px), (max-width: 1024px) 46vw, 31vw"
+                        className="w-full h-full object-cover object-top group-hover:scale-105 transition-transform duration-500"
+                      />
+                    </ZoomableImageButton>
+                    <div className="absolute top-3 left-3 z-10 pointer-events-none">
                       <span
                         className={`inline-block px-3 py-1 rounded-full text-[11px] font-bold tracking-wider shadow-sm uppercase ${
-                          e.status === "Completed"
-                            ? "bg-slate-900/80 text-slate-200 border border-slate-700"
-                            : "bg-amber-400/90 text-slate-950 border border-amber-300"
+                          "bg-amber-400/90 text-slate-950 border border-amber-300"
                         }`}
                       >
                         {e.status}
@@ -1155,7 +971,7 @@ export default async function Page() {
                     href={e.link}
                     className="w-full py-2.5 rounded-full border border-amber-300/80 bg-amber-50/70 hover:bg-[#521623] text-[#521623] hover:text-white font-bold text-xs sm:text-sm transition-all flex items-center justify-center gap-1.5 shadow-xs"
                   >
-                    <span>{e.status === "Completed" ? "Event Recap" : "Learn More & Register"}</span>
+                    <span>{e.link === "/contact" ? "Enquire About Registration" : "Learn More & Register"}</span>
                     <ArrowRight size={14} />
                   </Link>
                 </div>

@@ -1,6 +1,7 @@
 "use client";
 
 import { useState, useEffect, useRef } from "react";
+import Link from "next/link";
 import { ArrowRight, BookOpen, Heart, MapPin, Megaphone, Soup, UsersRound, Wallet, Handshake } from "lucide-react";
 import { DonationForm } from "@/components/donation/DonationForm";
 import styles from "./annapurna.module.css";
@@ -123,32 +124,68 @@ export default function AnnapurnaSewaPage() {
 
   return <div className={`annapurna-redesign ${styles.page}`}>
     {/* ══════════════════════════════════════════════════════
-        HERO SECTION — 1:1 Exact Match of Reference Design (Image 3)
-        Authentic panoramic banner artwork with seamless gold swoop wave,
-        lotus watermark, Hindi calligraphy, and interactive donate action
+        HERO SECTION, Mobile: Shiksha Sewa-style clean layout; Desktop: Panoramic Banner
     ══════════════════════════════════════════════════════ */}
     <section
       id="hero"
       className="relative w-full overflow-hidden bg-[#270407]"
       aria-label="Annapurna Sewa Banner"
     >
-      {/* Hidden semantic accessibility and SEO headings */}
-      <div className="sr-only">
-        <h1>अन्नपूर्णा सेवा — ANNAPURNA SEWA</h1>
-        <p>A MEAL TODAY, A BRIGHTER TOMORROW</p>
-        <p>
-          Let us come together to ensure that no child goes to bed hungry. Your support helps us
-          provide nutritious meals to underprivileged children living in slums and underserved communities.
-        </p>
+      {/* Mobile Hero (Shiksha Sewa style — readable & clean on phone) */}
+      <div
+        className="md:hidden relative overflow-hidden text-white"
+        style={{
+          background: "linear-gradient(105deg, #3D0A12 0%, #5C1421 40%, #6B1A28 60%, #9B4E2A 80%, #C87941 100%)",
+        }}
+      >
+        <div className="relative z-10 px-5 pr-20 pt-8 pb-4 space-y-3 text-left">
+          <p lang="hi" className="font-serif text-3xl font-bold text-[#F5C75A] leading-tight">
+            अन्नपूर्णा सेवा
+          </p>
+
+          <h1 className="font-serif text-3xl xs:text-4xl font-extrabold leading-[1.12] tracking-tight text-white uppercase">
+            ANNAPURNA SEWA
+          </h1>
+
+          <p className="text-[11px] font-bold tracking-[0.2em] text-[#E8B86D] uppercase">
+            A MEAL TODAY, A BRIGHTER TOMORROW
+          </p>
+
+          <p className="text-xs text-white/90 leading-relaxed font-normal max-w-md">
+            Let us come together to ensure that{" "}
+            <strong className="text-[#F5C75A] font-semibold">no child goes to bed hungry.</strong>{" "}
+            Your support helps us provide nutritious meals to underprivileged children living in slums and underserved communities.
+          </p>
+
+          <div className="pt-1.5 flex flex-wrap items-center gap-3">
+            <button
+              type="button"
+              onClick={goToDonation}
+              className="inline-flex items-center gap-2 px-6 py-2.5 rounded-full bg-[#EBA528] hover:bg-[#D9941C] text-[#3B0910] font-bold text-xs shadow-lg shadow-amber-900/40 transition-all duration-200 active:scale-95 cursor-pointer"
+            >
+              <Heart className="w-4 h-4 fill-current text-[#3B0910]" />
+              <span>DONATE NOW</span>
+              <ArrowRight className="w-4 h-4" />
+            </button>
+          </div>
+        </div>
+
+        <div className="w-full relative z-10 pt-2 pb-0">
+          <img
+            src="/images/annapurna-sewa/annapurna-hero-girl-clean.png"
+            alt="Annapurna Sewa, Nutritious meals for underprivileged children"
+            className="w-full h-auto object-cover block"
+          />
+        </div>
       </div>
 
-      {/* Main banner image container matching exact 3:1 reference layout */}
-      <div className="relative w-full max-w-[1920px] mx-auto">
+      {/* Desktop Panoramic Banner (md and up) */}
+      <div className="hidden md:block relative w-full max-w-[1920px] mx-auto">
         <picture>
           <source srcSet="/images/annapurna-sewa/annapurna-hero-2x.webp" type="image/webp" />
           <img
             src="/images/annapurna-sewa/annapurna-hero-2x.png"
-            alt="Annapurna Sewa — A Meal Today, A Brighter Tomorrow. Nutritious meals for underprivileged children"
+            alt="Annapurna Sewa, A Meal Today, A Brighter Tomorrow. Nutritious meals for underprivileged children"
             className="w-full h-auto block object-cover"
             width={2048}
             height={682}
@@ -190,7 +227,7 @@ export default function AnnapurnaSewaPage() {
           <blockquote>
             <span>“</span>
             <p>When a child is well nourished, their mind can learn, their heart can dream and their future can be brighter.</p>
-            <cite>— Sadguru Sakshi Shree</cite>
+            <cite>- Sadguru Sakshi Shree</cite>
           </blockquote>
         </div>
         <div
@@ -218,7 +255,7 @@ export default function AnnapurnaSewaPage() {
     </section>
 
     {/* ══════════════════════════════════════════════════════
-        WHAT YOUR SUPPORT PROVIDES — Exact 1:1 Replicate of User's Image 2
+        WHAT YOUR SUPPORT PROVIDES, Exact 1:1 Replicate of User's Image 2
     ══════════════════════════════════════════════════════ */}
     <section className="py-14 sm:py-18 px-4 sm:px-6 lg:px-8 bg-[#FFF9EE]" id="what-we-provide">
       <div className="max-w-[1340px] mx-auto">
@@ -301,7 +338,7 @@ export default function AnnapurnaSewaPage() {
             <div>
               <span className={styles.quoteMark}>“</span>
               <p>“{quote}”</p>
-              <cite>— {by}</cite>
+              <cite>- {by}</cite>
             </div>
           </blockquote>
         ))}

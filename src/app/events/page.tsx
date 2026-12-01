@@ -101,7 +101,7 @@ export default function Page() {
                     href={e.link}
                     className="w-full py-3 rounded-full border border-amber-300/80 bg-amber-50/80 hover:bg-[#521623] text-[#521623] hover:text-white font-bold text-xs sm:text-sm transition-all flex items-center justify-center gap-2 shadow-xs cursor-pointer"
                   >
-                    <span>{e.status === "Completed" ? "Event Recap" : "Learn More & Register"}</span>
+                    <span>{e.link === "/contact" ? "Enquire About Registration" : e.status === "Completed" ? "Event Recap" : "Learn More & Register"}</span>
                     <ArrowRight size={15} />
                   </Link>
                 </div>

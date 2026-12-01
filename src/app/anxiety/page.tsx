@@ -4,6 +4,7 @@ import { SectionHeading } from "@/components/PageHero";
 import InspirationalQuotesSection from "@/components/InspirationalQuotesSection";
 import VideoCard from "@/components/VideoCard";
 import SolutionBenefits from "@/components/SolutionBenefits";
+import { MentalHealthSupport } from "@/components/MentalHealthSupport";
 import SolutionsCarousel from "@/components/SolutionsCarousel";
 import TopicSections from "@/components/TopicSections";
 import { useState, useCallback } from "react";
@@ -614,7 +615,7 @@ export default function Page() {
           {
             question: "How can I calm a panic attack quickly?",
             answer:
-              "Focus on slow, deep belly exhales — exhaling twice as long as you inhale. Practice Sakshi Bhav: observe sensations without fighting them. Grounding your attention on the soles of your feet also dissolves panic rapidly.",
+              "Focus on slow, deep belly exhales, exhaling twice as long as you inhale. Practice Sakshi Bhav: observe sensations without fighting them. Grounding your attention on the soles of your feet also dissolves panic rapidly.",
           },
           {
             question: "What daily practice helps reduce anxiety over time?",
@@ -782,6 +783,7 @@ export default function Page() {
           </div>
         </div>
       )}
+      <MentalHealthSupport />
     </>
   );
 }

@@ -168,7 +168,7 @@ export default function ShikshaSewaPage() {
     <div className="bg-[#FFFDF9] text-[#2C1810] font-sans selection:bg-[#E8B86D] selection:text-[#4A0E17]">
 
       {/* ══════════════════════════════════════════════════════
-          2. HERO SECTION — Mobile: Heading then Image; Desktop: Side-by-side
+          2. HERO SECTION, Mobile: Heading then Image; Desktop: Side-by-side
       ══════════════════════════════════════════════════════ */}
       <section
         id="hero"
@@ -484,7 +484,7 @@ export default function ShikshaSewaPage() {
       </section>
 
       {/* ══════════════════════════════════════════════════════
-          7. JOIN OUR MOVEMENT / DONATION SECTION — Replicated to match Reference Image
+          7. JOIN OUR MOVEMENT / DONATION SECTION, Replicated to match Reference Image
       ══════════════════════════════════════════════════════ */}
       <section id="donate" className="py-14 sm:py-20 lg:py-24 bg-[#FAF6F0] relative">
         <div className="max-w-[1400px] mx-auto px-3 sm:px-6 lg:px-8">

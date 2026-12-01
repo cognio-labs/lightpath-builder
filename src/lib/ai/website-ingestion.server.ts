@@ -8,7 +8,7 @@ const DEFAULT_SITEMAPS = ["/sitemap_index.xml", "/wp-sitemap.xml", "/sitemap.xml
 const FALLBACK_PATHS = [
   "/", "/about/", "/about-sakshi-shree/", "/courses/", "/events/",
   "/personal-session/", "/initiatives/", "/young-mind-movement/",
-  "/project-shiksha-sewa/", "/contact/", "/cancellation-and-refund-policy/",
+  "/project-shiksha-sewa/", "/contact/", "/cancellation-policy/",
   "/privacy-policy/", "/terms-and-conditions/",
 ];
 
