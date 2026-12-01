@@ -1,7 +1,6 @@
 "use client";
 import Link from "next/link";
 import { Clock, ShieldCheck, Sparkles, Star, ArrowRight } from "lucide-react";
-import { RAZORPAY_DONATION_LINK } from "@/lib/payment-links";
 import { YouTubeEmbed } from "@/components/YouTubeEmbed";
 
 const COURSES_DATA = [
@@ -12,7 +11,7 @@ const COURSES_DATA = [
     tagline: "Manifest your dreams & unlock your full potential",
     desc: "Embark on a profound journey of self-discovery and empowerment with 'Design Your Destiny'. This transformative course empowers you to manifest your dreams, unlock your full potential, and create a life of success, fulfilment, and lasting happiness through powerful teachings and practical strategies.",
     level: "Beginner Level",
-    duration: "2 hours",
+    duration: "Ask for details",
     price: 499,
     originalPrice: 5100,
     image: "/images/courses/design-your-destiny.jpg",
@@ -26,7 +25,7 @@ const COURSES_DATA = [
     tagline: "Discover tools for joy, purpose, and well-being",
     desc: "Experience the transformative impact of the 'Science of Joyful Living course'. Discover tools for joy, purpose, and well-being, empowering you to live a fulfilling, balanced, and deeply meaningful life.",
     level: "Beginner Level",
-    duration: "2 hours",
+    duration: "Ask for details",
     price: 459,
     originalPrice: 5100,
     image: "/images/courses/science-of-joyful-living.jpg",
@@ -40,7 +39,7 @@ const COURSES_DATA = [
     tagline: "Harness the untapped potential of your mind",
     desc: "Mind Power Meditation is a transformative practice that harnesses the untapped potential of the mind to unlock inner strength, supreme clarity, emotional stability, and conscious manifestation abilities.",
     level: "Beginner Level",
-    duration: "2 hours",
+    duration: "Ask for details",
     price: 499,
     originalPrice: 5100,
     image: "/images/courses/mind-power-meditation.jpg",
@@ -54,7 +53,7 @@ const COURSES_DATA = [
     tagline: "Revitalize your body, mind, and spirit",
     desc: "Sanjeevani Kriya holds the key to a transformative journey towards love and divinity. This practice brings profound inner peace, soundness of body and mind, and facilitates realizing one’s true self.",
     level: "Beginner Level",
-    duration: "2 hours",
+    duration: "Ask for details",
     price: 459,
     originalPrice: 5100,
     image: "/images/courses/sanjeevani-kriya.jpg",
@@ -121,14 +120,13 @@ export default function Page() {
               </h2>
             </div>
             <p className="text-xs sm:text-sm text-slate-500 font-medium">
-              Lifetime Access &bull; 100% Practical &bull; Guided by Sakshi Shree
+              Course format and access details available on request
             </p>
           </div>
 
           {/* 2-Column Equal Height Grid */}
           <div className="grid lg:grid-cols-2 gap-8 xl:gap-10 items-stretch">
             {COURSES_DATA.map((c, i) => {
-              const discountPercent = Math.round((1 - c.price / c.originalPrice) * 100);
 
               return (
                 <div
@@ -136,12 +134,12 @@ export default function Page() {
                   className="group rounded-3xl bg-[#FFFDF9] border-2 border-[#E8C969]/40 hover:border-[#D4AF37] shadow-[0_10px_30px_rgba(82,22,35,0.06)] hover:shadow-[0_20px_45px_rgba(212,175,55,0.18)] hover:-translate-y-1.5 transition-all duration-300 overflow-hidden flex flex-col md:flex-row items-stretch h-full min-h-[320px]"
                 >
                   {/* Left Column: Portrait-style image wrapper filling 100% height */}
-                  <div className="relative shrink-0 w-full h-64 md:h-auto md:w-[38%] md:min-w-[170px] self-stretch overflow-hidden">
+                  <div className="relative shrink-0 w-full aspect-[3/4] sm:aspect-[4/4.5] md:aspect-auto md:w-[38%] md:min-w-[170px] self-stretch overflow-hidden">
                     <img
                       src={c.image}
                       alt={c.title}
                       style={{ objectPosition: c.objectPosition }}
-                      className="absolute inset-0 h-full w-full object-cover transition-transform duration-700 group-hover:scale-105"
+                      className="absolute inset-0 h-full w-full object-cover md:object-cover transition-transform duration-700 group-hover:scale-105"
                       loading="eager"
                     />
 
@@ -195,35 +193,27 @@ export default function Page() {
                     </div>
 
                     {/* Bottom Pricing & CTA Row */}
-                    <div className="pt-3 border-t border-amber-100/90 flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+                    <div className="pt-3.5 border-t border-amber-100/90 flex flex-col gap-3">
                       {/* Price Section */}
-                      <div className="flex items-baseline gap-2">
-                        <span className="text-2xl sm:text-3xl font-extrabold text-[#521623] leading-none">
+                      <div className="flex flex-wrap items-baseline gap-2.5">
+                        <span className="text-2xl sm:text-3xl font-extrabold text-[#521623] leading-none whitespace-nowrap">
                           ₹{c.price}
-                        </span>
-                        <span className="text-xs sm:text-sm text-slate-400 line-through">
-                          ₹{c.originalPrice}
-                        </span>
-                        <span className="px-2 py-0.5 rounded-md text-[10px] font-extrabold uppercase bg-amber-100 text-[#8B6914] border border-amber-200">
-                          {discountPercent}% OFF
                         </span>
                       </div>
 
                       {/* Action Buttons */}
-                      <div className="flex items-center gap-2">
+                      <div className="flex flex-wrap items-center gap-2.5">
                         <Link
                           href={`/${c.slug}` as any}
-                          className="px-3 py-2 rounded-xl border border-amber-200 text-[#521623] hover:bg-amber-50 font-bold text-xs uppercase tracking-wider transition-all"
+                          className="inline-flex items-center justify-center px-4 py-2.5 rounded-xl border border-amber-200 text-[#521623] hover:bg-amber-50 font-bold text-xs uppercase tracking-wider transition-all whitespace-nowrap"
                         >
                           Details
                         </Link>
                         <a
-                          href={RAZORPAY_DONATION_LINK}
-                          target="_blank"
-                          rel="noopener noreferrer"
-                          className="inline-flex items-center justify-center gap-1.5 px-4 py-2 rounded-xl bg-gradient-to-r from-[#D7A316] to-[#C48F0A] hover:from-[#C48F0A] hover:to-[#B8860B] text-[#521623] font-bold text-xs uppercase tracking-wider shadow-md hover:shadow-lg transition-all active:scale-95"
+                          href={`/${c.slug}` as any}
+                          className="inline-flex items-center justify-center gap-1.5 px-4 py-2.5 rounded-xl bg-gradient-to-r from-[#D7A316] to-[#C48F0A] hover:from-[#C48F0A] hover:to-[#B8860B] text-[#521623] font-bold text-xs uppercase tracking-wider shadow-md hover:shadow-lg transition-all active:scale-95 whitespace-nowrap"
                         >
-                          Enroll Now - ₹{c.price} <ArrowRight size={14} />
+                          Review course details <ArrowRight size={14} />
                         </a>
                       </div>
                     </div>

@@ -97,10 +97,10 @@ export function SiteFooter() {
           <h2 className="font-display font-semibold text-white mb-3 text-base">Contact</h2>
           <ul className="space-y-2.5 text-xs sm:text-sm text-white/85">
             <li>
-              <p className="text-white/90 font-semibold text-xs uppercase tracking-wider mb-0.5">Siddh Sudarshan Sakshi Dham</p>
+              <p className="text-white/90 font-semibold text-xs uppercase tracking-wider mb-0.5">Siddha Sudarshan Sakshi Dham</p>
               <div className="flex gap-2">
                 <MapPin size={14} className="shrink-0 mt-0.5 text-amber-400" />
-                <span>8, Avantika Road, Chiranjiv Vihar, Shastri Nagar, Ghaziabad, UP 201001</span>
+                <span>8, Avantika Road, Chiranjiv Vihar, Shastri Nagar, Ghaziabad, UP 201002</span>
               </div>
             </li>
             <li>

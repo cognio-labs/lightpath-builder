@@ -170,7 +170,7 @@ export default function Page() {
               <div style={{ display: "flex", flexDirection: "column", gap: "12px", color: "rgba(255,255,255,0.75)", fontSize: "0.9rem", marginBottom: "32px" }}>
                 <div style={{ display: "flex", alignItems: "center", gap: "8px" }}><Calendar size={16} style={{ color: "#D4AF37" }} /> <span>1 March 2026</span></div>
                 <div style={{ display: "flex", alignItems: "center", gap: "8px" }}><Clock size={16} style={{ color: "#D4AF37" }} /> <span>10 AM onwards</span></div>
-                <div style={{ display: "flex", alignItems: "flex-start", gap: "8px" }}><MapPin size={16} style={{ color: "#D4AF37", flexShrink: 0, marginTop: "2px" }} /> <span>Siddha Sudarshan Sakshi Dham 9, Avanthika Rd, Chiranjiv Vihar, Shastri Nagar, Ghaziabad, UP 201002</span></div>
+                <div style={{ display: "flex", alignItems: "flex-start", gap: "8px" }}><MapPin size={16} style={{ color: "#D4AF37", flexShrink: 0, marginTop: "2px" }} /> <span>Siddha Sudarshan Sakshi Dham, 8, Avantika Rd, Chiranjiv Vihar, Shastri Nagar, Ghaziabad, UP 201002</span></div>
               </div>
 
               <div style={{ display: "flex", flexWrap: "wrap", gap: "16px", alignItems: "center" }}>

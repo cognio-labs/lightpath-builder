@@ -157,7 +157,7 @@
 .pillar p {
   font-size: 12px;
   margin: 0;
-  color: #77645b;
+  color: #475569;
 }
 
 .intro {
@@ -203,7 +203,7 @@
   font-size: 13.5px;
   line-height: 1.5;
   margin: 0 0 10px;
-  color: #55443e;
+  color: #334155;
 }
 
 .introText blockquote {
@@ -436,7 +436,7 @@
 .sectionHeading p {
   font-size: 13.5px;
   margin: 0 auto;
-  color: #6d5b54;
+  color: #475569;
   text-align: center;
   max-width: 680px;
 }
@@ -626,7 +626,7 @@
   font-size: 11.5px;
   line-height: 1.35;
   margin: 0;
-  color: #66564f;
+  color: #475569;
 }
 
 .finalCta {

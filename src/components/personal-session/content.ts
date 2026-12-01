@@ -17,7 +17,7 @@ export const cta = {
 
 export const donation = {
   amount: "₹6,100",
-  word: "Donation",
+  word: "Session amount",
   note: "Your contribution supports",
 };
 
@@ -72,7 +72,7 @@ export const sessionSteps = [
     n: "02",
     icon: "unlock" as const,
     title: "Discover What Is Holding You Back",
-    body: "Identify the deeper patterns behind recurring struggles — not just their surface symptoms.",
+    body: "Identify the deeper patterns behind recurring struggles, not just their surface symptoms.",
   },
   {
     n: "03",
@@ -117,7 +117,7 @@ export const whySakshiShree = [
 
 export const quote = {
   text: "Clarity is not about knowing more, it is about seeing clearly.",
-  author: `— ${brand.shortName}`,
+  author: `- ${brand.shortName}`,
 };
 
 
@@ -136,7 +136,7 @@ export const bookingSteps = [
     n: "1",
     icon: "session" as const,
     title: "Choose Your Session",
-    body: `Make your ${donation.amount} contribution to the ${brand.mission}.`,
+    body: `Review the ${donation.amount} session amount and payment details before booking.`,
   },
   {
     n: "2",
@@ -152,7 +152,7 @@ export const bookingSteps = [
   },
 ];
 
-export const taxNote = "All donations qualify for tax exemption under Section 80G.";
+export const taxNote = "Please ask the Foundation about payment receipts and tax treatment before booking.";
 
 /* ---------- Section: FAQ ---------- */
 
@@ -175,7 +175,7 @@ export const faqs = [
   },
   {
     q: "What can I expect?",
-    a: "Personalized insights delivered without you needing to speak — the reading comes through direct energy sensing.",
+    a: "Personalized insights delivered without you needing to speak, the reading comes through direct energy sensing.",
   },
 ];
 

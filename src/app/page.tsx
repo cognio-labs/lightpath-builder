@@ -4,6 +4,7 @@ import Image from "next/image";
 import * as React from "react";
 import { SectionHeading } from "@/components/PageHero";
 import { NewsCarouselArrow } from "@/components/NewsCarouselArrow";
+import { LeadersSection } from "@/components/LeadersSection";
 import { getAllPostSummaries } from "@/lib/blog.server";
 import { YouTubeThumb } from "@/components/YouTubeEmbed";
 import { Counter } from "@/lib/useCounter";
@@ -14,15 +15,12 @@ import GlareHover from "@/components/ui/GlareHover";
 import SolutionsCarousel from "@/components/SolutionsCarousel";
 import ExclusiveContentCard from "@/components/ExclusiveContentCard";
 import MarqueeTestimonials from "@/components/ui/marquee-card";
-import { TestimonialMarquee } from "@/components/marquee";
 import {
   COURSES,
   EVENTS,
   TESTIMONIALS,
   TESTIMONIAL_VIDEOS,
-  MARQUEE_TESTIMONIALS,
   SOCIALS,
-  LEADERS,
 } from "@/data/content";
 import { ArrowRight, Calendar, MapPin, Clock, Heart, BookOpen, Building2, Sparkles, Users, User, Mail, MessageCircle, CheckCircle2 } from "lucide-react";
 import { Facebook, Youtube, Instagram, Linkedin } from "@/components/SocialIcons";
@@ -473,7 +471,7 @@ export default async function Page() {
               </p>
               <div className="pt-3">
                 <Link
-                  href="/about-movement"
+                  href="/about-sakshi-shree"
                   className="inline-flex items-center gap-2 font-bold text-sm text-[#4E1321] hover:text-[#B8860B] transition-colors"
                 >
                   Know Sakshi Shree <ArrowRight size={16} />
@@ -635,21 +633,7 @@ export default async function Page() {
           />
 
           {/* Leaders Cards */}
-          <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-6">
-            {LEADERS.map((l) => (
-              <div key={l.name} className="card-premium rounded-2xl overflow-hidden group">
-                <div className="aspect-[4/3] overflow-hidden">
-                  <LensImage src={l.image} alt={l.name} />
-                </div>
-                <div className="p-5 border-t" style={{ borderColor: "rgba(212,175,55,0.2)" }}>
-                  <h3 className="font-display font-bold text-gray-900 text-sm leading-tight mb-1">
-                    {l.name}
-                  </h3>
-                  <p className="text-xs text-gray-500">{l.title}</p>
-                </div>
-              </div>
-            ))}
-          </div>
+          <LeadersSection />
 
           {/* Newspaper Media Cards – Horizontal Carousel */}
           <div className="pt-6 border-t border-amber-200/50">
@@ -758,9 +742,6 @@ export default async function Page() {
                         <span className="font-display text-xl font-bold" style={{ color: "#D4AF37" }}>
                           ₹{c.price}
                         </span>
-                        <span className="text-xs text-gray-400 line-through ml-2">
-                          ₹{c.originalPrice.toLocaleString()}
-                        </span>
                       </div>
                       <ArrowRight
                         size={16}
@@ -850,12 +831,6 @@ export default async function Page() {
 
 
           {/* ── Premium Infinite Testimonials Marquee ── */}
-          <div className="mb-14">
-            <TestimonialMarquee
-              testimonials={MARQUEE_TESTIMONIALS}
-            />
-          </div>
-
           {/* Video testimonials */}
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 md:gap-8 mb-10">
             {TESTIMONIAL_VIDEOS.slice(0, 6).map((v) => (
@@ -885,7 +860,7 @@ export default async function Page() {
               center
               eyebrow="Science Divine Foundation"
               title="Our Initiatives"
-              subtitle="Enriching Lives Through Compassionate Initiatives — Empowering Education, Nourishing Communities, Ashram Sanctuaries, and Conscious Living."
+              subtitle="Enriching Lives Through Compassionate Initiatives, Empowering Education, Nourishing Communities, Ashram Sanctuaries, and Conscious Living."
             />
           </div>
 
@@ -1063,7 +1038,7 @@ export default async function Page() {
           </div>
 
           <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
-            {EVENTS.slice(0, 3).map((e, i) => (
+            {EVENTS.filter((event) => event.status === "Available Now").slice(0, 3).map((e, i) => (
               <div
                 key={i}
                 className="card-premium rounded-3xl overflow-hidden flex flex-col justify-between transition-all duration-300 hover:-translate-y-2 group"
@@ -1085,9 +1060,7 @@ export default async function Page() {
                     <div className="absolute top-3 left-3 z-10">
                       <span
                         className={`inline-block px-3 py-1 rounded-full text-[11px] font-bold tracking-wider shadow-sm uppercase ${
-                          e.status === "Completed"
-                            ? "bg-slate-900/80 text-slate-200 border border-slate-700"
-                            : "bg-amber-400/90 text-slate-950 border border-amber-300"
+                          "bg-amber-400/90 text-slate-950 border border-amber-300"
                         }`}
                       >
                         {e.status}
@@ -1123,7 +1096,7 @@ export default async function Page() {
                     href={e.link}
                     className="w-full py-2.5 rounded-full border border-amber-300/80 bg-amber-50/70 hover:bg-[#521623] text-[#521623] hover:text-white font-bold text-xs sm:text-sm transition-all flex items-center justify-center gap-1.5 shadow-xs"
                   >
-                    <span>{e.status === "Completed" ? "Event Recap" : "Learn More & Register"}</span>
+                    <span>{e.link === "/contact" ? "Enquire About Registration" : "Learn More & Register"}</span>
                     <ArrowRight size={14} />
                   </Link>
                 </div>

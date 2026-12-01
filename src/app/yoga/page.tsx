@@ -75,7 +75,7 @@ export default function Page() {
                 </span>
               </h1>
               <p style={{ fontSize: "1.05rem", color: "rgba(255,255,255,0.85)", lineHeight: 1.8, maxWidth: "620px", marginBottom: "32px" }}>
-                Yoga is a timeless guide to finding balance. It's not just about touching your toes, it's about connecting mind, body, and spirit. Under the guidance of Sakshi Shree, yoga becomes a journey of transformation — offering poses, meditation, and breathwork to unlock your inner potential and cultivate wellness.
+                Yoga is a timeless guide to finding balance. It's not just about touching your toes, it's about connecting mind, body, and spirit. Under the guidance of Sakshi Shree, yoga becomes a journey of transformation, offering poses, meditation, and breathwork to unlock your inner potential and cultivate wellness.
               </p>
               <div style={{ display: "flex", flexWrap: "wrap", gap: "12px" }}>
                 <Link href="/book-session" style={{ display: "inline-flex", alignItems: "center", gap: "8px", background: "linear-gradient(135deg, #D4AF37, #B8860B)", color: "#2E070F", padding: "14px 28px", borderRadius: "100px", fontWeight: 700, fontSize: "0.9rem", textDecoration: "none", boxShadow: "0 4px 20px rgba(212,175,55,0.35)" }}>

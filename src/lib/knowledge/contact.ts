@@ -7,7 +7,7 @@ export const contactKnowledge: KnowledgeItem[] = [
     title: "Official Science Divine Contact Information",
     category: "CONTACT",
     content: `Science Divine Foundation Official Contact Details:
-1. Head Center: Siddh Sudarshan Sakshi Dham, 8, Avantika Road, Chiranjiv Vihar, Shastri Nagar, Ghaziabad, Uttar Pradesh 201001, India.
+1. Head Center: Siddha Sudarshan Sakshi Dham, 8, Avantika Road, Chiranjiv Vihar, Shastri Nagar, Ghaziabad, Uttar Pradesh 201002, India.
 2. Vrindavan Center: Sakshi Dham International, Omaxe Eternity, Chhatikara Road, Vrindavan, Uttar Pradesh 281121, India.
 3. Phone: +91 93159 44774
 4. Email: info@sciencedivine.org

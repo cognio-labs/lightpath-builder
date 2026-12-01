@@ -149,7 +149,7 @@ export default function LivingTheGita() {
           <picture>
             <img
               src="/images/living-the-moment/living-the-gita-hero-clean.webp"
-              alt="Help the Gita Reach Every Home — Living the Gita Movement with Sadguru Sakshi Shree addressing a massive audience"
+              alt="Help the Gita Reach Every Home, Living the Gita Movement with Sadguru Sakshi Shree addressing a massive audience"
               className={styles.heroBannerImage}
               width={2048}
               height={768}
@@ -253,7 +253,7 @@ export default function LivingTheGita() {
                   <blockquote>
                     When a child is well nourished, their mind can learn, their heart can dream and their future can be brighter.
                   </blockquote>
-                  <cite>— Sadguru Sakshi Shree</cite>
+                  <cite>- Sadguru Sakshi Shree</cite>
                 </div>
                 <a
                   className={styles.supportDonateBtn}
@@ -342,7 +342,7 @@ export default function LivingTheGita() {
                 <div>
                   <span className={styles.quoteMark}>“</span>
                   <blockquote>{story.quote}</blockquote>
-                  <cite>— {story.name}</cite>
+                  <cite>- {story.name}</cite>
                 </div>
               </article>
             ))}

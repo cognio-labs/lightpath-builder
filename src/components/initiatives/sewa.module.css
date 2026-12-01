@@ -80,7 +80,11 @@
   flex-direction: column;
   justify-content: center;
   padding: clamp(3rem, 6vw, 5.5rem) clamp(1.5rem, 6vw, 6rem);
-  background: linear-gradient(90deg, #560f1b 0%, #560f1b 30%, rgba(86, 15, 27, 0.9) 48%, rgba(86, 15, 27, 0.12) 78%);
+  background: linear-gradient(90deg, #560f1b 0%, #560f1b 26%, rgba(86, 15, 27, 0.85) 42%, rgba(86, 15, 27, 0.2) 60%, rgba(86, 15, 27, 0) 74%);
+}
+
+.heroMobileMedia {
+  display: none;
 }
 
 .page .eyebrow {
@@ -533,26 +537,43 @@
 @media (max-width: 767px) {
   .hero {
     min-height: 0;
-    background-position: 68% center;
+    flex-direction: column;
+    background-color: #560f1b;
+    background-image: linear-gradient(105deg, #3d0a12 0%, #5c1421 45%, #6b1a28 70%, #9b4e2a 100%) !important;
   }
 
   .heroInner {
-    min-height: 31.25rem;
-    padding: 2.75rem 4.25rem 2.5rem 1.125rem;
-    background: linear-gradient(90deg, #560f1bf7 0%, #560f1be6 55%, #560f1b78 100%);
+    min-height: 0;
+    padding: 2rem 5.5rem 1.75rem 1.25rem;
+    background: none;
+  }
+
+  .heroMobileMedia {
+    display: block;
+    width: 100%;
+    overflow: hidden;
+  }
+
+  .heroMobileMedia img {
+    display: block;
+    width: 100%;
+    height: auto;
+    max-height: 280px;
+    object-fit: cover;
+    object-position: right center;
   }
 
   .hero h1 {
     max-width: 100%;
-    margin-top: 1.125rem;
-    font-size: clamp(2.55rem, 11vw, 3.4rem);
+    margin-top: 0.875rem;
+    font-size: clamp(2.2rem, 9.5vw, 3rem);
     line-height: 1.08;
   }
 
   .hero .intro {
     max-width: 24rem;
-    margin-bottom: 1.75rem;
-    font-size: clamp(1rem, 4.5vw, 1.2rem);
+    margin-bottom: 1.35rem;
+    font-size: clamp(0.95rem, 4vw, 1.1rem);
   }
 
   .goldButton {

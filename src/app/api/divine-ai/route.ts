@@ -239,7 +239,7 @@ function synthesizeKnowledgeResponse(
     q.includes("kaun hain")
   ) {
     if (isHindi) {
-      return "🙏 Sakshi Shree Science Divine Movement ke founder hain. Unka mool sandesh hai 'Bheetar se sanyaas, bahar se sansaar' — yaani duniya ki zimmedariyan nibhate hue andar se non-attachment aur sakshi bhaav mein jeena.";
+      return "🙏 Sakshi Shree Science Divine Movement ke founder hain. Unka mool sandesh hai 'Bheetar se sanyaas, bahar se sansaar', yaani duniya ki zimmedariyan nibhate hue andar se non-attachment aur sakshi bhaav mein jeena.";
     }
     return "🙏 Sakshi Shree founded the Science Divine Movement. Its central philosophy, 'Bheetar se sanyaas, bahar se sansaar,' means living fully in the world while cultivating inner non-attachment.";
   }

@@ -177,7 +177,7 @@ export const SOLUTIONS_LIST: SolutionData[] = [
     faqs: [
       {
         question: "How to stop overthinking at night?",
-        answer: "Write down your open tasks on paper before bed to clear mental RAM. Then practice 10 minutes of Sakshi Bhav breathing — slow inhales and extended exhales — to shift your nervous system into rest mode.",
+        answer: "Write down your open tasks on paper before bed to clear mental RAM. Then practice 10 minutes of Sakshi Bhav breathing, slow inhales and extended exhales, to shift your nervous system into rest mode.",
       },
       {
         question: "What practical technique breaks a thought loop during the day?",
@@ -254,7 +254,7 @@ export const SOLUTIONS_LIST: SolutionData[] = [
       author: "Sadguru Sakshi Shree",
     },
     faqs: [
-      { question: "What does holistic wellness mean?", answer: "Holistic wellness addresses the complete human experience — physical fitness, mental peace, and spiritual awakening." },
+      { question: "What does holistic wellness mean?", answer: "Holistic wellness addresses the complete human experience, physical fitness, mental peace, and spiritual awakening." },
       { question: "How to maintain consistency in daily Sadhna?", answer: "Dedicate a fixed 20-minute slot every morning in a quiet space. Consistency builds life-changing habits." },
       { question: "Who can follow the Science Divine wellness path?", answer: "Anyone of any age, gender, or background seeking health, joy, and spiritual growth." },
     ],
@@ -304,7 +304,7 @@ export const SOLUTIONS_LIST: SolutionData[] = [
     badge: "WELLNESS & STRESS MANAGEMENT",
     themeColor: "#C79A2E",
     benefits: [
-      { title: "Nervous System Calm", desc: "Lower cortisol levels and soothe your sympathetic fight-or-flight response within minutes.", icon: "Shield" },
+      { title: "A Moment to Pause", desc: "Gentle breathing and awareness practices may help you feel calmer when stress rises.", icon: "Shield" },
       { title: "Mental Rest & Clarity", desc: "Dissolve racing thoughts and restore quiet focus for daily decision making.", icon: "Sparkles" },
       { title: "Emotional Resilience", desc: "Build inner stability so external events no longer trigger anxiety or burnout.", icon: "Heart" },
       { title: "Deep Physical Ease", desc: "Release shoulder, neck, and chest tension caused by accumulated daily pressure.", icon: "Sun" },
@@ -534,7 +534,7 @@ export const SOLUTIONS_LIST: SolutionData[] = [
       author: "Sadguru Sakshi Shree",
     },
     faqs: [
-      { question: "What does holistic wellness mean?", answer: "Holistic wellness addresses the complete human experience — physical fitness, mental peace, and spiritual awakening." },
+      { question: "What does holistic wellness mean?", answer: "Holistic wellness addresses the complete human experience, physical fitness, mental peace, and spiritual awakening." },
       { question: "How to maintain consistency in daily Sadhna?", answer: "Dedicate a fixed 20-minute slot every morning in a quiet space. Consistency builds life-changing habits." },
       { question: "Who can follow the Science Divine wellness path?", answer: "Anyone of any age, gender, or background seeking health, joy, and spiritual growth." },
     ],

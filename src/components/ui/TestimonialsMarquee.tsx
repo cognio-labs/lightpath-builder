@@ -23,7 +23,7 @@ const CARDS = [
     name: "Priya Sharma",
     role: "Enterprise Architect",
     content:
-      "Total participation in worldly life with complete inner peace — Sakshi Shree's teachings are pure gold for modern seekers.",
+      "Total participation in worldly life with complete inner peace, Sakshi Shree's teachings are pure gold for modern seekers.",
     avatar:
       "https://images.unsplash.com/photo-1580489944761-15a19d654956?auto=format&fit=crop&w=200&q=80",
   },

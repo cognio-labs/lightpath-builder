@@ -211,7 +211,7 @@ function Vision() {
           <Reveal delay={0.2}>
             <p className="mt-6 text-base sm:text-lg leading-[1.75] text-[#4A403E]">
               A world where every home has education, every heart has meditation, and every life knows its purpose. This is
-              not utopia — it is a decision, made daily, by ordinary people committed to their own awakening and the
+              not utopia, it is a decision, made daily, by ordinary people committed to their own awakening and the
               awakening of others.
             </p>
           </Reveal>

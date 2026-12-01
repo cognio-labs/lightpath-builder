@@ -12,7 +12,7 @@ export function parseStatValue(str: string): { to: number; suffix: string; prefi
 }
 
 export function useCounter(target: number, duration = 2000) {
-  const [value, setValue] = useState(0);
+  const [value, setValue] = useState(target);
   const ref = useRef<HTMLSpanElement>(null);
   const started = useRef(false);
 
@@ -24,6 +24,8 @@ export function useCounter(target: number, duration = 2000) {
         entries.forEach((e) => {
           if (e.isIntersecting && !started.current) {
             started.current = true;
+            if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+            setValue(0);
             const start = performance.now();
             const tick = (now: number) => {
               const p = Math.min(1, (now - start) / duration);
