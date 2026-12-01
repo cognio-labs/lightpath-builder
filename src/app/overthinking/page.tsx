@@ -541,7 +541,7 @@ export default function Page() {
           {
             question: "How to stop overthinking at night?",
             answer:
-              "Write down your open tasks on paper before bed to clear mental RAM. Then practice 10 minutes of Sakshi Bhav breathing — slow inhales and extended exhales — to shift your nervous system into rest mode.",
+              "Write down your open tasks on paper before bed to clear mental RAM. Then practice 10 minutes of Sakshi Bhav breathing, slow inhales and extended exhales, to shift your nervous system into rest mode.",
           },
           {
             question: "What practical technique breaks a thought loop during the day?",

@@ -90,7 +90,7 @@ export default function Page() {
               <div style={{ display: "flex", flexDirection: "column", gap: "12px", color: "rgba(255,255,255,0.70)", fontSize: "0.9rem", marginBottom: "36px" }}>
                 <div style={{ display: "flex", alignItems: "center", gap: "10px" }}><Calendar size={16} style={{ color: G }} /><span>3 May 2026</span></div>
                 <div style={{ display: "flex", alignItems: "center", gap: "10px" }}><Clock size={16} style={{ color: G }} /><span>10 AM onwards</span></div>
-                <div style={{ display: "flex", alignItems: "flex-start", gap: "10px" }}><MapPin size={16} style={{ color: G, flexShrink: 0, marginTop: "2px" }} /><span>Siddha Sudarshan Sakshi Dham 9, Avanthika Rd, Chiranjiv Vihar, Shastri Nagar, Ghaziabad, UP 201002</span></div>
+                <div style={{ display: "flex", alignItems: "flex-start", gap: "10px" }}><MapPin size={16} style={{ color: G, flexShrink: 0, marginTop: "2px" }} /><span>Siddha Sudarshan Sakshi Dham, 8, Avantika Rd, Chiranjiv Vihar, Shastri Nagar, Ghaziabad, UP 201002</span></div>
               </div>
               <div style={{ display: "flex", flexWrap: "wrap", gap: "14px", alignItems: "center" }}>
                 <a href="#register" style={{ display: "inline-flex", alignItems: "center", gap: "8px", background: "linear-gradient(135deg, #22C55E, #521623)", color: W, padding: "16px 38px", borderRadius: "100px", fontWeight: 800, fontSize: "1rem", textDecoration: "none", boxShadow: "0 8px 30px rgba(34,197,94,0.35)" }}>
@@ -209,7 +209,7 @@ export default function Page() {
               <h3 style={{ fontFamily: "'Playfair Display', serif", fontSize: "1.6rem", fontWeight: 700, marginBottom: "24px" }}>3 May 2026</h3>
               <div style={{ display: "flex", flexDirection: "column", gap: "14px", fontSize: "0.9rem", color: "rgba(255,255,255,0.75)", marginBottom: "28px" }}>
                 <div style={{ display: "flex", gap: "10px" }}><Clock size={16} style={{ color: G, flexShrink: 0, marginTop: "1px" }} /><span>10 AM onwards</span></div>
-                <div style={{ display: "flex", gap: "10px" }}><MapPin size={16} style={{ color: G, flexShrink: 0, marginTop: "1px" }} /><span>Siddha Sudarshan Sakshi Dham 9, Avanthika Rd, Chiranjiv Vihar, Shastri Nagar, Ghaziabad, UP 201002</span></div>
+                <div style={{ display: "flex", gap: "10px" }}><MapPin size={16} style={{ color: G, flexShrink: 0, marginTop: "1px" }} /><span>Siddha Sudarshan Sakshi Dham, 8, Avantika Rd, Chiranjiv Vihar, Shastri Nagar, Ghaziabad, UP 201002</span></div>
               </div>
               <div style={{ position: "relative", paddingTop: "56.25%", background: "#000", borderRadius: "16px", overflow: "hidden" }}>
             <YouTubeEmbed id="BWb67JoBpTg" title="Guruji Video Message" className="absolute inset-0" />

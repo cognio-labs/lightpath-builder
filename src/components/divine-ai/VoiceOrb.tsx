@@ -91,7 +91,7 @@ export function VoiceOrb({ state, audioLevel = 0, onClick, size = "md" }: VoiceO
       className="relative flex items-center justify-center cursor-pointer select-none group py-4"
       role="button"
       tabIndex={0}
-      aria-label={`Divine AI Voice Orb — ${state}`}
+      aria-label={`Divine AI Voice Orb, ${state}`}
     >
       {/* 🌟 1. OUTER SOFT LUMINOUS ENERGY GLOW (NO HARD OUTLINES) */}
       <div

@@ -32,7 +32,7 @@ export default function Hero() {
         <header className="relative z-20 flex justify-end">
           <div className="sd-hairline flex w-full items-center justify-center gap-2.5 rounded-xl bg-white/75 px-3 py-2 shadow-ps-card backdrop-blur-sm sm:w-auto sm:gap-4 sm:px-4">
             <p className="text-[9.5px] font-medium tracking-wide text-ink-700 sm:text-[11px]">
-              Trusted by World Leaders &amp; Thousands of Seekers
+              Moments with distinguished guests and seekers
             </p>
             <ul className="flex -space-x-2.5">
               {leaders.map((l, i) => (

@@ -32,7 +32,7 @@ export default function ChildFuture() {
           </SectionHeading>
 
           <p className="mt-3.5 max-w-lg text-[13px] leading-relaxed text-ink-500">
-            Your session doesn&rsquo;t just open the door to your Personal Session&mdash;it also supports the education of
+            Your session doesn&rsquo;t just open the door to your Personal Session, it also supports the education of
             children through the <strong className="font-semibold text-ink-900">{brand.mission}</strong>.
           </p>
 

@@ -22,7 +22,7 @@ export const testimonials = [
     name: "Priya Sharma",
     role: "Enterprise Architect",
     content:
-      "Total participation in worldly life with complete inner peace — Sakshi Shree's teachings are pure gold for modern seekers.",
+      "Total participation in worldly life with complete inner peace, Sakshi Shree's teachings are pure gold for modern seekers.",
     avatar: "https://images.unsplash.com/photo-1580489944761-15a19d654956?auto=format&fit=crop&w=300&q=80",
     rating: 5,
   },
@@ -134,7 +134,7 @@ export const testimonials = [
     name: "Manish Agarwal",
     role: "Chartered Accountant",
     content:
-      "I was lost in stress and self-doubt. Sakshi Shree's teachings brought me back to myself — calm, focused, and joyful.",
+      "I was lost in stress and self-doubt. Sakshi Shree's teachings brought me back to myself, calm, focused, and joyful.",
     avatar: "https://images.unsplash.com/photo-1548544149-4835e62ee5b3?auto=format&fit=crop&w=300&q=80",
     rating: 5,
   },

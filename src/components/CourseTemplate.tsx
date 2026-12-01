@@ -3,7 +3,7 @@ import { PageHero, SectionHeading } from "@/components/PageHero";
 import { YouTubeThumb } from "@/components/YouTubeEmbed";
 import { TESTIMONIAL_VIDEOS, type COURSES } from "@/data/content";
 import { RAZORPAY_DONATION_LINK } from "@/lib/payment-links";
-import { Check, Clock, Users } from "lucide-react";
+import { Check, Users } from "lucide-react";
 
 type Course = (typeof COURSES)[number];
 
@@ -29,7 +29,7 @@ export function CourseTemplate({
           rel="noopener noreferrer"
           className="btn-gold rounded-full px-7 py-3 font-semibold text-sm"
         >
-          Buy Now, ₹{course.price}
+          Continue to Razorpay · ₹{course.price}
         </a>
       </PageHero>
 
@@ -58,14 +58,8 @@ export function CourseTemplate({
               className="glass-card rounded-2xl p-6 flex items-center justify-between flex-wrap gap-4"
             >
               <div>
-                <div className="text-xs font-bold uppercase tracking-widest gradient-text mb-1">
-                  Limited Offer
-                </div>
                 <div className="font-display text-4xl font-bold">
-                  ₹{course.price}{" "}
-                  <span className="text-base text-muted-foreground line-through ml-1">
-                    ₹{course.originalPrice.toLocaleString()}
-                  </span>
+                  ₹{course.price}
                 </div>
               </div>
               <a
@@ -74,7 +68,7 @@ export function CourseTemplate({
                 rel="noopener noreferrer"
                 className="btn-gradient rounded-full px-7 py-3 font-semibold text-sm inline-block text-center"
               >
-                Enroll Now - ₹{course.price}
+                Continue to Razorpay · ₹{course.price}
               </a>
             </div>
           </div>
@@ -112,8 +106,16 @@ export function CourseTemplate({
             ))}
           </div>
           <div className="flex items-center justify-center gap-2 text-sm text-muted-foreground mt-8">
-            <Clock size={14} /> {course.duration} total
+            Please contact the team for module timings and total duration.
           </div>
+        </div>
+      </section>
+
+      <section className="section-pad bg-secondary/40">
+        <div className="container-page max-w-3xl">
+          <SectionHeading center eyebrow="Before you enroll" title="Course details" />
+          <p className="text-sm text-muted-foreground mb-4">This page does not yet confirm the teaching language, live or recorded format, access period, certificate availability, or module timings. Please ask the Foundation to confirm these details before paying.</p>
+          <p className="text-sm text-muted-foreground">Instructor: Sakshi Shree. Read the <a className="underline" href="/cancellation-policy">cancellation and refund policy</a>, and contact the team for course-specific terms.</p>
         </div>
       </section>
 

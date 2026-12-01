@@ -29,7 +29,7 @@ export default function SolutionBenefits({ topic, cards }: { topic: string; card
             How {displayTitle} Helps You
           </h2>
           <p className="text-slate-600 text-sm md:text-base font-medium">
-            Scientific, simple, and proven techniques crafted by Sadguru Sakshi Shree to bring lasting physical, mental, and emotional harmony.
+            Meditation and awareness practices shared by Sadguru Sakshi Shree to support reflection and wellbeing.
           </p>
         </div>
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5 lg:gap-6">

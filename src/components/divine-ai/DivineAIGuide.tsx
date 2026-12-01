@@ -347,7 +347,7 @@ export function DivineAIGuide() {
             }}
             className="group relative w-13 h-13 sm:w-14 sm:h-14 min-w-[48px] min-h-[48px] rounded-full bg-white dark:bg-slate-900 shadow-2xl border-2 border-amber-400 flex items-center justify-center hover:scale-110 active:scale-95 transition-all duration-300"
             aria-label="Open Divine AI Guide"
-            title="Divine AI Guide — Science Divine"
+            title="Divine AI Guide, Science Divine"
           >
             <span className="absolute -inset-1 rounded-full bg-gradient-to-r from-amber-400 via-yellow-300 to-amber-500 opacity-40 blur-sm group-hover:opacity-80 animate-pulse transition duration-500 pointer-events-none" />
 
@@ -586,7 +586,7 @@ export function DivineAIGuide() {
                   </div>
 
                   <p className="text-[10px] text-slate-400 text-center">
-                    Aap naturally bolte rahein — AI automatic sunega aur bol kar uttar dega.
+                    Aap naturally bolte rahein, AI automatic sunega aur bol kar uttar dega.
                   </p>
                 </div>
               </div>

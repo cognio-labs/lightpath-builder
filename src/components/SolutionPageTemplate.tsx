@@ -487,7 +487,7 @@ export default function SolutionPageTemplate({ solution }: { solution: SolutionD
             How {solution.name} Solution Helps You
           </h2>
           <p className="text-slate-600 text-sm md:text-base font-medium">
-            Scientific, simple, and proven techniques crafted by Sadguru Sakshi Shree to bring lasting physical, mental, and emotional harmony.
+            Meditation and awareness practices shared by Sadguru Sakshi Shree to support reflection and wellbeing.
           </p>
         </div>
 
@@ -574,7 +574,7 @@ export default function SolutionPageTemplate({ solution }: { solution: SolutionD
 
       {/* ———————————————————————————————————
           5. EXPERT MASTER WISDOM & QUOTE
-      ——————————————————————————————————— */}
+      , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , ,  */}
       <section className="py-20 px-6 bg-gradient-to-r from-[#521623] via-[#3D0E18] to-[#521623] text-white relative overflow-hidden">
         <div
           className="absolute inset-0 opacity-15 pointer-events-none bg-cover bg-center"
@@ -598,7 +598,7 @@ export default function SolutionPageTemplate({ solution }: { solution: SolutionD
 
       {/* ———————————————————————————————————
           6. FAQ SECTION & HEALTH DISCLAIMER
-      ——————————————————————————————————— */}
+      , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , ,  */}
       <section className="w-full bg-white py-20 px-6">
         <div className="max-w-[1000px] mx-auto">
         <div className="text-center max-w-2xl mx-auto mb-8 md:mb-12 space-y-3">
@@ -650,7 +650,7 @@ export default function SolutionPageTemplate({ solution }: { solution: SolutionD
 
       {/* ———————————————————————————————————
           7. STRONG CALL TO ACTION BANNER
-      ——————————————————————————————————— */}
+      , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , ,  */}
       <section className="py-16 px-6 bg-gradient-to-r from-[#521623] via-[#3D0E18] to-[#521623] text-white text-center">
         <div className="max-w-4xl mx-auto space-y-6">
           <h2 className="font-serif text-3xl md:text-5xl font-bold tracking-tight text-white">

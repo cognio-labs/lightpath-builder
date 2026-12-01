@@ -200,7 +200,7 @@ export default function Page() {
               {/* Tagline Divider & 1-Line Info Cards Below (No Extra Bottom Space) */}
               <div className="pt-2 border-t border-amber-200/80 space-y-2.5">
                 <p className="text-[9.5px] font-semibold tracking-[0.2em] text-[#8B6914] uppercase text-center">
-                  &mdash; TOGETHER TOWARDS A MORE CONSCIOUS TOMORROW &mdash;
+                  TOGETHER TOWARDS A MORE CONSCIOUS TOMORROW
                 </p>
 
                 {/* 1-Line 3 Cards Grid Below Tagline (Larger Size & Tight Bottom Edge) */}
@@ -215,7 +215,7 @@ export default function Page() {
                       <h3 className="font-serif text-xs sm:text-sm font-bold text-[#521623]">Our Address</h3>
                       <p className="text-[8.5px] font-bold text-amber-900 uppercase tracking-wider">SIDDH SUDARSHAN SAKSHI DHAM</p>
                       <p className="text-[11px] sm:text-xs text-gray-600 leading-snug">
-                        8, Avantika Rd, Shastri Nagar, Ghaziabad, UP 201002
+                        8, Avantika Road, Chiranjiv Vihar, Shastri Nagar, Ghaziabad, UP 201002
                       </p>
                     </div>
                   </div>
@@ -283,6 +283,8 @@ export default function Page() {
                 <span>Get Directions</span>
               </a>
             </div>
+
+            <p className="text-xs text-gray-600">Vrindavan: Sakshi Dham International, Omaxe Eternity, Chhatikara Road, Vrindavan, UP 281121. Please contact the team before visiting either location to confirm timings.</p>
 
             {/* Embedded Google Map Frame */}
             <div className="w-full h-[250px] sm:h-[300px] rounded-xl overflow-hidden border border-amber-200/80 shadow-inner relative">

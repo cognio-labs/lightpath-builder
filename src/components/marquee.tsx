@@ -186,7 +186,7 @@ export function TestimonialMarquee({ testimonials }: { testimonials: Testimonial
       />
 
       {/*
-        Scroll track — same structure as SolutionsCarousel scrollContainerRef div.
+        Scroll track, same structure as SolutionsCarousel scrollContainerRef div.
         overflow-x-hidden  +  scrollLeft manipulation  =  smooth infinite scroll
       */}
       <div

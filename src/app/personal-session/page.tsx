@@ -298,7 +298,7 @@ export default function Page() {
             <div style={{ fontSize: "2.5rem", fontWeight: 900, color: "#521623", marginBottom: "8px" }}>₹ 6,100</div>
             <p style={{ color: "#64748B", fontSize: "0.85rem", fontWeight: 600, marginBottom: "24px" }}>
               Contribution for Jhuggi Jhopdi Shiksha Sewa Mission <br />
-              <span style={{ color: "#10B981" }}>*Tax Exemption is applicable for all donations under Section 80G</span>
+              <span style={{ color: "#475569" }}>Ask the Foundation about receipts and tax treatment before booking.</span>
             </p>
             <a href="/book-session" style={{ display: "inline-block", background: "linear-gradient(135deg, #521623, #D4AF37)", color: "#0F172A", padding: "16px 48px", borderRadius: "100px", fontWeight: 800, fontSize: "1rem", textDecoration: "none", boxShadow: "0 8px 25px rgba(212,175,55,0.3)" }}>
               Book Your Slot
@@ -413,7 +413,7 @@ export default function Page() {
                 <div style={{ display: "flex", alignItems: "center", gap: "12px" }}>
                   <div style={{ width: "36px", height: "36px", borderRadius: "100px", background: "rgba(212,175,55,0.1)", display: "grid", placeItems: "center", color: "#521623" }}><MapPin size={16} /></div>
                   <span style={{ fontSize: "0.85rem", color: "#475569", fontWeight: 600, lineHeight: 1.4 }}>
-                    Siddha Sudarshan Sakshi Dhaam, 8, Avantika, Chiranjeev Vihar, Ghaziabad
+                    Siddha Sudarshan Sakshi Dham, 8, Avantika, Chiranjeev Vihar, Ghaziabad
                   </span>
                 </div>
               </div>

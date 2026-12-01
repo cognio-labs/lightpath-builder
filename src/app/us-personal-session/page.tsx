@@ -115,7 +115,7 @@ export default function Page() {
 
       <section className="section-pad bg-white">
         <div className="container-page">
-          <SectionHeading center eyebrow="In Company Of" title="Trusted by World Leaders" />
+          <SectionHeading center eyebrow="In Company Of" title="Moments with distinguished guests" />
           <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-6">
             {LEADERS.map((l) => (
               <div key={l.name} className="card-premium rounded-2xl overflow-hidden">
@@ -145,7 +145,7 @@ export default function Page() {
               {
                 n: 1,
                 title: "Confirm Request",
-                desc: "Donation to Jhuggi Jhopdi Shiksha Sewa Mission (80G tax-exempt).",
+                desc: "Please ask the Foundation about payment receipts and tax treatment before booking.",
               },
               {
                 n: 2,

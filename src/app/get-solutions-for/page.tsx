@@ -64,7 +64,7 @@ export default function Page() {
                 <span style={{ color: "#4B101B" }}>Challenges</span>
               </h1>
               <p style={{ fontSize: "1.05rem", color: "#4B5563", lineHeight: 1.7, maxWidth: "600px" }}>
-                Whatever you&apos;re working through, Sakshi Shree&apos;s ancient wisdom has a doorway. Choose your challenge — we&apos;ll meet you there.
+                Whatever you&apos;re working through, Sakshi Shree&apos;s ancient wisdom has a doorway. Choose your challenge, we&apos;ll meet you there.
               </p>
             </div>
 
