@@ -692,13 +692,13 @@ export const EVENTS = [
   {
     slug: "shiksha-sewa-sankalp-mahotsav-2026",
     title: "Shiksha Sewa Sankalp Mahotsav",
-    description: "Join the Science Divine Foundation gathering on 13 December 2026. Contact us for the confirmed time, venue and registration details.",
+    description: "Join the Science Divine Foundation gathering on 13 December 2026 for a powerful session of Meditation, Pravachan & Divine Blessings with Sadguru Sakshi Shree.",
     date: "13th December 2026",
-    time: "Details to be confirmed",
-    location: "Contact us for venue details",
+    time: "9:30 AM",
+    location: "Siddha Sudarshan Sakshi Dham, Ghaziabad",
     status: "Available Now" as const,
     image: "/images/uploads/2025/02/mzlvjnkn-1-scaled.webp",
-    link: "/contact",
+    link: "/shiksha-sewa-sankalp-mahotsav",
   },
   {
     slug: "birthday-event",
