@@ -12,6 +12,7 @@ import {
   ShieldCheck,
   Users,
   CheckCircle2,
+  Megaphone,
 } from "lucide-react";
 import { SEWAS } from "@/lib/sewa";
 
@@ -31,7 +32,7 @@ const INITIATIVES = [
   },
   {
     icon: Heart,
-    title: "Swasthya Seva",
+    title: "Swasthya Sewa",
     tagline: "Care Closer to Home",
     achieved: null,
     goal: null,
@@ -112,6 +113,24 @@ const INITIATIVES = [
       "Youth & family conscious living workshops and discourses",
       "Mind-power meditation and self-transformation sessions",
       "Free distribution of Gita literature & wisdom guides",
+    ],
+  },
+  {
+    icon: Megaphone,
+    title: "Prachar-Prasar Sewa",
+    tagline: "Take wisdom to every home",
+    achieved: null,
+    goal: null,
+    donateUrl: "/prachar-prasar-sewa#contribution",
+    knowMoreSlug: "prachar-prasar-sewa",
+    image: "/images/living-the-moment/digital-reach.jpg",
+    imagePosition: "center center",
+    desc: "Help share Sadguru Sakshi Shree Ji’s teachings and Science Divine programs through digital communication and outreach.",
+    bulletPoints: [
+      "Digital campaigns and online promotion",
+      "Creative content and video production",
+      "Awareness for programs and events",
+      "Wider reach through websites and digital platforms",
     ],
   },
 ];

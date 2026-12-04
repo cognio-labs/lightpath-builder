@@ -2,7 +2,7 @@
 // Personal Session booking. Shared by the donate cards, the booking popup, the
 // /api/razorpay routes and the /admin panel. Table names match supabase/*.sql.
 
-export type SewaKey = "shiksha" | "annapurna" | "nirman" | "gita" | "session";
+export type SewaKey = "shiksha" | "annapurna" | "nirman" | "gita" | "session" | "gau" | "swasthya" | "prachar";
 export type DonationFrequency = "one_time" | "monthly";
 
 type SewaConfig = {
@@ -54,6 +54,21 @@ export const SEWAS: Record<SewaKey, SewaConfig> = {
     fixedAmount: 6100,
     kind: "booking",
     donatePath: "/book-session",
+  },
+  gau: {
+    label: "Gau Sewa",
+    table: "gau_sewa_donations",
+    donatePath: "/gau-sewa#contribution",
+  },
+  swasthya: {
+    label: "Swasthya Sewa",
+    table: "swasthya_seva_donations",
+    donatePath: "/swasthya-seva#contribution",
+  },
+  prachar: {
+    label: "Prachar-Prasar Sewa",
+    table: "prachar_prasar_sewa_donations",
+    donatePath: "/prachar-prasar-sewa#contribution",
   },
 };
 

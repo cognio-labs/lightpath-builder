@@ -93,8 +93,8 @@ const NEWS_MEDIA_ITEMS: NewsMediaItem[] = [
 const LIGHTBOX_ITEMS: LightboxImageItem[] = NEWS_MEDIA_ITEMS.map((item) => ({
   src: item.image,
   alt: `${item.outlet}, ${item.headline}`,
-  title: item.outlet,
-  subtitle: item.date,
+  title: `${item.outlet} · ${item.date}`,
+  subtitle: item.headline,
   width: item.width,
   height: item.height,
 }));
@@ -106,7 +106,9 @@ export function NewsCarouselSection() {
   const handleClose = React.useCallback(() => {
     setActiveIndex(null);
     requestAnimationFrame(() => {
-      triggerRef.current?.focus();
+      if (triggerRef.current?.isConnected) {
+        triggerRef.current.focus({ preventScroll: true });
+      }
     });
   }, []);
 
@@ -130,22 +132,24 @@ export function NewsCarouselSection() {
                 setActiveIndex(idx);
               }}
               aria-label={`View full news article: ${news.outlet}, ${news.headline}`}
-              className="card-premium rounded-2xl overflow-hidden bg-white border border-amber-200/80 shadow-sm hover:shadow-lg transition-all duration-300 group flex-none cursor-pointer text-left focus:outline-none focus-visible:ring-2 focus-visible:ring-[#B8860B]"
+              className="card-premium block rounded-2xl overflow-hidden bg-white border border-amber-200/80 shadow-sm hover:shadow-lg active:scale-[0.99] transition-all duration-300 group flex-none cursor-pointer text-left focus:outline-none focus-visible:ring-2 focus-visible:ring-[#B8860B]"
               style={{ width: "calc(25% - 18px)", minWidth: "220px" }}
             >
               {/* Image — same aspect-[4/3] as leader cards */}
               <div className="aspect-[4/3] bg-[#FAF7F2] relative overflow-hidden flex items-center justify-center p-2">
-                <Image
-                  src={news.image}
-                  alt={`${news.outlet}, ${news.headline}`}
-                  fill
-                  quality={85}
-                  sizes="(max-width: 640px) calc(100vw - 48px), (max-width: 1024px) 46vw, 23vw"
-                  className="w-full h-full object-contain rounded-lg transition-transform duration-500 group-hover:scale-105"
-                />
+                <div className="relative w-full h-full overflow-hidden rounded-lg">
+                  <Image
+                    src={news.image}
+                    alt={`${news.outlet}, ${news.headline}`}
+                    fill
+                    quality={85}
+                    sizes="(max-width: 640px) calc(100vw - 48px), (max-width: 1024px) 46vw, 23vw"
+                    className="object-contain transition-transform duration-500 ease-out group-hover:scale-105"
+                  />
+                </div>
                 <span
                   aria-hidden="true"
-                  className="absolute bottom-2.5 right-2.5 inline-flex items-center gap-1 rounded-full bg-black/70 text-white px-2.5 py-1 text-[11px] font-medium opacity-0 group-hover:opacity-100 group-focus-visible:opacity-100 transition-opacity duration-200 shadow-sm"
+                  className="absolute bottom-2.5 right-2.5 inline-flex items-center gap-1 rounded-full bg-black/70 text-white px-2.5 py-1 text-[11px] font-medium opacity-85 sm:opacity-0 sm:group-hover:opacity-100 sm:group-focus-visible:opacity-100 transition-opacity duration-200 shadow-sm pointer-events-none"
                 >
                   <Maximize2 className="w-3 h-3" />
                   View

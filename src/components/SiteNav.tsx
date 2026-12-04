@@ -27,6 +27,7 @@ import {
   ArrowRight,
   ShieldAlert,
   Building2,
+  Megaphone,
 } from "lucide-react";
 import { LOGO_URL, SOLUTION_TOPICS } from "@/data/content";
 
@@ -37,11 +38,12 @@ const aboutLinks = [
 
 const initiativeLinks = [
   { href: "/gau-sewa", label: "Gau Sewa", desc: "Nourishing fodder, veterinary care & safe shelter", icon: Heart },
-  { href: "/swasthya-seva", label: "Swasthya Seva", desc: "Community health camps & preventive care", icon: Activity },
+  { href: "/swasthya-seva", label: "Swasthya Sewa", desc: "Community health camps & preventive care", icon: Activity },
   { href: "/shiksha-sewa", label: "Shiksha Sewa", desc: "Free schooling for underprivileged children", icon: BookOpen },
   { href: "/annapurna-sewa", label: "Annapurna Sewa", desc: "Free daily nutritious meals for the needy", icon: Utensils },
   { href: "/nirman-sewa", label: "Nirman Sewa", desc: "Spiritual retreat & ashram infrastructure", icon: Building2 },
   { href: "/living-the-gita", label: "Living the Gita", desc: "Present-moment awareness & Gita wisdom", icon: Sparkles },
+  { href: "/prachar-prasar-sewa", label: "Prachar-Prasar Sewa", desc: "Digital communication & nationwide outreach", icon: Megaphone },
 ];
 
 const practiceLinks = [
@@ -631,7 +633,7 @@ export function SiteNav() {
                 Blog &amp; Articles
               </Link>
 
-              <MobileGroup label="Seva Initiatives">
+              <MobileGroup label="Sewa Initiatives">
                 <Link
                   href="/initiatives"
                   onClick={() => setOpen(false)}

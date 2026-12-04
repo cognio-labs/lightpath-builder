@@ -47,6 +47,7 @@ const P07_PATHS = [
   "/initiatives",
   "/gau-sewa",
   "/swasthya-seva",
+  "/prachar-prasar-sewa",
   "/har-ghar-shiksha",
   "/har-ghar-shiksha-volunteers",
   "/har-ghar-shiksha-donation",

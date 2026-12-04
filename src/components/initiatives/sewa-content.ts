@@ -21,7 +21,7 @@ export const sewaContent = {
     closing: "Help care for cows, one day at a time",
   },
   health: {
-    name: "Swasthya Seva", hindi: "स्वास्थ्य सेवा", slug: "swasthya-seva",
+    name: "Swasthya Sewa", hindi: "स्वास्थ्य सेवा", slug: "swasthya-seva",
     tagline: "CARE CLOSER TO HOME",
     intro: "Help bring basic health check-ups, health awareness and care guidance closer to communities.",
     pillars: ["Health Check-ups", "Health Awareness", "Follow-up Guidance", "Compassionate Care"],
@@ -36,7 +36,7 @@ export const sewaContent = {
     contribution: "Choose an amount to support community health outreach.",
     share: "Tell others about the initiative and how to get involved.",
     note: "Secure checkout opens through Razorpay. After payment, contact the Foundation if you need a receipt.",
-    faqIntro: "Swasthya Seva means health service. This initiative focuses on basic check-ups, health awareness and guidance on accessing further care.",
+    faqIntro: "Swasthya Sewa means health service. This initiative focuses on basic check-ups, health awareness and guidance on accessing further care.",
     faqQuestion: "How do I find a health camp?",
     faqAnswer: "Contact the Foundation to ask about upcoming camp dates, locations and available services.",
     closing: "Help bring healthcare closer to home",
