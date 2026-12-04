@@ -83,6 +83,15 @@
   background: linear-gradient(90deg, #560f1b 0%, #560f1b 26%, rgba(86, 15, 27, 0.85) 42%, rgba(86, 15, 27, 0.2) 60%, rgba(86, 15, 27, 0) 74%);
 }
 
+.hero.gauHero {
+  background-position: right center;
+  background-size: auto 75%;
+}
+
+.hero.gauHero .heroInner {
+  background: linear-gradient(90deg, #560f1b 0%, #560f1b 26%, rgba(86, 15, 27, .78) 39%, rgba(86, 15, 27, .2) 51%, transparent 59%);
+}
+
 .heroMobileMedia {
   display: none;
 }
@@ -93,6 +102,14 @@
   font-weight: 700;
   line-height: 1.4;
   letter-spacing: 0.01em;
+}
+
+.centerEyebrow {
+  display: flex;
+  width: 100%;
+  justify-content: center;
+  margin-bottom: .6rem;
+  text-align: center;
 }
 
 .hero .eyebrow,
@@ -506,6 +523,14 @@
     background: linear-gradient(90deg, #560f1bf5 0%, #560f1bdc 45%, #560f1b59 100%);
   }
 
+  .hero.gauHero {
+    background-size: auto 68%;
+  }
+
+  .hero.gauHero .heroInner {
+    background: linear-gradient(90deg, #560f1b 0%, #560f1b 31%, rgba(86, 15, 27, .68) 45%, transparent 58%);
+  }
+
   .visionSection {
     grid-template-columns: 1fr;
   }
@@ -548,6 +573,10 @@
     background: none;
   }
 
+  .hero.gauHero .heroInner {
+    background: none;
+  }
+
   .heroMobileMedia {
     display: block;
     width: 100%;
@@ -561,6 +590,11 @@
     max-height: 280px;
     object-fit: cover;
     object-position: right center;
+  }
+
+  .hero.gauHero .heroMobileMedia img {
+    max-height: 340px;
+    object-position: center;
   }
 
   .hero h1 {
@@ -648,3 +682,112 @@
     font-size: 0.8125rem;
   }
 }
+.support .container > .eyebrow,
+.involved .container > .eyebrow {
+  text-align: center;
+}
+
+.visionSection .healthVisionCard {
+  grid-template-columns: minmax(0, 1fr);
+}
+
+.visionSection .healthVisionCard .healthVisionImage {
+  order: -1;
+  min-height: 0;
+  aspect-ratio: 1.9;
+}
+
+.visionSection .healthVisionCard .healthVisionImage img {
+  object-position: center;
+}
+
+.faqGrid details {
+  min-width: 0;
+  padding: 14px 16px;
+  border: 1px solid #ead8c1;
+  border-radius: 10px;
+  background: #fff;
+}
+
+section.faq .faqGrid {
+  grid-template-columns: minmax(0, 1fr);
+  width: min(900px, 100%);
+  margin-inline: auto;
+}
+
+.faqGrid summary {
+  position: relative;
+  padding-right: 28px;
+  color: #521623;
+  font-weight: 700;
+  line-height: 1.45;
+  cursor: pointer;
+  list-style: none;
+  white-space: nowrap;
+}
+
+.faqGrid summary::-webkit-details-marker {
+  display: none;
+}
+
+.faqGrid summary::after {
+  position: absolute;
+  top: 0;
+  right: 0;
+  content: "+";
+  color: #a66d1c;
+  font-size: 1.2rem;
+  line-height: 1;
+}
+
+.faqGrid details[open] summary::after {
+  content: "−";
+}
+
+.faqGrid details > p {
+  margin: 8px 0 0;
+  color: #521623;
+  line-height: 1.55;
+}
+
+.faqGrid summary:focus-visible {
+  outline: 2px solid #d99b2b;
+  outline-offset: 3px;
+}
+
+@media (max-width: 650px) {
+  .visionSection .healthVisionCard {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .visionSection .healthVisionCard .healthVisionImage {
+    min-height: 0;
+    aspect-ratio: 1.75;
+  }
+
+  .visionSection .healthVisionCard .healthVisionImage img {
+    object-position: center;
+  }
+}
+
+@media (orientation: portrait) and (max-width: 760px) {
+  .faqGrid {
+    grid-template-columns: 1fr;
+  }
+
+  .faqGrid summary {
+    padding-right: 22px;
+    font-size: clamp(.68rem, 3.3vw, .9rem);
+    white-space: nowrap;
+  }
+}
+.closing.healthClosing {
+  box-sizing: border-box;
+  width: 100%;
+  min-height: 320px;
+  aspect-ratio: auto;
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-position: center;
+}
+

@@ -17,8 +17,7 @@ const projectHighlights = [
   { label: "Spiritual Campus in Vrindavan", icon: Landmark }, { label: "Eco-Friendly & Sustainable Design", icon: Leaf }, { label: "Community & Spiritual Learning", icon: UsersRound }, { label: "Gita Wisdom & Meditation Programs", icon: BookOpen }, { label: "Open to Diverse Communities", icon: HeartHandshake },
 ];
 const heroImage = "/images/nirman-sewa/sakshi-dham-hero-hd.webp";
-const transformationImage = "/images/nirman-sewa/sakshi-dham-transformation-hd.webp";
-const donationImage = "/images/nirman-sewa/sakshi-dham-donate-hd.webp";
+const transformationImage = "/images/nirman-sewa/sakshi-dham-transformation-courtyard.png";
 
 function SectionIntro({ eyebrow, title, children }: { eyebrow: string; title: string; children?: React.ReactNode }) {
   return <div className={styles.centerHeading}><p className={styles.kicker}>{eyebrow}</p><h2>{title}</h2>{children && <p>{children}</p>}</div>;
@@ -66,38 +65,31 @@ export default function NirmanSewaPage() {
         </div>
       </div>
 
-    {/* ── MAKE A CONTRIBUTION (Centered Donation Card) ── */}
-    <div className={styles.donationInline}>
-      <DonationForm
-        id="contribute"
-        title="Make a Contribution"
-        subtitle="Be a part of this sacred initiative and help create a lasting legacy."
-        sewa="nirman"
-      />
-    </div>
+      {/* ── MAKE A CONTRIBUTION (Centered Donation Card) ── */}
+      <div className={styles.donationInline}>
+        <DonationForm
+          id="contribute"
+          title="Make a Contribution"
+          subtitle="Be a part of this sacred initiative and help create a lasting legacy."
+          sewa="nirman"
+        />
+      </div>
     </section>
 
     <section className={styles.support}><SectionIntro eyebrow="THE CAMPUS" title="What your support will help create">Your contribution will help us build and develop this divine ashram with essential facilities for spiritual learning, meditation, retreats, and community living.</SectionIntro><div className={styles.facilityGrid}>{plannedFacilities.map(({ title, description, image, icon: Icon }) => <article className={styles.facilityCard} key={title}><div className={styles.facilityImage}><Image src={image} alt={`${title} proposed design`} fill sizes="(max-width: 680px) 100vw, (max-width: 1100px) 50vw, 25vw" /></div><div className={styles.facilityBody}><Icon aria-hidden="true" /><h3>{title}</h3><p>{description}</p></div></article>)}</div></section>
     <section className={styles.membership}><SectionIntro eyebrow="JOIN THE COMMUNITY" title="Membership details">Become a valued member and support the creation of Sakshi Dham International. Membership is available at the following contribution amounts.</SectionIntro><div className={styles.membershipGrid}>{membershipPlans.map(({ title, amount, icon: Icon }, index) => <article key={title} className={index === 0 ? styles.featuredMember : undefined}><Icon aria-hidden="true" /><div><h3>{title}</h3><strong>{amount}</strong></div></article>)}</div></section>
     <section className={styles.highlights}><SectionIntro eyebrow="THE PROMISE" title="A campus designed for conscious living" /><div className={styles.highlightGrid}>{projectHighlights.map(({ label, icon: Icon }) => <article key={label}><Icon aria-hidden="true" /><p>{label}</p></article>)}</div></section>
     <div className={styles.bottomCardsSection}>
-      <section className={styles.referenceVisual} aria-label="A place for inner transformation">
-        <div className={styles.artworkCopy}>
-          <h2>A PLACE FOR<br />INNER<br />TRANSFORMATION</h2>
-          <a className={styles.artworkCta} href="#contribute" aria-label="Donate now to Sakshi Dham International">DONATE NOW <span aria-hidden="true">→</span></a>
-        </div>
+      <section className={styles.referenceVisual} aria-label="LET'S BUILD A SACRED SPACE
+FOR A MORE CONSCIOUS WORLD
+Your contribution will help develop Sakshi Dham International in Vrindavan, a spiritual center dedicated to wisdom, inner transformation, and compassionate living.">
         <div className={styles.artworkMedia}>
-          <Image src={transformationImage} alt="A place for inner transformation at Sakshi Dham International" fill unoptimized quality={85} sizes="(max-width: 760px) 100vw, 1280px" />
+          <Image src={transformationImage} alt="Sakshi Dham International courtyard at sunset" fill unoptimized quality={85} sizes="(max-width: 760px) 100vw, 1280px" />
         </div>
-      </section>
-      <section className={styles.referenceVisualSecond} aria-label="Let's build a sacred space for a more conscious world">
-        <div className={`${styles.artworkCopy} ${styles.artworkCopySecond}`}>
+        <div className={styles.artworkCopy}>
           <h2>LET&apos;S BUILD A SACRED SPACE<br />FOR A MORE CONSCIOUS WORLD</h2>
           <p>Your contribution will help develop Sakshi Dham International in Vrindavan, a spiritual center dedicated to wisdom, inner transformation, and compassionate living.</p>
-          <a className={`${styles.artworkCta} ${styles.artworkCtaSecond}`} href="#contribute" aria-label="Donate now to Sakshi Dham International">DONATE NOW <span aria-hidden="true">→</span></a>
-        </div>
-        <div className={styles.artworkMedia}>
-          <Image src={donationImage} alt="Let's build a sacred space for a more conscious world at Sakshi Dham International" fill unoptimized quality={85} sizes="(max-width: 760px) 100vw, 1280px" />
+          <a className={styles.artworkCta} href="#contribute" aria-label="Donate now to Sakshi Dham International">DONATE NOW <span aria-hidden="true">→</span></a>
         </div>
       </section>
     </div>
