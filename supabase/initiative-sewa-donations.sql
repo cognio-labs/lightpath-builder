@@ -83,6 +83,12 @@ union all
 select 'nirman', count(*), coalesce(sum(amount), 0), 0
   from nirman_sewa_donations where status = 'paid'
 union all
+select 'gita', count(*), coalesce(sum(amount), 0), 0
+  from living_the_gita_donations where status = 'paid'
+union all
+select 'session', count(*), coalesce(sum(amount), 0), 0
+  from personal_session_bookings where status = 'paid'
+union all
 select 'gau', count(*), coalesce(sum(amount), 0), 0
   from gau_sewa_donations where status = 'paid'
 union all
