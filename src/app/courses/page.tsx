@@ -5,7 +5,7 @@ import { YouTubeEmbed } from "@/components/YouTubeEmbed";
 
 const COURSES_DATA = [
   {
-    slug: "design-your-destiny-2",
+    slug: "design-your-destiny-course",
     title: "Design Your Destiny",
     category: "Mastery Course",
     tagline: "Manifest your dreams & unlock your full potential",
@@ -19,7 +19,7 @@ const COURSES_DATA = [
     features: ["Manifest Dreams", "Emotional Balance", "Unlock Potential", "Daily Habits"],
   },
   {
-    slug: "science-of-joyful-living-march",
+    slug: "science-of-joyful-living-course",
     title: "Science of Joyful Living",
     category: "Life Transformation",
     tagline: "Discover tools for joy, purpose, and well-being",
@@ -31,34 +31,6 @@ const COURSES_DATA = [
     image: "/images/courses/science-of-joyful-living.jpg",
     objectPosition: "center 25%",
     features: ["Emotion Regulation", "Positive Mindset", "Lasting Happiness", "Self-Discovery"],
-  },
-  {
-    slug: "mind-power-meditation",
-    title: "Mind Power Meditation",
-    category: "Inner Awakening",
-    tagline: "Harness the untapped potential of your mind",
-    desc: "Mind Power Meditation is a transformative practice that harnesses the untapped potential of the mind to unlock inner strength, supreme clarity, emotional stability, and conscious manifestation abilities.",
-    level: "Beginner Level",
-    duration: "Ask for details",
-    price: 499,
-    originalPrice: 5100,
-    image: "/images/courses/mind-power-meditation.jpg",
-    objectPosition: "center 30%",
-    features: ["Manifest Your Reality", "Thought Science", "Blissful Living", "Inner Cleansing"],
-  },
-  {
-    slug: "sanjeevni-kriya-2",
-    title: "Sanjeevani Kriya",
-    category: "Sacred Breath & Energy",
-    tagline: "Revitalize your body, mind, and spirit",
-    desc: "Sanjeevani Kriya holds the key to a transformative journey towards love and divinity. This practice brings profound inner peace, soundness of body and mind, and facilitates realizing one’s true self.",
-    level: "Beginner Level",
-    duration: "Ask for details",
-    price: 459,
-    originalPrice: 5100,
-    image: "/images/courses/sanjeevani-kriya.jpg",
-    objectPosition: "center 25%",
-    features: ["Inner Peace & Clarity", "Balance Energy Centers", "Self-Realization", "Heart Chakra Activation"],
   },
 ];
 

@@ -73,6 +73,9 @@ const nextConfig: NextConfig = {
   },
   async redirects() {
     return [
+      { source: "/design-your-destiny-course/index.html", destination: "/design-your-destiny-course", permanent: true },
+      { source: "/science-of-joyful-living-course/index.html", destination: "/science-of-joyful-living-course", permanent: true },
+
       // ─────────────────────────────────────────────
       // PHASE 0 — Security: Hacked / spam URLs → /410
       // ─────────────────────────────────────────────
