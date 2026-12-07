@@ -41,7 +41,7 @@ export default async function Page({ searchParams }: { searchParams: Promise<Par
   const paymentId = params.payment_id ?? params.razorpay_payment_id;
 
   return (
-    <div className="min-h-[calc(100dvh-160px)] grid place-items-center px-4 py-20">
+    <div className="min-h-[calc(100dvh-160px)] grid place-items-center px-4 py-10">
       <div className="glass-card rounded-3xl p-10 max-w-lg text-center">
         <div className="w-16 h-16 mx-auto rounded-full gradient-bg text-white grid place-items-center mb-4">
           <CheckCircle2 size={32} />

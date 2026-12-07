@@ -175,7 +175,7 @@ function Hero() {
 function Vision() {
   const reduce = useReducedMotion();
   return (
-    <section className="bg-[#FCF8F1] pt-16 sm:pt-20 lg:pt-24 pb-6">
+    <section className="bg-[#FCF8F1] pt-10 sm:pt-12 pb-6">
       <div className="container-page grid lg:grid-cols-12 gap-10 lg:gap-16 items-center">
         <motion.div
           initial={reduce ? false : { opacity: 0, x: -40 }}
@@ -297,7 +297,7 @@ function ServiceInitiatives() {
     "lg:hidden absolute top-[26%] z-20 flex w-10 h-10 items-center justify-center rounded-full bg-white/95 border border-[#D4AF37]/50 text-[#521623] shadow-md transition-opacity disabled:opacity-0 disabled:pointer-events-none";
 
   return (
-    <section className="bg-[#FCF8F1] pt-14 sm:pt-16 pb-16 sm:pb-20 lg:pb-24">
+    <section className="bg-[#FCF8F1] py-10 sm:py-12">
       <div className="container-page">
         <Reveal>
           <Eyebrow>Our Service Initiatives</Eyebrow>
@@ -506,7 +506,7 @@ function JourneyTimeline() {
     "lg:hidden absolute top-0 z-30 flex w-10 h-10 items-center justify-center rounded-full bg-white/95 border border-[#D4AF37]/50 text-[#521623] shadow-md transition-opacity disabled:opacity-0 disabled:pointer-events-none";
 
   return (
-    <section className="relative overflow-hidden bg-[#FBF4E8] py-16 sm:py-20">
+    <section className="relative overflow-hidden bg-[#FBF4E8] py-10 sm:py-12">
       <img
         src="/images/about-movement/eint-daan.jpg"
         alt=""
@@ -661,7 +661,7 @@ function LivingTheGita() {
       />
       <div className="absolute inset-0 bg-[#4A0C1A]/75 backdrop-blur-[1px]" />
 
-      <div className="container-page relative py-20 sm:py-24 lg:py-28 flex justify-center">
+      <div className="container-page relative py-10 sm:py-12 flex justify-center">
         <div className="max-w-3xl mx-auto text-center flex flex-col items-center">
           <Reveal>
             <Eyebrow light center>Living the Gita Movement</Eyebrow>
@@ -695,7 +695,7 @@ function LivingTheGita() {
 
 function JourneyCta() {
   return (
-    <section className="relative overflow-hidden bg-[#FCF8F1] pt-16 sm:pt-20 pb-20 sm:pb-24 text-center">
+    <section className="relative overflow-hidden bg-[#FCF8F1] py-10 sm:py-12 text-center">
       <LotusIcon className="absolute left-1/2 -bottom-6 w-40 h-40 -translate-x-1/2 text-[#D4AF37]/15" />
       <div className="container-page relative">
         <Reveal delay={0.1}>

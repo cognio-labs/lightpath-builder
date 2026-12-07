@@ -11,7 +11,7 @@ const ICONS = {
 
 export default function BookingSteps() {
   return (
-    <section id="book" className="sd-paper scroll-mt-28 pb-14 sm:pb-16">
+    <section id="book" className="sd-paper scroll-mt-28 pb-10 sm:pb-12">
       <div className="sd-shell">
         <SectionHeading className="text-center text-[1.55rem] sm:text-[2rem]">Book in 3 Simple Steps</SectionHeading>
 

@@ -309,7 +309,7 @@ export default function Page() {
 
 
       {/* CTA */}
-      <section className="py-20" style={{ background: "linear-gradient(135deg, #FFFBF0, #FFF3D0)" }}>
+      <section className="py-10 sm:py-12" style={{ background: "linear-gradient(135deg, #FFFBF0, #FFF3D0)" }}>
         <div className="container-page text-center">
           <h2 className="font-display text-3xl md:text-4xl font-bold text-gray-900 mb-4">
             <SplitText

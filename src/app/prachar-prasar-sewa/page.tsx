@@ -18,6 +18,7 @@ import {
   Video,
 } from "lucide-react";
 import { DonationForm } from "@/components/donation/DonationForm";
+import SocialOrbit from "@/components/SocialOrbit";
 import styles from "./prachar-prasar.module.css";
 
 export const metadata: Metadata = {
@@ -175,31 +176,7 @@ export default function PracharPrasarSewaPage() {
           </div>
           <div className={styles.heroNote}><span className={styles.noteMark}>✦</span><p>Every program, teaching and message can transform a life. Your support helps carry it beyond the walls of our centres and into more homes.</p></div>
         </div>
-        <div className={styles.heroVisual} aria-label="Social media platforms for sharing the teachings">
-          <div className={styles.visualGlow} aria-hidden="true" />
-          <div className={styles.visualOrbit} aria-hidden="true" />
-          <div className={styles.visualCore}>
-            <span>PRACHAR · PRASAR</span>
-            <strong>Wisdom<br />for every home</strong>
-            <small>One message, many platforms</small>
-          </div>
-          <div className={`${styles.socialNode} ${styles.youtubeNode}`} aria-label="YouTube">
-            <span className={`${styles.socialMark} ${styles.youtubeMark}`}><svg viewBox="0 0 32 24" aria-hidden="true"><path d="M31.3 3.8a4 4 0 0 0-2.8-2.8C26 .3 16 .3 16 .3S6 .3 3.5 1A4 4 0 0 0 .7 3.8 41 41 0 0 0 0 12a41 41 0 0 0 .7 8.2 4 4 0 0 0 2.8 2.8c2.5.7 12.5.7 12.5.7s10 0 12.5-.7a4 4 0 0 0 2.8-2.8A41 41 0 0 0 32 12a41 41 0 0 0-.7-8.2Z" /><path className={styles.playGlyph} d="m13 17.2 8-5.2-8-5.2v10.4Z" /></svg></span>
-            <span>YouTube</span>
-          </div>
-          <div className={`${styles.socialNode} ${styles.instagramNode}`} aria-label="Instagram">
-            <span className={`${styles.socialMark} ${styles.instagramMark}`}><svg viewBox="0 0 36 36" aria-hidden="true"><rect x="3" y="3" width="30" height="30" rx="9" /><circle cx="18" cy="18" r="7" /><circle className={styles.instagramDot} cx="27" cy="9.5" r="1.8" /></svg></span>
-            <span>Instagram</span>
-          </div>
-          <div className={`${styles.socialNode} ${styles.facebookNode}`} aria-label="Facebook">
-            <span className={`${styles.socialMark} ${styles.facebookMark}`}><svg viewBox="0 0 36 36" aria-hidden="true"><circle cx="18" cy="18" r="18" /><path d="M20.8 31V19.5h3.9l.6-4.5h-4.5v-2.9c0-1.3.4-2.2 2.3-2.2h2.4v-4A31 31 0 0 0 22 5.7c-3.5 0-5.9 2.1-5.9 6.1V15h-4v4.5h4V31h4.7Z" /></svg></span>
-            <span>Facebook</span>
-          </div>
-          <div className={`${styles.socialNode} ${styles.googleNode}`} aria-label="Google Ads">
-            <span className={`${styles.socialMark} ${styles.googleMark}`}><svg viewBox="0 0 36 36" aria-hidden="true"><path d="M12 4.8a7 7 0 0 1 12.1 0l10.2 17.7a7 7 0 0 1-12.1 7L12 11.8a7 7 0 0 1 0-7Z" /><path d="M24.1 4.8a7 7 0 0 0-12.1 0L1.8 22.5a7 7 0 0 0 12.1 7L24.1 11.8a7 7 0 0 0 0-7Z" /><circle cx="7.8" cy="26" r="6.5" /></svg></span>
-            <span>Google Ads</span>
-          </div>
-        </div>
+        <SocialOrbit />
       </section>
 
       <section id="why-it-matters" className={styles.whySection}>

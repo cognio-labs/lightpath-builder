@@ -312,7 +312,7 @@ export default function InspirationalQuotesSection() {
         .iq-editorial-section {
           position: relative;
           width: 100%;
-          padding: 80px 0 100px;
+          padding: 44px 0 48px;
           background: #FAF8F5;
           scroll-margin-top: 100px;
         }
@@ -321,7 +321,7 @@ export default function InspirationalQuotesSection() {
         .iq-header-wrap {
           text-align: center;
           max-width: 820px;
-          margin: 0 auto 64px auto;
+          margin: 0 auto 32px auto;
           padding: 0 20px;
         }
         .iq-eyebrow {

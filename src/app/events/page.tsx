@@ -82,11 +82,11 @@ export default function Page() {
               >
                 <div>
                   {/* Event Thumbnail */}
-                  <div className="relative aspect-[16/10] overflow-hidden bg-amber-50">
+                  <div className="relative aspect-[16/9] overflow-hidden bg-amber-50">
                     <img loading="lazy" decoding="async"
                       src={e.image}
                       alt={e.title}
-                      className="w-full h-full object-cover object-top group-hover:scale-105 transition-transform duration-500"
+                      className="w-full h-full object-cover object-center group-hover:scale-105 transition-transform duration-500"
                     />
                     <div className="absolute top-3 left-3 z-10">
                       <span

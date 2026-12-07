@@ -9,8 +9,8 @@ import {
   Building2,
   Heart,
   Maximize2,
+  Megaphone,
   Sparkles,
-  Sun,
   UtensilsCrossed,
 } from "lucide-react";
 import { ImageLightbox, type LightboxImageItem } from "@/components/ImageLightbox";
@@ -101,16 +101,16 @@ const HOMEPAGE_INITIATIVES: InitiativeCardItem[] = [
     Icon: Activity,
   },
   {
-    title: "Dhyan Sewa",
-    tagline: "Spreading the light, sharing the wisdom",
+    title: "Prachar-Prasar Sewa",
+    tagline: "Take wisdom to every home",
     description:
-      "Organizing meditation workshops, silence retreats, and mindfulness shivirs so seekers everywhere can experience inner peace and spiritual clarity.",
-    href: "/dhyan-sewa",
-    image: "/images/volunteer/adhyatmik-seva.webp",
-    alt: "Dhyan Sewa - Meditation Workshops & Spiritual Retreats",
-    width: 960,
-    height: 535,
-    Icon: Sun,
+      "Help share Sadguru Sakshi Shree Ji’s teachings and Science Divine programs through digital communication, creative outreach, and wider awareness.",
+    href: "/prachar-prasar-sewa",
+    image: "/images/living-the-moment/digital-reach.jpg",
+    alt: "Prachar-Prasar Sewa - Sharing Wisdom Through Digital Outreach",
+    width: 1024,
+    height: 768,
+    Icon: Megaphone,
   },
 ];
 

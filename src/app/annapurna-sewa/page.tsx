@@ -257,8 +257,8 @@ export default function AnnapurnaSewaPage() {
     {/* ══════════════════════════════════════════════════════
         WHAT YOUR SUPPORT PROVIDES, Exact 1:1 Replicate of User's Image 2
     ══════════════════════════════════════════════════════ */}
-    <section className="py-14 sm:py-18 px-4 sm:px-6 lg:px-8 bg-[#FFF9EE]" id="what-we-provide">
-      <div className="max-w-[1340px] mx-auto">
+    <section className="py-10 sm:py-12 px-4 sm:px-6 lg:px-8 bg-[#FFF9EE]" id="what-we-provide">
+      <div className="max-w-[1200px] mx-auto">
         <div className="text-center max-w-3xl mx-auto mb-10 sm:mb-12 space-y-2">
           <h2 className="font-serif text-2xl sm:text-3xl md:text-4xl font-extrabold text-[#741E23] tracking-wide uppercase">
             WHAT YOUR SUPPORT PROVIDES

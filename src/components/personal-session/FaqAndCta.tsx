@@ -9,7 +9,7 @@ export default function FaqAndCta() {
   const [open, setOpen] = useState<number | null>(0);
 
   return (
-    <section id="faq" className="sd-paper pb-14 sm:pb-16">
+    <section id="faq" className="sd-paper pb-10 sm:pb-12">
       <div className="sd-shell">
         <div className="rounded-2xl border border-cream-300/70 bg-white p-6 shadow-ps-card">
           <SectionHeading as="h3" className="text-xl sm:text-2xl">

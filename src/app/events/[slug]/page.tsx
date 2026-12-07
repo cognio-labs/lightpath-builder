@@ -34,7 +34,7 @@ export default async function EventPage({ params }: Props) {
 
   return (
     <div className="bg-gradient-to-b from-[#FFFDF9] to-white">
-      <section className="container-page pt-28 pb-12 sm:pt-32">
+      <section className="container-page py-10 sm:py-12">
         <Link href="/events" className="mb-6 inline-flex items-center gap-1.5 text-sm font-semibold text-[#8B6914] hover:text-[#521623]">
           <ArrowLeft size={15} /> All events
         </Link>
@@ -113,7 +113,7 @@ export default async function EventPage({ params }: Props) {
       )}
 
       {event.gallery.length > 0 && (
-        <section className="container-page pb-16">
+        <section className="container-page pb-10 sm:pb-12">
           <h2 className="mb-5 font-serif text-2xl font-bold text-[#521623]">{upcoming ? "Glimpses" : "Event Recap"}</h2>
           <div className="grid grid-cols-2 gap-3 sm:grid-cols-3 lg:grid-cols-4">
             {event.gallery.map((url) => (

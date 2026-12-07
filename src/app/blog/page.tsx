@@ -67,8 +67,8 @@ export default async function BlogListingPage({ searchParams }: PageProps) {
       {/* ════════════════════════════════════
           TOP HEADER BANNER (Soft Pink Theme)
       ════════════════════════════════════ */}
-      <section className="bg-[#FDF0F0] py-12 lg:py-16 border-b border-rose-100">
-        <div className="max-w-[1320px] mx-auto px-4 sm:px-6 lg:px-8 space-y-6">
+      <section className="bg-[#FDF0F0] py-10 sm:py-12 border-b border-rose-100">
+        <div className="max-w-[1200px] mx-auto px-4 sm:px-6 lg:px-8 space-y-6">
           <div className="space-y-2">
             <h1 className="font-serif font-bold text-3xl sm:text-4xl lg:text-5xl text-[#1A202C] tracking-tight">
               Science Divine Foundation
@@ -86,7 +86,7 @@ export default async function BlogListingPage({ searchParams }: PageProps) {
       {/* ════════════════════════════════════
           CATEGORY & SEARCH BAR
       ════════════════════════════════════ */}
-      <div id="articles" className="max-w-[1320px] mx-auto px-4 sm:px-6 lg:px-8 pt-8 pb-4 scroll-mt-24">
+      <div id="articles" className="max-w-[1200px] mx-auto px-4 sm:px-6 lg:px-8 pt-6 pb-4 scroll-mt-24">
         <div className="flex flex-col lg:flex-row lg:items-center justify-between gap-5 border-b border-gray-100 pb-6">
           {/* Category Filter Pills */}
           <nav aria-label="Blog categories" className="flex flex-wrap items-center gap-2 sm:gap-2.5 flex-1 min-w-0">
@@ -128,9 +128,9 @@ export default async function BlogListingPage({ searchParams }: PageProps) {
       {/* ════════════════════════════════════
           ARTICLES GRID
       ════════════════════════════════════ */}
-      <main className="max-w-[1320px] mx-auto px-4 sm:px-6 lg:px-8 py-8 space-y-12">
+      <main className="max-w-[1200px] mx-auto px-4 sm:px-6 lg:px-8 py-8 space-y-10">
         {filteredPosts.length === 0 ? (
-          <div className="text-center py-16 bg-gray-50 rounded-2xl border border-gray-200 p-8 space-y-3">
+          <div className="text-center py-10 bg-gray-50 rounded-2xl border border-gray-200 p-8 space-y-3">
             <p className="text-base font-bold text-gray-800">No articles found</p>
             <p className="text-xs text-gray-500">Try adjusting your search terms or category selection.</p>
             <Link

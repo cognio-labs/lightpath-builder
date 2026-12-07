@@ -92,7 +92,7 @@ export default function Page() {
   return (
     <div style={{ background: "#FFFFFF", color: "#1E293B", fontFamily: "'Inter', sans-serif" }}>
       {/* Hero Header */}
-      <section style={{ background: "linear-gradient(135deg, #0F172A 0%, #1E293B 50%, #0F172A 100%)", paddingTop: "140px", paddingBottom: "80px", position: "relative", overflow: "hidden" }}>
+      <section style={{ background: "linear-gradient(135deg, #0F172A 0%, #1E293B 50%, #0F172A 100%)", paddingTop: "48px", paddingBottom: "48px", position: "relative", overflow: "hidden" }}>
         <div style={{ position: "absolute", top: "-100px", right: "-100px", width: "400px", height: "400px", background: "radial-gradient(circle, rgba(212,175,55,0.12) 0%, transparent 70%)", borderRadius: "50%", pointerEvents: "none" }} />
         <div className="container-page" style={{ position: "relative", zIndex: 1 }}>
           <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(320px, 1fr))", gap: "40px", alignItems: "center" }}>
@@ -290,7 +290,7 @@ export default function Page() {
       </section>
 
       {/* Pricing / Booking slot Widget */}
-      <section id="payment" style={{ background: "linear-gradient(135deg, #FFFDF9 0%, #FFF9EC 100%)", padding: "80px 0", borderTop: "1px solid #F1E9D2", borderBottom: "1px solid #F1E9D2" }}>
+      <section id="payment" style={{ background: "linear-gradient(135deg, #FFFDF9 0%, #FFF9EC 100%)", padding: "44px 0", borderTop: "1px solid #F1E9D2", borderBottom: "1px solid #F1E9D2" }}>
         <div className="container-page" style={{ maxWidth: "640px", textAlign: "center" }}>
           <span style={{ fontSize: "12px", color: "#D4AF37", fontWeight: 700, textTransform: "uppercase", letterSpacing: "0.15em" }}>Reserve Slot</span>
           <h2 style={{ fontFamily: "'Playfair Display', serif", fontSize: "2rem", fontWeight: 700, color: "#0F172A", marginTop: "8px", marginBottom: "28px" }}>To Book the session</h2>

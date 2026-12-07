@@ -28,7 +28,7 @@ export function PageHero({
           className="absolute top-0 right-0 w-2/3 h-full pointer-events-none opacity-30"
           style={{ background: "radial-gradient(ellipse at top right, rgba(212,175,55,0.25), transparent 70%)" }}
         />
-        <div className="container-page relative py-10 md:py-14">
+        <div className="container-page relative py-8 md:py-10">
           <div className={`grid md:grid-cols-2 gap-8 items-center ${imageSide === "left" ? "md:grid-flow-row" : ""}`}>
             <div className={`space-y-4 ${imageSide === "left" ? "md:order-2" : "md:order-1"}`}>
               {eyebrow && (
@@ -86,7 +86,7 @@ export function PageHero({
       <div className="absolute -bottom-16 -left-16 w-64 h-64 rounded-full opacity-10 animate-glow-pulse"
         style={{ background: "radial-gradient(circle, #521623, transparent 70%)" }} />
 
-      <div className="container-page relative py-10 md:py-14 text-center max-w-4xl mx-auto">
+      <div className="container-page relative py-8 md:py-10 text-center max-w-4xl mx-auto">
         {eyebrow && (
           <div className="inline-flex items-center mb-3 animate-fade-in">
             <span className="text-xs font-bold uppercase tracking-widest text-amber-700">{eyebrow}</span>

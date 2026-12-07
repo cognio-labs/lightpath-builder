@@ -49,7 +49,7 @@ export default function Page() {
     <div style={{ background: W, color: T, fontFamily: "'Inter', sans-serif" }}>
 
       {/* HERO */}
-      <section style={{ background: `linear-gradient(135deg, ${H} 0%, ${H2} 55%, #3B0F82 100%)`, paddingTop: "135px", paddingBottom: "90px", position: "relative", overflow: "hidden" }}>
+      <section style={{ background: `linear-gradient(135deg, ${H} 0%, ${H2} 55%, #3B0F82 100%)`, paddingTop: "48px", paddingBottom: "48px", position: "relative", overflow: "hidden" }}>
         <div style={{ position: "absolute", top: "-80px", right: "-60px", width: "500px", height: "500px", background: "radial-gradient(circle, rgba(124,58,237,0.18) 0%, transparent 70%)", borderRadius: "50%", pointerEvents: "none" }} />
         <div style={{ position: "absolute", bottom: "-60px", left: "5%", width: "300px", height: "300px", background: "radial-gradient(circle, rgba(212,175,55,0.10) 0%, transparent 70%)", borderRadius: "50%", pointerEvents: "none" }} />
         <div style={{ position: "absolute", top: "20%", left: "5%", fontSize: "8rem", opacity: 0.03, pointerEvents: "none", userSelect: "none" }}>⭐</div>

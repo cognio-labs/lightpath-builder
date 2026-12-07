@@ -697,7 +697,7 @@ export const EVENTS = [
     time: "9:30 AM",
     location: "Siddha Sudarshan Sakshi Dham, Ghaziabad",
     status: "Available Now" as const,
-    image: "/images/uploads/2025/02/mzlvjnkn-1-scaled.webp",
+    image: "/images/events/shiksha-sewa-sankalp-mahotsav-2026.jpg",
     link: "/shiksha-sewa-sankalp-mahotsav",
   },
   {
@@ -708,7 +708,7 @@ export const EVENTS = [
     time: "10:00 AM",
     location: "Siddha Sudarshan Sakshi Dham, 8, Avantika, Chiranjeev Vihar, Ghaziabad",
     status: "Completed" as const,
-    image: "/images/uploads/2025/02/mzlvjnkn-1-scaled.webp",
+    image: "/images/events/shiksha-sewa-sankalp-mahotsav-2026.jpg",
     link: "/birthday-event",
   },
   {

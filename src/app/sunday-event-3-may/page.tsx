@@ -71,7 +71,7 @@ export default function Page() {
     <div style={{ background: W, color: T, fontFamily: "'Inter', sans-serif" }}>
 
       {/* HERO */}
-      <section style={{ background: `linear-gradient(135deg, ${H} 0%, ${H2} 60%, #073D1A 100%)`, paddingTop: "140px", paddingBottom: "80px", position: "relative", overflow: "hidden" }}>
+      <section style={{ background: `linear-gradient(135deg, ${H} 0%, ${H2} 60%, #073D1A 100%)`, paddingTop: "48px", paddingBottom: "48px", position: "relative", overflow: "hidden" }}>
         <div style={{ position: "absolute", top: "-120px", right: "-80px", width: "500px", height: "500px", background: "radial-gradient(circle, rgba(74,222,128,0.10) 0%, transparent 70%)", borderRadius: "50%", pointerEvents: "none" }} />
         <div style={{ position: "absolute", bottom: "-80px", left: "-60px", width: "350px", height: "350px", background: "radial-gradient(circle, rgba(212,175,55,0.08) 0%, transparent 70%)", borderRadius: "50%", pointerEvents: "none" }} />
         <div className="container-page" style={{ position: "relative", zIndex: 1 }}>

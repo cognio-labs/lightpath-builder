@@ -162,9 +162,9 @@ export default function HomePage() {
             aria-hidden="true"
           />
 
-          <div className="mh-hero-grid relative mx-auto grid max-w-6xl grid-cols-1 items-end gap-4 px-4 pt-6 sm:px-6 sm:pt-8 lg:min-h-[calc(100svh-73px)] lg:grid-cols-12 lg:items-center lg:gap-8 lg:pt-0">
+          <div className="mh-hero-grid relative mx-auto grid max-w-[1200px] grid-cols-1 items-end gap-4 px-4 pt-6 sm:px-6 sm:pt-8 lg:grid-cols-12 lg:items-center lg:gap-8 lg:py-10">
             {/* Left Copy */}
-            <div className="relative z-10 pb-2 lg:col-span-7 lg:self-center lg:max-w-[40rem] lg:pb-16 lg:pt-12 xl:pb-20 xl:pt-14">
+            <div className="relative z-10 pb-2 lg:col-span-7 lg:self-center lg:max-w-[40rem] lg:py-6">
               <div className="flex flex-wrap items-center gap-2.5">
                 <span className="inline-flex items-center gap-1.5 rounded-full bg-[#5E1216] px-3.5 py-1 text-[11px] font-semibold uppercase tracking-[0.16em] text-[#F2C97D]">
                   <Sparkles className="h-3.5 w-3.5" />
@@ -376,7 +376,7 @@ export default function HomePage() {
 
         {/* A CELEBRATION FILLED WITH LOVE & JOY */}
         <section
-          className="mh-invite-section relative overflow-hidden py-14 sm:py-20 lg:py-24"
+          className="mh-invite-section relative overflow-hidden py-10 sm:py-12"
           style={{
             backgroundColor: "#F8EEDC",
             backgroundImage: `radial-gradient(ellipse 60% 55% at 50% 50%, rgba(253,248,239,0.92), rgba(253,248,239,0) 75%), ${LOTUS_PATTERN}`,
@@ -475,7 +475,7 @@ export default function HomePage() {
         {/* CELEBRATION SCHEDULE */}
         <section
           id="schedule"
-          className="relative scroll-mt-20 overflow-hidden py-14 text-[#FDF8EF] sm:py-20 lg:py-24"
+          className="relative scroll-mt-20 overflow-hidden py-10 sm:py-12 text-[#FDF8EF]"
           style={{
             backgroundColor: "#2B0A0C",
             backgroundImage: `radial-gradient(ellipse 70% 60% at 50% 0%, rgba(122,27,31,0.9), rgba(43,10,12,0) 70%), radial-gradient(ellipse 50% 40% at 50% 100%, rgba(212,150,53,0.18), rgba(43,10,12,0) 70%), ${JAALI_PATTERN}`,
@@ -523,7 +523,7 @@ export default function HomePage() {
         {/* PREVIOUS EVENT GLIMPSES (GALLERY SECTION) */}
         <section
           id="glimpses"
-          className="relative scroll-mt-20 overflow-hidden pb-12 pt-14 sm:pb-16 sm:pt-20"
+          className="relative scroll-mt-20 overflow-hidden py-10 sm:py-12"
           style={{
             backgroundColor: "#FBF3E4",
             backgroundImage: `radial-gradient(ellipse 65% 50% at 50% 38%, rgba(255,252,246,0.95), rgba(255,252,246,0) 72%), linear-gradient(180deg, rgba(246,231,204,0.0) 0%, rgba(242,201,125,0.22) 100%), ${RANGOLI_PATTERN}`,
@@ -563,7 +563,7 @@ export default function HomePage() {
         {/* ABOUT SADGURU SAKSHI SHREE & SCIENCE DIVINE FOUNDATION */}
         <section
           id="about"
-          className="relative scroll-mt-20 bg-[#F6ECDA]/45 py-12 sm:py-24"
+          className="relative scroll-mt-20 bg-[#F6ECDA]/45 py-10 sm:py-12"
           style={{ backgroundImage: MANDALA_PATTERN, backgroundSize: "80px 80px" }}
         >
           <Toran scallop="#EBD3A6" />
@@ -638,7 +638,7 @@ export default function HomePage() {
         {/* CELEBRATE WITH FAMILY + EVENT DETAILS */}
         <section
           id="venue"
-          className="relative scroll-mt-20 py-12 sm:py-24"
+          className="relative scroll-mt-20 py-10 sm:py-12"
           style={{ backgroundImage: DOT_PATTERN, backgroundSize: "22px 22px" }}
         >
           <Toran scallop="#EBD3A6" />
@@ -772,7 +772,7 @@ export default function HomePage() {
         {/* FAQ SECTION */}
         <section
           id="faq"
-          className="relative scroll-mt-20 overflow-hidden py-12 sm:py-24"
+          className="relative scroll-mt-20 overflow-hidden py-10 sm:py-12"
           style={{
             backgroundColor: "#FBF3E4",
             backgroundImage:

@@ -199,7 +199,7 @@ export default function ShikshaSewaPage() {
 
         {/* Content Layer: Heading on mobile */}
         <div
-          className="relative max-w-7xl mx-auto px-5 pr-14 sm:pr-8 sm:px-8 lg:px-12 pt-8 pb-3 sm:py-14 lg:py-20 flex flex-col md:flex-row items-center justify-between gap-6 sm:gap-8"
+          className="relative max-w-[1200px] mx-auto px-5 pr-14 sm:pr-8 sm:px-8 py-8 sm:py-10 flex flex-col md:flex-row items-center justify-between gap-6 sm:gap-8"
           style={{ zIndex: 4 }}
         >
           {/* Top on mobile, Left on desktop: Heading & Description */}
@@ -258,8 +258,8 @@ export default function ShikshaSewaPage() {
       {/* ══════════════════════════════════════════════════════
           3. OUR VISION SECTION
       ══════════════════════════════════════════════════════ */}
-      <section id="vision" className="py-14 sm:py-20 lg:py-28 bg-[#FFFDF9] relative">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <section id="vision" className="py-10 sm:py-12 bg-[#FFFDF9] relative">
+        <div className="max-w-[1200px] mx-auto px-4 sm:px-6 lg:px-8">
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 sm:gap-12 lg:gap-16 items-center">
             {/* Left Text */}
             <div className="lg:col-span-6 space-y-4 sm:space-y-6">
@@ -311,8 +311,8 @@ export default function ShikshaSewaPage() {
       {/* ══════════════════════════════════════════════════════
           4. OUR APPROACH SECTION
       ══════════════════════════════════════════════════════ */}
-      <section id="approach" className="py-14 sm:py-20 lg:py-28 bg-[#FAF6F0] relative">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <section id="approach" className="py-10 sm:py-12 bg-[#FAF6F0] relative">
+        <div className="max-w-[1200px] mx-auto px-4 sm:px-6 lg:px-8">
           {/* Section Header */}
           <div className="text-center max-w-3xl mx-auto mb-10 sm:mb-16 space-y-2.5 sm:space-y-3">
             <div className="inline-flex items-center justify-center gap-3">
@@ -377,8 +377,8 @@ export default function ShikshaSewaPage() {
       {/* ══════════════════════════════════════════════════════
           5. THE CHALLENGE SECTION
       ══════════════════════════════════════════════════════ */}
-      <section className="py-14 sm:py-20 lg:py-28 bg-[#FFFDF9] relative">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <section className="py-10 sm:py-12 bg-[#FFFDF9] relative">
+        <div className="max-w-[1200px] mx-auto px-4 sm:px-6 lg:px-8">
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 sm:gap-10 items-center">
             {/* Column 1: The Challenge List (Left) */}
             <div className="lg:col-span-4 space-y-5 sm:space-y-6">
@@ -442,8 +442,8 @@ export default function ShikshaSewaPage() {
       {/* ══════════════════════════════════════════════════════
           6. OUR ACHIEVEMENTS SECTION
       ══════════════════════════════════════════════════════ */}
-      <section id="achievements" className="py-14 sm:py-20 lg:py-24 bg-[#FAF6F0] relative">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <section id="achievements" className="py-10 sm:py-12 bg-[#FAF6F0] relative">
+        <div className="max-w-[1200px] mx-auto px-4 sm:px-6 lg:px-8">
           {/* Section Header */}
           <div className="text-center mb-8 sm:mb-14">
             <div className="inline-flex items-center justify-center gap-3">
@@ -483,8 +483,8 @@ export default function ShikshaSewaPage() {
       {/* ══════════════════════════════════════════════════════
           7. JOIN OUR MOVEMENT / DONATION SECTION, Replicated to match Reference Image
       ══════════════════════════════════════════════════════ */}
-      <section id="donate" className="py-14 sm:py-20 lg:py-24 bg-[#FAF6F0] relative">
-        <div className="max-w-[1400px] mx-auto px-3 sm:px-6 lg:px-8">
+      <section id="donate" className="py-10 sm:py-12 bg-[#FAF6F0] relative">
+        <div className="max-w-[1200px] mx-auto px-3 sm:px-6 lg:px-8">
           {/* Main Deep Maroon Banner Card */}
           <div className="rounded-[32px] bg-[#4E0E18] text-white shadow-2xl relative overflow-hidden border border-amber-900/30 p-4 sm:p-6 lg:p-7">
             {/* Background Glow */}

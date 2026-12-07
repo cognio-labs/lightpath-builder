@@ -82,7 +82,7 @@ export default function Page() {
   return (
     <div style={{ background: "#FFFFFF", color: "#1E293B", fontFamily: "'Inter', sans-serif" }}>
       {/* Hero Section */}
-      <section style={{ background: "linear-gradient(135deg, #FAF8FF 0%, #F5F3FF 50%, #FAF8FF 100%)", paddingTop: "140px", paddingBottom: "80px", borderBottom: "1px solid #E9D5FF", position: "relative", overflow: "hidden" }}>
+      <section style={{ background: "linear-gradient(135deg, #FAF8FF 0%, #F5F3FF 50%, #FAF8FF 100%)", paddingTop: "48px", paddingBottom: "48px", borderBottom: "1px solid #E9D5FF", position: "relative", overflow: "hidden" }}>
         <div style={{ position: "absolute", top: "-100px", right: "-100px", width: "400px", height: "400px", background: "radial-gradient(circle, rgba(168,85,247,0.08) 0%, transparent 70%)", borderRadius: "50%", pointerEvents: "none" }} />
         <div className="container-page" style={{ position: "relative", zIndex: 1 }}>
           <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(320px, 1fr))", gap: "40px", alignItems: "center" }}>
@@ -186,7 +186,7 @@ export default function Page() {
       </section>
 
       {/* Master Quote Block */}
-      <section style={{ background: "#FFFFFF", padding: "100px 0" }}>
+      <section style={{ background: "#FFFFFF", padding: "44px 0" }}>
         <div className="container-page">
           <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(320px, 1fr))", gap: "48px", alignItems: "center" }}>
             <div style={{ textAlign: "center", background: "#FAF9F6", borderRadius: "24px", padding: "20px" }}>
@@ -249,7 +249,7 @@ export default function Page() {
       </section>
 
       {/* Enroll Widget */}
-      <section style={{ background: "linear-gradient(135deg, #FAF8FF 0%, #FAF6FF 100%)", padding: "80px 0", borderTop: "1px solid #E9D5FF", borderBottom: "1px solid #E9D5FF" }}>
+      <section style={{ background: "linear-gradient(135deg, #FAF8FF 0%, #FAF6FF 100%)", padding: "44px 0", borderTop: "1px solid #E9D5FF", borderBottom: "1px solid #E9D5FF" }}>
         <div className="container-page" style={{ maxWidth: "700px", textAlign: "center" }}>
           <span style={{ fontSize: "12px", color: "#521623", fontWeight: 700, textTransform: "uppercase", letterSpacing: "0.15em" }}>Enroll Today</span>
           <h2 style={{ fontFamily: "'Playfair Display', serif", fontSize: "2rem", fontWeight: 700, color: "#0F172A", marginTop: "8px", marginBottom: "16px" }}>TAKE CONTROL OF YOUR LIFE</h2>
@@ -268,7 +268,7 @@ export default function Page() {
       </section>
 
       {/* App Download widget */}
-      <section style={{ background: "#0F172A", color: "#FFFFFF", padding: "80px 0" }}>
+      <section style={{ background: "#0F172A", color: "#FFFFFF", padding: "44px 0" }}>
         <div className="container-page">
           <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(300px, 1fr))", gap: "40px", alignItems: "center" }}>
             <div>

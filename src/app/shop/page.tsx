@@ -172,7 +172,7 @@ export default function Page() {
       </section>
 
       {/* App CTA */}
-      <section className="py-14 bg-white">
+      <section className="py-10 sm:py-12 bg-white">
         <div className="container-page text-center">
           <p className="text-sm text-gray-500 mb-3">Download the app to get exclusive access</p>
           <a

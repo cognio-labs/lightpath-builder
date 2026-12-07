@@ -12,7 +12,7 @@ const ICONS = {
 
 export default function SessionFlow() {
   return (
-    <section id="process" className="sd-paper pt-14 pb-4 sm:pt-16">
+    <section id="process" className="sd-paper pt-10 pb-4 sm:pt-12">
       <div className="sd-shell">
         <SectionHeading className="text-center text-[1.55rem] sm:text-[2rem]">
           What Happens in Your Personal Session?

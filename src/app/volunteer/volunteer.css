@@ -32,13 +32,9 @@
 /* ── Shared Layout Container ────────────────────────────── */
 .vp-wrap {
   width: 100%;
-  max-width: 1380px;
+  max-width: 1200px;
   margin: 0 auto;
-  padding: 0 32px;
-}
-
-@media (min-width: 2160px) {
-  .vp-wrap { max-width: 1720px; }
+  padding: 0 24px;
 }
 
 /* ── Typography & Headers ───────────────────────────────── */
@@ -100,7 +96,7 @@
 /* ── Hero Content Body (Two-Column Grid) ────────────────── */
 .vp-hero-body {
   width: 100%;
-  padding: clamp(28px, 4vw, 56px) 0 clamp(44px, 5vw, 72px);
+  padding: clamp(24px, 3vw, 40px) 0 clamp(32px, 4vw, 48px);
 }
 
 .vp-hero-grid {

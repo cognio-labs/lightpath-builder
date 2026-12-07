@@ -6,6 +6,7 @@ import { SectionHeading } from "@/components/PageHero";
 import { NewsCarouselSection } from "@/components/NewsCarouselSection";
 import { LeadersSection } from "@/components/LeadersSection";
 import { InitiativesSection } from "@/components/InitiativesSection";
+import { CourseCardsGrid } from "@/components/CourseCardsGrid";
 import { ZoomableImageButton } from "@/components/ZoomableImageButton";
 import { getAllPostSummaries } from "@/lib/blog.server";
 import { YouTubeThumb } from "@/components/YouTubeEmbed";
@@ -13,12 +14,10 @@ import { Counter } from "@/lib/useCounter";
 import { RAZORPAY_DONATION_LINK } from "@/lib/payment-links";
 import TextType from "@/components/ui/TextType";
 import { AnimatedTestimonials } from "@/components/ui/animated-testimonials";
-import GlareHover from "@/components/ui/GlareHover";
 import SolutionsCarousel from "@/components/SolutionsCarousel";
 import ExclusiveContentCard from "@/components/ExclusiveContentCard";
 import MarqueeTestimonials from "@/components/ui/marquee-card";
 import {
-  COURSES,
   EVENTS,
   TESTIMONIALS,
   TESTIMONIAL_VIDEOS,
@@ -57,24 +56,6 @@ const FEATURE_CARDS = [
     alt: "Spiritual awakening on mountain peak overlooking golden sunrise landscape",
   },
 ];
-function LensImage({ src, alt, className }: { src: string; alt: string; className?: string }) {
-  return (
-    <Image
-      src={src}
-      alt={alt}
-      width={1600}
-      height={1200}
-      unoptimized={src.startsWith("http") && !src.includes("sciencedivine.org")}
-      quality={85}
-
-      sizes="(max-width: 640px) calc(100vw - 32px), (max-width: 1024px) 46vw, 31vw"
-      className={
-        className ??
-        "h-full w-full object-cover rounded-2xl transition-transform duration-500 group-hover:scale-105"
-      }
-    />
-  );
-}
 function LotusIcon({ size = 20, color = "#C9910B", className = "" }: { size?: number; color?: string; className?: string }) {
   return (
     <svg width={size} height={size} viewBox="0 0 24 24" fill="none" stroke={color} strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" className={className}>
@@ -96,7 +77,7 @@ export default async function Page() {
       {/* ════════════════════════════════════
           HERO SECTION ,  DIVINE LIVING REDESIGN
       ════════════════════════════════════ */}
-      <section className="hero-sunrise-bg relative overflow-hidden min-h-[540px] sm:min-h-[560px] md:min-h-[600px] pt-8 sm:pt-12 md:pt-14 pb-0 lg:py-0 lg:min-h-[640px] xl:min-h-[670px] flex flex-col justify-between lg:flex-row lg:items-center bg-[#fffaf0]">
+      <section className="hero-sunrise-bg relative overflow-hidden min-h-[460px] sm:min-h-[480px] md:min-h-[500px] pt-6 sm:pt-8 md:pt-10 pb-0 lg:py-0 lg:min-h-[520px] xl:min-h-[540px] flex flex-col justify-between lg:flex-row lg:items-center bg-[#fffaf0]">
         <Image
           src="/images/hero-sunrise-mountains.webp"
           alt=""
@@ -347,12 +328,12 @@ export default async function Page() {
         </div>
 
         {/* Desktop Portrait attached flush to section bottom with generous breathing space on the right next to quick actions */}
-        <div className="hidden lg:flex absolute bottom-0 right-[104px] lg:right-[116px] xl:right-[130px] 2xl:right-[150px] z-10 items-end pointer-events-none">
-          <div className="relative flex items-end max-w-[440px] xl:max-w-[500px] 2xl:max-w-[540px]">
+        <div className="hidden lg:flex absolute top-5 bottom-0 right-[104px] lg:right-[116px] xl:right-[130px] 2xl:right-[150px] z-10 items-end pointer-events-none">
+          <div className="relative flex items-end h-full max-w-[440px] xl:max-w-[500px] 2xl:max-w-[540px]">
             <img loading="eager" fetchPriority="high" decoding="async"
               src="/images/sakshi-shree-hero-portrait.webp"
               alt="Sadguru Sakshi Shree"
-              className="w-full h-auto max-h-[580px] xl:max-h-[640px] 2xl:max-h-[670px] object-contain object-bottom block drop-shadow-[0_16px_24px_rgba(55,35,20,0.18)]"
+              className="w-auto h-full max-h-full object-contain object-bottom block drop-shadow-[0_16px_24px_rgba(55,35,20,0.18)]"
             />
             {/* Founder Badge Attached directly over lower left white robe, safely clear of hand */}
             <div className="absolute bottom-2 lg:bottom-2.5 left-[16%] xl:left-[18%] z-20 pointer-events-auto">
@@ -380,7 +361,7 @@ export default async function Page() {
       {/* ════════════════════════════════════
           EXPLORE YOUR INNER JOURNEY
       ════════════════════════════════════ */}
-      <section className="py-8 sm:py-10 md:py-14 lg:py-16 relative overflow-hidden bg-[#FAF7F2]">
+      <section className="section-pad relative overflow-hidden bg-[#FAF7F2]">
         <div className="container-page text-center relative z-10">
           <span className="text-xs uppercase font-bold tracking-[0.25em] text-[#C79A2E] block mb-1.5">
             EXPLORE YOUR
@@ -453,7 +434,7 @@ export default async function Page() {
       {/* ════════════════════════════════════
           ABOUT SCIENCE DIVINE MOVEMENT
       ════════════════════════════════════ */}
-      <section className="about-section-bg relative overflow-hidden min-h-[520px] sm:min-h-[560px] md:min-h-[600px] lg:min-h-[640px] xl:min-h-[690px] pt-10 sm:pt-14 lg:pt-20 pb-0 lg:pb-0 bg-cover flex flex-col justify-between" style={{
+      <section className="about-section-bg relative overflow-hidden min-h-[440px] sm:min-h-[460px] md:min-h-[480px] lg:min-h-[520px] xl:min-h-[540px] pt-8 sm:pt-10 lg:pt-12 pb-0 lg:pb-0 bg-cover flex flex-col justify-between" style={{
         backgroundImage: "url('/images/about-section-bg.webp')",
         backgroundSize: "cover",
         backgroundPosition: "center center",
@@ -496,7 +477,7 @@ export default async function Page() {
           </div>
 
           {/* Responsive Portrait — single DOM image for mobile & desktop */}
-          <div className="mt-4 flex justify-center w-full relative z-20 -mb-1 lg:mt-0 lg:w-auto lg:block lg:absolute lg:bottom-0 lg:right-10 xl:right-14 lg:z-10 lg:pointer-events-none">
+          <div className="mt-4 flex justify-center w-full relative z-20 -mb-1 lg:mt-0 lg:w-auto lg:flex lg:items-end lg:justify-end lg:absolute lg:-top-6 lg:bottom-0 lg:right-10 xl:right-14 lg:z-10 lg:pointer-events-none">
             <Image
               src="/images/about-sakshi-shree-user.webp"
               alt="Sadguru Sakshi Shree"
@@ -504,7 +485,7 @@ export default async function Page() {
               height={2400}
               quality={85}
               sizes="(max-width: 640px) calc(100vw - 32px), (max-width: 1023px) 400px, (max-width: 1280px) 440px, 520px"
-              className="w-full max-w-[340px] sm:max-w-[400px] lg:w-auto lg:max-w-[520px] lg:max-h-[96%] xl:max-w-[600px] xl:max-h-[100%] h-auto object-contain object-bottom block drop-shadow-[0_16px_28px_rgba(40,20,10,0.18)] lg:drop-shadow-[0_24px_36px_rgba(40,20,10,0.18)]"
+              className="w-full max-w-[340px] sm:max-w-[400px] h-auto lg:w-auto lg:h-full lg:max-w-[520px] lg:max-h-full xl:max-w-[600px] object-contain object-bottom block drop-shadow-[0_16px_28px_rgba(40,20,10,0.18)] lg:drop-shadow-[0_24px_36px_rgba(40,20,10,0.18)]"
             />
           </div>
         </div>
@@ -569,7 +550,7 @@ export default async function Page() {
       {/* ════════════════════════════════════
           SAKSHI SHREE QUOTE SECTION
       ════════════════════════════════════ */}
-      <section className="relative pt-10 sm:pt-14 md:pt-16 lg:pt-20 pb-16 sm:pb-20 md:pb-24 lg:pb-20 overflow-hidden bg-gradient-to-br from-[#FFFDF9] via-[#FFF8EB] to-[#FFF4DE] border-y border-amber-200/60">
+      <section className="relative pt-8 sm:pt-10 md:pt-12 pb-10 sm:pb-12 overflow-hidden bg-gradient-to-br from-[#FFFDF9] via-[#FFF8EB] to-[#FFF4DE] border-y border-amber-200/60">
         {/* Background Ambient Radial Glow */}
         <div
           className="absolute top-1/2 left-1/4 -translate-y-1/2 -translate-x-1/2 w-[600px] h-[600px] rounded-full pointer-events-none opacity-50"
@@ -688,52 +669,10 @@ export default async function Page() {
               center
               eyebrow="Transformative Programs"
               title="Courses by Sakshi Shree"
-              subtitle="Four foundational programs that thousands have used to reshape their inner life."
+              subtitle="Two foundational programs that thousands have used to reshape their inner life."
             />
           </div>
-          <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-6">
-            {COURSES.map((c) => (
-              <GlareHover
-                key={c.slug}
-                glareColor="#ffffff"
-                glareOpacity={0.3}
-                glareAngle={-30}
-                glareSize={300}
-                transitionDuration={800}
-                playOnce={false}
-                className="rounded-2xl h-full"
-              >
-                <Link
-                  href={`/${c.slug}` as string}
-                  className="card-premium rounded-2xl overflow-hidden group block h-full"
-                >
-                  <div className="aspect-[4/3] overflow-hidden">
-                    <LensImage src={c.image} alt={c.title} />
-                  </div>
-                  <div className="p-5">
-                    <div className="text-[10px] font-bold uppercase tracking-widest text-amber-600 mb-2">
-                      {c.level} · {c.duration}
-                    </div>
-                    <h3 className="font-display font-bold text-gray-900 text-base mb-2 leading-tight">
-                      {c.title}
-                    </h3>
-                    <p className="text-xs text-gray-500 mb-4 line-clamp-2">{c.description}</p>
-                    <div className="flex items-baseline justify-between">
-                      <div>
-                        <span className="font-display text-xl font-bold" style={{ color: "#D4AF37" }}>
-                          ₹{c.price}
-                        </span>
-                      </div>
-                      <ArrowRight
-                        size={16}
-                        className="text-amber-500 group-hover:translate-x-1 transition-transform"
-                      />
-                    </div>
-                  </div>
-                </Link>
-              </GlareHover>
-            ))}
-          </div>
+          <CourseCardsGrid />
 
           <div className="text-center mt-10">
             <Link
@@ -750,7 +689,7 @@ export default async function Page() {
       {/* ════════════════════════════════════
           OUR IMPACT SECTION
       ════════════════════════════════════ */}
-      <section className="py-10 sm:py-12 md:py-16 lg:py-20 bg-[#FAF6F0] text-center border-t border-b border-amber-100/70 relative overflow-hidden">
+      <section className="section-pad bg-[#FAF6F0] text-center border-t border-b border-amber-100/70 relative overflow-hidden">
         <div className="container-page">
 
           {/* Heading & Subtitle */}
@@ -906,7 +845,7 @@ export default async function Page() {
                   >
                     <div>
                       {/* Event Card Image */}
-                      <div className="relative aspect-[16/10] overflow-hidden bg-amber-50">
+                      <div className="relative aspect-[16/9] overflow-hidden bg-amber-50">
                         <ZoomableImageButton
                           item={{
                             src: e.image,
@@ -914,7 +853,7 @@ export default async function Page() {
                             title: e.title,
                             subtitle: `${e.date} • ${e.location}`,
                             width: 1600,
-                            height: 1000,
+                            height: 900,
                           }}
                           className="w-full h-full"
                         >
@@ -925,7 +864,7 @@ export default async function Page() {
                             quality={85}
 
                             sizes="(max-width: 768px) calc(100vw - 48px), (max-width: 1024px) 46vw, 31vw"
-                            className="w-full h-full object-cover object-top group-hover:scale-105 transition-transform duration-500"
+                            className="w-full h-full object-cover object-center group-hover:scale-105 transition-transform duration-500"
                           />
                         </ZoomableImageButton>
                         <div className="absolute top-3 left-3 z-10 pointer-events-none">

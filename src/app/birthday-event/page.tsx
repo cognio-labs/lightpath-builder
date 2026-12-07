@@ -35,7 +35,7 @@ export default function Page() {
     <div style={{ background: W, color: T, fontFamily: "'Inter', sans-serif" }}>
 
       {/* HERO */}
-      <section style={{ background: `linear-gradient(135deg, ${HF} 0%, ${HT} 50%, #3D1228 100%)`, paddingTop: "130px", paddingBottom: "80px", position: "relative", overflow: "hidden" }}>
+      <section style={{ background: `linear-gradient(135deg, ${HF} 0%, ${HT} 50%, #3D1228 100%)`, paddingTop: "48px", paddingBottom: "48px", position: "relative", overflow: "hidden" }}>
         <div style={{ position: "absolute", top: "-100px", right: "-80px", width: "480px", height: "480px", background: "radial-gradient(circle, rgba(212,175,55,0.13) 0%, transparent 70%)", borderRadius: "50%", pointerEvents: "none" }} />
         <div style={{ position: "absolute", bottom: "-60px", left: "5%", fontSize: "8rem", opacity: 0.04, pointerEvents: "none", userSelect: "none" }}>🎂</div>
         <div className="container-page" style={{ position: "relative", zIndex: 1 }}>

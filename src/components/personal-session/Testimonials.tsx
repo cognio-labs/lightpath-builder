@@ -12,7 +12,7 @@ export default function Testimonials() {
   return (
     <section
       id="stories"
-      className="relative overflow-hidden py-14 sm:py-16"
+      className="relative overflow-hidden py-10 sm:py-12"
       style={{ background: "linear-gradient(135deg, #FFFDF9 0%, #FFF4E0 45%, #FFFBF2 100%)" }}
     >
       <div

@@ -5,7 +5,7 @@ import { SectionHeading } from "./ui";
 
 export default function Leaders() {
   return (
-    <section id="leaders" className="sd-paper pb-14 sm:pb-16">
+    <section id="leaders" className="sd-paper pb-10 sm:pb-12">
       <div className="sd-shell">
         <p className="text-center text-[11px] font-bold uppercase tracking-[0.24em] text-gold-600">In Company Of</p>
         <SectionHeading className="mt-2 text-center text-[1.55rem] sm:text-[2rem]">

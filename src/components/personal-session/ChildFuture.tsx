@@ -11,7 +11,7 @@ const ICONS = {
 
 export default function ChildFuture() {
   return (
-    <section id="impact" className="sd-paper py-14 sm:py-16">
+    <section id="impact" className="sd-paper py-10 sm:py-12">
       <div className="sd-shell grid items-stretch gap-6 lg:grid-cols-[minmax(0,0.72fr)_minmax(0,1.35fr)_minmax(0,0.68fr)]">
         <div className="relative min-h-[220px] overflow-hidden rounded-2xl shadow-ps-card">
           <Image

@@ -150,7 +150,7 @@ export default function Page() {
     <div style={{ background: "#FFFFFF", color: "#1E293B", fontFamily: "'Inter', sans-serif" }}>
 
       {/* ═══ HERO ═══ */}
-      <section style={{ background: "linear-gradient(135deg, #0F172A 0%, #1E293B 50%, #0F172A 100%)", paddingTop: "140px", paddingBottom: "80px", position: "relative", overflow: "hidden" }}>
+      <section style={{ background: "linear-gradient(135deg, #0F172A 0%, #1E293B 50%, #0F172A 100%)", paddingTop: "48px", paddingBottom: "48px", position: "relative", overflow: "hidden" }}>
         <div style={{ position: "absolute", top: "-100px", right: "-100px", width: "400px", height: "400px", background: "radial-gradient(circle, rgba(212,175,55,0.12) 0%, transparent 70%)", borderRadius: "50%", pointerEvents: "none" }} />
         <div className="container-page" style={{ position: "relative", zIndex: 1 }}>
           <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(320px, 1fr))", gap: "48px", alignItems: "center" }}>
@@ -308,7 +308,7 @@ export default function Page() {
       </section>
 
       {/* Video intro block */}
-      <section style={{ background: "linear-gradient(135deg, #0F172A, #1E293B)", padding: "80px 0", textAlign: "center" }}>
+      <section style={{ background: "linear-gradient(135deg, #0F172A, #1E293B)", padding: "44px 0", textAlign: "center" }}>
         <div className="container-page" style={{ maxWidth: "800px" }}>
           <h3 style={{ fontFamily: "'Playfair Display', serif", fontSize: "1.8rem", color: "#FFFFFF", marginBottom: "24px" }}>Watch Guruji's Message</h3>
           <div style={{ position: "relative", paddingTop: "56.25%", background: "#000", borderRadius: "24px", overflow: "hidden", boxShadow: "0 20px 50px rgba(0,0,0,0.5)" }}>

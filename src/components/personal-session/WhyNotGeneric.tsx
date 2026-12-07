@@ -11,7 +11,7 @@ const ICONS = {
 
 export default function WhyNotGeneric() {
   return (
-    <section id="why" className="sd-paper pt-8 pb-14 sm:pb-16">
+    <section id="why" className="sd-paper pt-6 pb-10 sm:pb-12">
       <div className="sd-shell grid gap-4 lg:grid-cols-[minmax(0,0.95fr)_minmax(0,1.1fr)_minmax(0,0.95fr)]">
         <div className="flex flex-col rounded-2xl border border-cream-300/70 bg-white p-6 shadow-ps-card">
           <SectionHeading as="h3" className="text-xl leading-snug">

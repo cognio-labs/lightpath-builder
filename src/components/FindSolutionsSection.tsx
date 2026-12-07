@@ -52,7 +52,7 @@ const GUIDANCE_CARDS = [
 
 export default function FindSolutionsSection() {
   return (
-    <section className="relative overflow-hidden py-20 px-4 sm:px-6 md:px-12 bg-gradient-to-b from-[#E4F0FA] via-[#EEF5FB] to-[#F8FAFC] text-slate-900">
+    <section className="relative overflow-hidden py-10 sm:py-12 px-4 sm:px-6 bg-gradient-to-b from-[#E4F0FA] via-[#EEF5FB] to-[#F8FAFC] text-slate-900">
       {/* Background Soft Sky Cloud Overlay */}
       <div
         className="absolute inset-0 opacity-40 pointer-events-none bg-cover bg-center"
@@ -62,7 +62,7 @@ export default function FindSolutionsSection() {
         }}
       />
 
-      <div className="max-w-[1520px] mx-auto relative z-10">
+      <div className="max-w-[1200px] mx-auto relative z-10">
         <div className="grid lg:grid-cols-12 gap-10 lg:gap-14 items-center">
 
           {/* Left Content & Grid */}

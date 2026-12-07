@@ -86,7 +86,7 @@ export default function TopicSections({
       </section>
 
       {/* ── Section 2: Guru Quote Banner ── */}
-      <section className="py-20 px-6 bg-gradient-to-r from-[#521623] via-[#3D0E18] to-[#521623] text-white relative overflow-hidden">
+      <section className="py-10 sm:py-12 px-6 bg-gradient-to-r from-[#521623] via-[#3D0E18] to-[#521623] text-white relative overflow-hidden">
         <div
           className="absolute inset-0 opacity-15 pointer-events-none bg-cover bg-center"
           style={{ backgroundImage: "url('/images/about-section-bg.webp')" }}
@@ -117,7 +117,7 @@ export default function TopicSections({
       </section>
 
       {/* ── Section 3: FAQ Accordion + Disclaimer ── */}
-      <section className="w-full bg-white py-20 px-6">
+      <section className="w-full bg-white py-10 sm:py-12 px-6">
         <div className="max-w-[1000px] mx-auto">
           <div className="text-center max-w-2xl mx-auto mb-8 md:mb-12 space-y-3">
             <span className="text-xs uppercase font-bold tracking-[0.25em] text-[#C79A2E]">

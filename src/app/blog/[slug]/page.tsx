@@ -172,8 +172,8 @@ export default async function BlogPostPage({ params }: PageProps) {
           TOP HEADER BANNER (Soft Pink Theme)
           Matches /blog listing page header
       ════════════════════════════════════ */}
-      <section className="bg-[#FDF0F0] py-12 lg:py-16 border-b border-rose-100">
-        <div className="max-w-[1320px] mx-auto px-4 sm:px-6 lg:px-8 space-y-6">
+      <section className="bg-[#FDF0F0] py-10 sm:py-12 border-b border-rose-100">
+        <div className="max-w-[1200px] mx-auto px-4 sm:px-6 lg:px-8 space-y-6">
           <div className="space-y-2">
             <p className="font-serif font-bold text-3xl sm:text-4xl lg:text-5xl text-[#1A202C] tracking-tight">
               Science Divine Foundation

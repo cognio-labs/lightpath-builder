@@ -50,7 +50,7 @@ export default function Page() {
     <div style={{ background: "#FFFFFF", color: "#1E293B", fontFamily: "'Inter', sans-serif" }}>
 
       {/* Hero */}
-      <section style={{ background: "linear-gradient(135deg, #FFFBF0 0%, #FFF8E7 60%, #FFFFFF 100%)", paddingTop: "140px", paddingBottom: "90px", position: "relative", overflow: "hidden" }}>
+      <section style={{ background: "linear-gradient(135deg, #FFFBF0 0%, #FFF8E7 60%, #FFFFFF 100%)", paddingTop: "48px", paddingBottom: "48px", position: "relative", overflow: "hidden" }}>
         <div style={{ position: "absolute", top: "-80px", right: "-80px", width: "360px", height: "360px", background: "radial-gradient(circle, rgba(212,175,55,0.14) 0%, transparent 70%)", borderRadius: "50%", pointerEvents: "none" }} />
         <div style={{ position: "absolute", bottom: "-60px", left: "-40px", width: "300px", height: "300px", background: "radial-gradient(circle, rgba(82,22,35,0.08) 0%, transparent 70%)", borderRadius: "50%", pointerEvents: "none" }} />
         <div className="container-page" style={{ position: "relative", zIndex: 1 }}>
@@ -136,7 +136,7 @@ export default function Page() {
       </section>
 
       {/* Bottom CTA Banner */}
-      <section style={{ background: "linear-gradient(135deg, #0F172A, #1E293B)", padding: "70px 0", textAlign: "center" }}>
+      <section style={{ background: "linear-gradient(135deg, #0F172A, #1E293B)", padding: "44px 0", textAlign: "center" }}>
         <div className="container-page" style={{ maxWidth: "700px" }}>
           <h2 style={{ fontFamily: "'Playfair Display', serif", fontSize: "2rem", fontWeight: 700, color: "#FFFFFF", marginBottom: "12px" }}>Not Sure Where to Start?</h2>
           <p style={{ color: "rgba(255,255,255,0.7)", fontSize: "1rem", lineHeight: 1.7, marginBottom: "28px" }}>

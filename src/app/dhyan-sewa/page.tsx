@@ -44,7 +44,7 @@ export default function Page() {
     <div style={{ background: "#FFFFFF", color: "#1E293B", fontFamily: "'Inter', sans-serif" }}>
 
       {/* Hero Header */}
-      <section style={{ background: "linear-gradient(135deg, #4B101B 0%, #2E070F 50%, #4B101B 100%)", paddingTop: "140px", paddingBottom: "80px", position: "relative", overflow: "hidden" }}>
+      <section style={{ background: "linear-gradient(135deg, #4B101B 0%, #2E070F 50%, #4B101B 100%)", paddingTop: "48px", paddingBottom: "48px", position: "relative", overflow: "hidden" }}>
         <div style={{ position: "absolute", top: "-100px", right: "-100px", width: "400px", height: "400px", background: "radial-gradient(circle, rgba(212,175,55,0.15) 0%, transparent 70%)", borderRadius: "50%", pointerEvents: "none" }} />
         <div className="container-page" style={{ position: "relative", zIndex: 1, textAlign: "center" }}>
           <div style={{ display: "inline-flex", alignItems: "center", gap: "8px", background: "rgba(212,175,55,0.15)", border: "1px solid rgba(212,175,55,0.3)", borderRadius: "100px", padding: "6px 16px", marginBottom: "20px" }}>
@@ -108,7 +108,7 @@ export default function Page() {
       </section>
 
       {/* Quote Banner 2 */}
-      <section style={{ background: "linear-gradient(135deg, #4B101B, #2E070F)", padding: "60px 0", textAlign: "center" }}>
+      <section style={{ background: "linear-gradient(135deg, #4B101B, #2E070F)", padding: "44px 0", textAlign: "center" }}>
         <div className="container-page" style={{ maxWidth: "700px" }}>
           <p style={{ color: "#FFFFFF", fontSize: "1.25rem", fontStyle: "italic", lineHeight: 1.6, marginBottom: "16px" }}>
             "From the outside, we look for peace. From the inside, we realize we are peace."

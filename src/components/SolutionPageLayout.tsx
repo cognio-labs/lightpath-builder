@@ -156,7 +156,7 @@ export function SolutionPageLayout({
   return (
     <>
       <section
-        className="relative overflow-hidden pt-16 sm:pt-20 lg:pt-24 pb-12 sm:pb-16 text-white"
+        className="relative overflow-hidden py-10 sm:py-12 text-white"
         style={{ background: "linear-gradient(135deg, #521623 0%, #3D0E18 50%, #521623 100%)" }}
       >
         {/* Decorative gold orbs */}

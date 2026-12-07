@@ -16,7 +16,7 @@
 }
 
 .hero {
-  min-height: 520px;
+  min-height: 440px;
   width: 100%;
   position: relative;
   background: url('/images/annapurna-sewa/nano-hero.webp') center 36%/cover no-repeat;
@@ -25,7 +25,7 @@
   justify-content: center;
   align-items: center;
   text-align: center;
-  padding: 50px 24px;
+  padding: 40px 24px;
   overflow: hidden;
 }
 .heroShade {
@@ -491,7 +491,7 @@
 }
 
 .impact {
-  padding: 44px max(24px, calc((100% - 1320px) / 2));
+  padding: 44px max(24px, calc((100% - 1200px) / 2));
   color: #fff;
   background: linear-gradient(135deg, #2b080a 0%, #440e14 50%, #1e0508 100%);
 }

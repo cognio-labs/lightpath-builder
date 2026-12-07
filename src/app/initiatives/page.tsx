@@ -171,7 +171,7 @@ export default function Page() {
       {/* ========================================================================= */}
       {/* 🌟 1. HERO HEADER SECTION (Warm Sacred Ivory & Gold Aura) */}
       {/* ========================================================================= */}
-      <section className="relative pt-32 pb-20 md:pt-40 md:pb-28 bg-gradient-to-br from-[#FFFDF9] via-[#FFF8EB] to-[#FFF4DE] text-[#521623] overflow-hidden border-b border-[#E8C969]/40">
+      <section className="relative py-10 sm:py-12 bg-gradient-to-br from-[#FFFDF9] via-[#FFF8EB] to-[#FFF4DE] text-[#521623] overflow-hidden border-b border-[#E8C969]/40">
 
 
         <div className="container-page relative z-10">
@@ -249,7 +249,7 @@ export default function Page() {
       {/* ========================================================================= */}
       {/* ☸️ 3. SACRED MOVEMENT PHILOSOPHY INTRO */}
       {/* ========================================================================= */}
-      <section className="py-20 px-4 bg-[#FFFDF9] relative">
+      <section className="py-10 sm:py-12 px-4 bg-[#FFFDF9] relative">
         <div className="max-w-4xl mx-auto text-center space-y-5">
           <div className="inline-flex items-center gap-1.5 px-3.5 py-1 rounded-full bg-[#FFF4CF] text-[#521623] font-bold text-xs tracking-wider uppercase border border-[#E8C969]">
             <Sparkles size={13} className="text-[#D4AF37]" />
@@ -276,7 +276,7 @@ export default function Page() {
       {/* ========================================================================= */}
       {/* 🌟 4. CORE INITIATIVES CARDS (Rich UI/UX Cards) */}
       {/* ========================================================================= */}
-      <section className="py-16 px-4 bg-gradient-to-b from-[#FBF8F2] to-[#FAF6EE] relative">
+      <section className="py-10 sm:py-12 px-4 bg-gradient-to-b from-[#FBF8F2] to-[#FAF6EE] relative">
         <div className="container-page">
           <div className="text-center max-w-3xl mx-auto mb-14 space-y-3">
             <h2 className="font-serif text-3xl sm:text-4xl font-extrabold text-slate-900">
@@ -287,7 +287,7 @@ export default function Page() {
             </p>
           </div>
 
-          <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-3 max-w-7xl mx-auto">
+          <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-3 max-w-[1200px] mx-auto">
             {INITIATIVES.map((init, idx) => {
               const percent = init.goal && init.achieved !== null ? Math.min(100, Math.round((init.achieved / init.goal) * 100)) : 0;
               const IconComp = init.icon;
@@ -427,7 +427,7 @@ export default function Page() {
       {/* ========================================================================= */}
       {/* 🤝 6. CALL TO ACTION BANNER */}
       {/* ========================================================================= */}
-      <section className="py-16 px-4 bg-gradient-to-br from-[#FFFDF9] via-[#FFF8EB] to-[#FFF3DC] border-t border-[#E8C969]/60 text-[#521623] relative overflow-hidden">
+      <section className="py-10 sm:py-12 px-4 bg-gradient-to-br from-[#FFFDF9] via-[#FFF8EB] to-[#FFF3DC] border-t border-[#E8C969]/60 text-[#521623] relative overflow-hidden">
         <div className="max-w-4xl mx-auto text-center space-y-6 relative z-10">
           <h2 className="font-serif text-3xl sm:text-4xl font-extrabold text-[#521623] leading-tight">
             Be a Part of the Divine Mission

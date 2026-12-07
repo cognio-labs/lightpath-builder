@@ -177,8 +177,8 @@ export default function Page() {
         style={{
           position: "relative",
           overflow: "hidden",
-          paddingTop: "140px",
-          paddingBottom: "100px",
+          paddingTop: "48px",
+          paddingBottom: "48px",
           minHeight: "75vh",
           display: "flex",
           alignItems: "center",
@@ -635,7 +635,7 @@ export default function Page() {
       <section
         style={{
           background: "linear-gradient(135deg, #521623 0%, #3D0E18 100%)",
-          padding: "80px 0",
+          padding: "44px 0",
           position: "relative",
           overflow: "hidden",
         }}

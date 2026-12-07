@@ -180,7 +180,7 @@ export default function Page() {
     <>
       {/* Hero */}
       <section
-        className="relative overflow-hidden pt-28 pb-16"
+        className="relative overflow-hidden py-10 sm:py-12"
         style={{ background: "linear-gradient(135deg, #FFFBF0 0%, #FFF8E7 60%, #FFFFFF 100%)" }}
       >
         {/* Decorative gold orbs */}
@@ -561,7 +561,7 @@ export default function Page() {
       <section
         style={{
           background: "linear-gradient(135deg, #4B101B 0%, #2E070F 100%)",
-          padding: "80px 0",
+          padding: "44px 0",
           position: "relative",
           overflow: "hidden",
         }}

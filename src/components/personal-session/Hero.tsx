@@ -58,7 +58,7 @@ export default function Hero() {
 
         <div className="grid flex-1 gap-8 pt-10 lg:grid-cols-[minmax(0,1fr)_minmax(0,0.95fr)] lg:gap-4 lg:pt-6">
           {/* Copy column */}
-          <div className="sd-rise relative z-10 flex flex-col justify-center pb-12 lg:pb-20 xl:pb-24">
+          <div className="sd-rise relative z-10 flex flex-col justify-center pb-8 lg:pb-12">
             <h1 className="font-display tracking-[-0.015em] text-ink-900">
               <span className="block text-[1.5rem] leading-[1.2] sm:text-[1.9rem] lg:text-[2.3rem] 2xl:text-[2.7rem]">
                 When Life Feels Confusing,

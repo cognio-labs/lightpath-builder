@@ -25,9 +25,9 @@
   display: grid;
   grid-template-columns: minmax(0, 1.03fr) minmax(390px, .97fr);
   align-items: center;
-  gap: clamp(30px, 5vw, 74px);
-  min-height: 640px;
-  padding: 78px max(24px, calc((100vw - 1280px) / 2));
+  gap: clamp(24px, 4vw, 56px);
+  min-height: 480px;
+  padding: 44px max(24px, calc((100vw - 1200px) / 2));
   background:
     radial-gradient(ellipse at 0% 0%, rgba(244, 216, 144, .28), transparent 35%),
     linear-gradient(135deg, #fffdf8 0%, #fff8e9 100%);
@@ -46,7 +46,7 @@
 .heroNote { display: grid; grid-template-columns: 27px 1fr; gap: 13px; max-width: 590px; margin-top: 35px; padding: 18px 20px; border: 1px solid rgba(232, 206, 146, .75); border-radius: 14px; background: rgba(255, 253, 248, .76); }
 .heroNote p { color: #655551; font-size: .83rem; line-height: 1.55; }
 .noteMark { display: grid; width: 25px; height: 25px; place-items: center; border-radius: 50%; background: #fff0c4; color: #a66a12; }
-.heroVisual { position: relative; min-width: 0; min-height: 430px; aspect-ratio: 1.2 / 1; overflow: hidden; border: 0; border-radius: 0; background: radial-gradient(ellipse at 62% 42%, #fff8e9 0 16%, transparent 16.5%), radial-gradient(ellipse at 70% 40%, rgba(255,219,160,.72), transparent 48%), linear-gradient(140deg, #fff3e7, #fbe8df 54%, #f7e4c7); }
+.heroVisual { position: relative; min-width: 0; min-height: 430px; aspect-ratio: 1.2 / 1; overflow: visible; border: 0; border-radius: 0; background: transparent; }
 .heroVisual::before { position: absolute; top: -11%; right: 1%; width: 73%; aspect-ratio: 1; border-radius: 50%; background: radial-gradient(circle, rgba(255,255,255,.76), rgba(255,239,205,.28) 62%, transparent 70%); content: ""; }
 .visualGlow { position: absolute; inset: 8% 5%; border-radius: 50%; background: radial-gradient(ellipse at 50% 51%, rgba(255,255,255,.7), rgba(255,255,255,.05) 64%, transparent 70%); }
 .visualOrbit { position: absolute; top: 15%; left: 11%; width: 78%; height: 70%; border: 1px solid rgba(194,128,37,.23); border-radius: 50%; transform: rotate(-24deg); }
@@ -73,15 +73,15 @@
 .googleMark svg path:nth-child(2) { fill: #fbbc04; }
 .googleMark svg circle { fill: #4285f4; }
 
-.whySection { display: grid; grid-template-columns: minmax(0, .86fr) minmax(0, 1.14fr); gap: clamp(36px, 8vw, 115px); align-items: center; width: min(1200px, calc(100% - 48px)); margin: 0 auto; padding: 104px 0; }
+.whySection { display: grid; grid-template-columns: minmax(0, .86fr) minmax(0, 1.14fr); gap: clamp(28px, 6vw, 72px); align-items: center; width: min(1200px, calc(100% - 48px)); margin: 0 auto; padding: 48px 0; }
 .whyCopy h2 { max-width: 530px; margin-top: 14px; font-size: clamp(2.2rem, 4vw, 3.55rem); line-height: 1.04; letter-spacing: -.035em; }
 .whyCopy > p:not(.eyebrow) { margin-top: 18px; color: #61504c; font-size: .98rem; line-height: 1.75; }
 .whyImage { position: relative; min-height: 390px; aspect-ratio: 1.65; overflow: hidden; border: 7px solid white; border-radius: 25px 25px 80px 25px; background: #ded2ba; box-shadow: 0 20px 48px rgba(70,35,27,.13); }
 .whyImage img { object-fit: cover; object-position: center 48%; }
 .whyImage figcaption { position: absolute; right: 17px; bottom: 17px; left: 17px; display: flex; justify-content: space-between; gap: 10px; padding: 12px 15px; border: 1px solid rgba(255,255,255,.42); border-radius: 10px; background: rgba(255,250,241,.88); color: var(--maroon); font-size: .71rem; font-weight: 750; }
 
-.usesSection { padding: 94px 0 100px; background: #f4ead7; }
-.sectionHeading { max-width: 790px; margin: 0 auto 43px; text-align: center; }
+.usesSection { padding: 48px 0; background: #f4ead7; }
+.sectionHeading { max-width: 790px; margin: 0 auto 32px; text-align: center; }
 .headingMark { display: grid; width: 62px; height: 62px; place-items: center; margin: 0 auto 11px; border: 1px solid #f0d8ac; border-radius: 18px; background: #fff3dc; color: #c4770c; }
 .sectionHeading h2 { margin-top: 12px; font-size: clamp(2.2rem, 4.4vw, 3.65rem); line-height: 1.06; letter-spacing: -.035em; }
 .sectionIntro { max-width: 660px; margin: 14px auto 0 !important; color: #685754; font-size: .98rem; line-height: 1.65; }
@@ -103,7 +103,7 @@
 .useCard li { display: grid; grid-template-columns: 12px 1fr; gap: 8px; color: #584944; font-size: .75rem; line-height: 1.45; }
 .useCard li span { color: var(--tone); font-size: .64rem; }
 
-.stagesSection { padding: 102px 0 96px; background: var(--paper); }
+.stagesSection { padding: 48px 0; background: var(--paper); }
 .stageGrid { position: relative; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 24px; }
 .stageCard { position: relative; min-width: 0; padding: 26px 25px 27px; border: 1px solid rgba(82,22,35,.09); border-radius: 15px; background: var(--tint); }
 .peach { --tint:#fff0df; --tone:#b16b24; }
@@ -116,7 +116,7 @@
 .stageArrow { position: absolute; z-index: 1; top: 50%; right: -24px; color: #b17a26; transform: translate(50%, -50%); }
 .stageFootnote { margin-top: 29px !important; color: var(--maroon); font-family: var(--font-playfair), Georgia, serif; font-size: 1.2rem; font-style: italic; font-weight: 650; text-align: center; }
 
-.contributionSection { display: grid; grid-template-columns: minmax(0, .95fr) minmax(370px, 1.05fr); gap: clamp(40px, 8vw, 115px); align-items: start; padding: 100px max(24px, calc((100vw - 1200px) / 2)); background: linear-gradient(130deg, #fff9eb, #f8eee0); }
+.contributionSection { display: grid; grid-template-columns: minmax(0, .95fr) minmax(370px, 1.05fr); gap: clamp(32px, 6vw, 72px); align-items: start; padding: 48px max(24px, calc((100vw - 1200px) / 2)); background: linear-gradient(130deg, #fff9eb, #f8eee0); }
 .impactCopy { padding-top: 20px; }
 .impactCopy h2 { max-width: 490px; margin-top: 13px; font-size: clamp(2.25rem, 4vw, 3.4rem); line-height: 1.04; letter-spacing: -.035em; }
 .impactCopy > p:not(.eyebrow) { max-width: 520px; margin-top: 16px; color: #655550; font-size: .95rem; line-height: 1.7; }
@@ -131,7 +131,7 @@
 .skillNote { max-width: 520px; margin: 12px auto 0 !important; color: #685754; font-size: .77rem; line-height: 1.55; text-align: center; }
 .donationColumn > section { width: 100%; max-width: none; }
 
-.accountabilitySection { padding: 95px 0 88px; background: #fffdf8; }
+.accountabilitySection { padding: 48px 0; background: #fffdf8; }
 .accountabilityGrid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 13px; }
 .accountabilityCard { min-width: 0; padding: 23px 20px 21px; border: 1px solid #eadcc8; border-radius: 15px; background: #fff; text-align: center; }
 .accountabilityIcon { display: grid; width: 48px; height: 48px; place-items: center; margin: 0 auto; border-radius: 14px; background: #fff3df; color: #c4770c; }
@@ -139,8 +139,8 @@
 .accountabilityCard p { margin-top: 7px !important; color: #685a55; font-size: .78rem; line-height: 1.5; }
 .trustLine { margin-top: 24px !important; color: var(--maroon); font-family: var(--font-playfair), Georgia, serif; font-size: 1.18rem; font-style: italic; text-align: center; }
 
-.faqSection { padding: 84px 24px 93px; background: #f6efe5; }
-.faqLayout { display: grid; grid-template-columns: minmax(240px, .75fr) minmax(0, 1.25fr); gap: clamp(35px, 8vw, 110px); width: min(1120px, 100%); margin-inline: auto; }
+.faqSection { padding: 48px 24px; background: #f6efe5; }
+.faqLayout { display: grid; grid-template-columns: minmax(240px, .75fr) minmax(0, 1.25fr); gap: clamp(28px, 6vw, 72px); width: min(1200px, 100%); margin-inline: auto; }
 .faqHeading h2 { margin-top: 12px; font-size: clamp(2rem, 3.6vw, 3rem); line-height: 1.05; }
 .faqHeading > p:not(.eyebrow) { margin-top: 13px !important; color: #675651; font-size: .9rem; line-height: 1.6; }
 .faqHeading a { display: inline-flex; align-items: center; gap: 8px; margin-top: 22px; color: var(--maroon); font-size: .83rem; font-weight: 800; }
@@ -152,7 +152,7 @@
 .faqItem[open] summary::after { content: "−"; }
 .faqItem > p { padding: 0 0 15px; color: #675651; font-size: .82rem; line-height: 1.6; }
 
-.closingSection { position: relative; display: grid; min-height: 430px; place-items: center; overflow: hidden; padding: 70px 28px; background: var(--deep); color: white; text-align: center; isolation: isolate; }
+.closingSection { position: relative; display: grid; min-height: 360px; place-items: center; overflow: hidden; padding: 48px 24px; background: var(--deep); color: white; text-align: center; isolation: isolate; }
 .closingSection > img { position: absolute; inset: 0; z-index: -2; width: 100%; height: 100%; object-fit: cover; object-position: center 54%; }
 .closingShade { position: absolute; inset: 0; z-index: -1; background: linear-gradient(90deg, rgba(53,10,18,.88), rgba(53,10,18,.66) 55%, rgba(53,10,18,.72)); }
 .closingContent { width: min(720px, 100%); }
@@ -164,7 +164,7 @@
 .closingSignature strong { color: #f2cb69; }
 
 @media (max-width: 1050px) {
-  .hero { grid-template-columns: minmax(0, 1fr) minmax(320px, .85fr); gap: 32px; min-height: 570px; }
+  .hero { grid-template-columns: minmax(0, 1fr) minmax(320px, .85fr); gap: 28px; min-height: 440px; }
   .hero h1 { font-size: clamp(2.8rem, 5.5vw, 4.4rem); }
   .useGrid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .useCard, .useCard:nth-child(4), .useCard:nth-child(5) { grid-column: auto; }
@@ -173,16 +173,16 @@
 }
 
 @media (max-width: 800px) {
-  .hero { grid-template-columns: 1fr; min-height: 0; padding: 58px 24px 48px; }
+  .hero { grid-template-columns: 1fr; min-height: 0; padding: 36px 20px; }
   .heroCopy { max-width: 720px; }
-  .heroVisual { width: min(100%, 720px); min-height: 390px; margin: 0 auto; aspect-ratio: 1.35 / 1; }
+  .heroVisual { width: min(100%, 720px); min-height: 360px; margin: 0 auto; aspect-ratio: 1.35 / 1; }
   .hero h1 { max-width: 680px; font-size: clamp(2.8rem, 8vw, 4.5rem); }
-  .whySection { grid-template-columns: 1fr; gap: 29px; padding-block: 70px; }
+  .whySection { grid-template-columns: 1fr; gap: 24px; padding-block: 36px; }
   .whyImage { min-height: 0; width: 100%; aspect-ratio: 1.5; }
   .stageGrid { gap: 14px; }
   .stageCard { padding: 21px 18px; }
   .stageArrow { right: -14px; }
-  .contributionSection { grid-template-columns: 1fr; padding: 72px 24px; }
+  .contributionSection { grid-template-columns: 1fr; padding: 36px 20px; }
   .impactCopy { max-width: 680px; margin: 0 auto; }
   .donationColumn { width: min(680px, 100%); margin-inline: auto; }
   .accountabilityGrid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
@@ -213,13 +213,13 @@
   .instagramNode { top: 5%; left: 51%; }
   .facebookNode { top: 26%; left: 85%; }
   .googleNode { bottom: 11%; left: 19%; }
-  .whySection { padding-block: 57px; }
+  .whySection { padding-block: 32px; }
   .whyCopy h2 { font-size: 2.35rem; }
   .whyCopy > p:not(.eyebrow) { font-size: .9rem; }
   .whyImage { aspect-ratio: 1.12; border-radius: 18px 18px 52px 18px; }
   .whyImage figcaption { right: 10px; bottom: 10px; left: 10px; padding: 9px; font-size: .61rem; }
-  .usesSection, .stagesSection, .accountabilitySection { padding-block: 65px; }
-  .sectionHeading { margin-bottom: 27px; }
+  .usesSection, .stagesSection, .accountabilitySection { padding-block: 32px; }
+  .sectionHeading { margin-bottom: 24px; }
   .sectionHeading h2 { font-size: 2.3rem; }
   .sectionIntro { font-size: .89rem; }
   .useGrid { grid-template-columns: 1fr; gap: 12px; }
@@ -231,7 +231,7 @@
   .stageLabel { margin-top: 15px !important; }
   .stageArrow { top: auto; right: 18px; bottom: -19px; transform: rotate(90deg); }
   .stageFootnote { font-size: 1.04rem; }
-  .contributionSection { gap: 38px; padding: 63px 16px; }
+  .contributionSection { gap: 28px; padding: 32px 16px; }
   .impactCopy h2 { font-size: 2.4rem; }
   .impactList li { font-size: .81rem; }
   .donationIntro h2 { font-size: 1.9rem; }
@@ -240,9 +240,9 @@
   .accountabilityCard { padding: 17px 12px; }
   .accountabilityCard h3 { font-size: .93rem; }
   .accountabilityCard p { font-size: .72rem; }
-  .faqSection { padding: 62px 16px; }
+  .faqSection { padding: 32px 16px; }
   .faqHeading h2 { font-size: 2.25rem; }
-  .closingSection { min-height: 430px; padding: 56px 18px 80px; }
+  .closingSection { min-height: 320px; padding: 36px 18px 52px; }
   .closingSection > img { object-position: 58% center; }
   .closingContent h2 { font-size: 2.7rem; }
   .closingContent > p:not(.eyebrow) { font-size: .88rem; }
