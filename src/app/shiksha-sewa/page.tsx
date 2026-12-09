@@ -155,7 +155,46 @@ function PillarLotusIcon({ className = "w-8 h-8 text-[#54121E]" }: { className?:
 /* ─────────────────────────────────────────────
    MAIN SHIKSHA SEWA PAGE
 ───────────────────────────────────────────── */
+const galleryItems = [
+  {
+    src: "/images/shiksha-sewa/gallery/gallery-1.webp",
+    alt: "Children and volunteers celebrating together at a Science Divine event",
+    caption: "Celebrating learning together",
+    span: "col-span-2 lg:col-start-2 lg:row-start-1",
+    position: "center 40%",
+  },
+  {
+    src: "/images/shiksha-sewa/gallery/gallery-2.webp",
+    alt: "Children learning together during a Teach and Learn session",
+    caption: "Teach and Learn, together",
+    span: "col-span-1 row-span-2 lg:col-start-1 lg:row-start-1",
+    position: "center 68%",
+  },
+  {
+    src: "/images/shiksha-sewa/gallery/gallery-3.webp",
+    alt: "Schoolchildren with school bags standing together",
+    caption: "Every child, every school day",
+    span: "col-span-1 lg:col-start-4 lg:row-start-1",
+    position: "center 45%",
+  },
+  {
+    src: "/images/shiksha-sewa/gallery/gallery-4.webp",
+    alt: "Children holding saplings during a plantation activity",
+    caption: "Growing together",
+    span: "col-span-1 lg:col-start-4 lg:row-start-2",
+    position: "center 40%",
+  },
+  {
+    src: "/images/shiksha-sewa/gallery/gallery-5.webp",
+    alt: "Students listening to a speaker during an awareness session",
+    caption: "Learning beyond the classroom",
+    span: "col-span-2 lg:col-start-2 lg:row-start-2",
+    position: "center 35%",
+  },
+];
+
 export default function ShikshaSewaPage() {
+  const [lightbox, setLightbox] = useState<number | null>(null);
   const scrollTo = (id: string) => {
     const element = document.getElementById(id);
     if (element) {
@@ -206,7 +245,7 @@ export default function ShikshaSewaPage() {
           <div className="w-full md:max-w-[50%] lg:max-w-[46%] space-y-3.5 sm:space-y-5 text-left">
             {/* Main Title */}
             <h1 className="font-serif text-3xl sm:text-4xl lg:text-[48px] font-extrabold leading-[1.08] tracking-wide text-white uppercase">
-              Shiksha Sewa
+              Shiksha <span className="text-[#F5C75A]">Sewa</span>
             </h1>
 
             {/* Subheading */}
@@ -645,6 +684,86 @@ export default function ShikshaSewaPage() {
             </div>
           </div>
         </div>
+      </section>
+
+      {/* ══════════════════════════════════════════════════════
+          GALLERY: Glimpses of Shiksha Sewa
+      ══════════════════════════════════════════════════════ */}
+      <section
+        id="shiksha-gallery"
+        aria-labelledby="shiksha-gallery-title"
+        className="relative bg-gradient-to-b from-[#FFFDF8] via-[#FFF7E8] to-[#FFFDF8] py-12 sm:py-16"
+      >
+        <div className="max-w-[1200px] mx-auto px-4 sm:px-6 lg:px-8">
+          <div className="text-center max-w-2xl mx-auto mb-8 sm:mb-10">
+            <p className="text-[11px] sm:text-xs font-bold tracking-[0.25em] text-[#A76C12] uppercase">
+              Moments That Matter
+            </p>
+            <h2
+              id="shiksha-gallery-title"
+              className="mt-2 font-serif text-2xl sm:text-3xl lg:text-4xl font-extrabold text-[#521623] uppercase tracking-wide"
+            >
+              Glimpses of <span className="text-[#C9861A]">Shiksha Sewa</span>
+            </h2>
+            <p className="mt-3 text-sm sm:text-base text-[#6E5B57] leading-relaxed">
+              Smiling faces, curious minds and the everyday joy of learning, made possible by people like you.
+            </p>
+          </div>
+
+          <div className="grid grid-cols-2 lg:grid-cols-4 auto-rows-[150px] sm:auto-rows-[200px] lg:auto-rows-[230px] gap-3 sm:gap-4">
+            {galleryItems.map((item, i) => (
+              <button
+                key={item.src}
+                type="button"
+                onClick={() => setLightbox(i)}
+                aria-label={`Open photo: ${item.caption}`}
+                className={`group relative overflow-hidden rounded-2xl sm:rounded-3xl border border-amber-200/80 bg-[#F5E9D3] shadow-md hover:shadow-xl transition-shadow cursor-zoom-in focus:outline-none focus-visible:ring-4 focus-visible:ring-amber-300 ${item.span}`}
+              >
+                <img
+                  src={item.src}
+                  alt={item.alt}
+                  loading="lazy"
+                  className="absolute inset-0 h-full w-full object-cover transition-transform duration-700 group-hover:scale-105"
+                  style={{ width: "100%", height: "100%", objectFit: "cover", objectPosition: item.position }}
+                />
+                <div className="absolute inset-x-0 bottom-0 bg-gradient-to-t from-[#3D0A12]/90 via-[#3D0A12]/50 to-transparent px-3 sm:px-4 pt-10 pb-3 text-left">
+                  <p className="font-serif text-xs sm:text-sm lg:text-base font-bold text-white leading-snug">
+                    {item.caption}
+                  </p>
+                </div>
+              </button>
+            ))}
+          </div>
+        </div>
+
+        {lightbox !== null && (
+          <div
+            role="dialog"
+            aria-modal="true"
+            aria-label="Photo viewer"
+            className="fixed inset-0 z-[100] flex items-center justify-center bg-black/85 p-3 sm:p-8"
+            onClick={() => setLightbox(null)}
+          >
+            <button
+              type="button"
+              aria-label="Close photo"
+              onClick={() => setLightbox(null)}
+              className="absolute top-3 right-3 sm:top-5 sm:right-5 h-10 w-10 rounded-full bg-white/15 hover:bg-white/30 text-white text-2xl leading-none flex items-center justify-center cursor-pointer"
+            >
+              &times;
+            </button>
+            <figure className="max-h-full max-w-5xl" onClick={(e) => e.stopPropagation()}>
+              <img
+                src={galleryItems[lightbox].src}
+                alt={galleryItems[lightbox].alt}
+                className="max-h-[80vh] w-auto max-w-full rounded-xl mx-auto"
+              />
+              <figcaption className="mt-3 text-center font-serif text-sm sm:text-base text-white/90">
+                {galleryItems[lightbox].caption}
+              </figcaption>
+            </figure>
+          </div>
+        )}
       </section>
 
     </div>

@@ -765,10 +765,19 @@
   margin: 0 0 6px;
 }
 
+.sectionTitle h2 {
+  text-align: center;
+  margin-inline: auto;
+}
+
 .sectionTitle p {
+  display: block;
+  width: 100%;
+  max-width: 760px;
   font-size: 13.5px;
   color: #66524e;
-  margin: 0;
+  margin: 0 auto;
+  text-align: center;
 }
 
 .initiativeGrid {
@@ -1047,7 +1056,8 @@
   font-size: 14.5px;
   line-height: 1.55;
   color: #ffecc4;
-  margin: 0 0 24px;
+  margin: 0 auto 24px;
+  text-align: center;
 }
 
 /* ══════════════════════════════════════════════════════════════════════════

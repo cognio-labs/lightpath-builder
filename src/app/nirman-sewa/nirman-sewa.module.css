@@ -20,7 +20,8 @@
 .heroTextOverlay { margin-left: clamp(24px, 8vw, 128px); margin-right: 0; padding-inline: 24px; text-align: left; }
 .heroEyebrow, .kicker { color: #e9bd69; font: 700 .78rem/1.35 var(--font-playfair), Georgia, serif; letter-spacing: .17em; text-transform: uppercase; }
 .heroEyebrow { margin-top: 14px !important; margin-bottom: 0 !important; }
-.heroMainTitle { max-width: 100%; color: #F7D78A; font-family: var(--font-playfair), Georgia, "Times New Roman", serif; font-size: 1.875rem; font-weight: 800; line-height: 1.08; letter-spacing: .025em; text-transform: uppercase; }
+.heroMainTitle { max-width: 100%; color: #fff; font-family: var(--font-playfair), Georgia, "Times New Roman", serif; font-size: 1.875rem; font-weight: 800; line-height: 1.08; letter-spacing: .025em; text-transform: uppercase; }
+.heroMainTitle span { color: #F5C75A; }
 @media (min-width: 640px) { .heroMainTitle { font-size: 2.25rem; } }
 @media (min-width: 1024px) { .heroMainTitle { font-size: 3rem; } }
 .heroSubtitle { max-width: 470px; margin-top: 24px !important; color: rgba(255,250,240,.94); font: 400 clamp(1rem, 1.25vw, 1.15rem)/1.6 var(--font-inter), Inter, sans-serif; }
@@ -106,6 +107,6 @@
 /* Nirman hero: solid maroon on the left, photo feathered in on the right (no gradient seam) */
 .heroMedia { position: absolute; inset: 0; z-index: -2; }
 @media (min-width: 761px) {
-  .heroMedia { left: auto; width: 66%; -webkit-mask-image: linear-gradient(to right, transparent 0%, rgba(0,0,0,.25) 10%, rgba(0,0,0,.6) 22%, rgba(0,0,0,.88) 36%, #000 50%); mask-image: linear-gradient(to right, transparent 0%, rgba(0,0,0,.25) 10%, rgba(0,0,0,.6) 22%, rgba(0,0,0,.88) 36%, #000 50%); }
+  .heroMedia { left: auto; width: 68%; -webkit-mask-image: linear-gradient(to right, transparent 0%, rgba(0,0,0,.08) 6%, rgba(0,0,0,.25) 14%, rgba(0,0,0,.5) 24%, rgba(0,0,0,.78) 36%, rgba(0,0,0,.94) 46%, #000 56%); mask-image: linear-gradient(to right, transparent 0%, rgba(0,0,0,.08) 6%, rgba(0,0,0,.25) 14%, rgba(0,0,0,.5) 24%, rgba(0,0,0,.78) 36%, rgba(0,0,0,.94) 46%, #000 56%); }
   .heroShade { background: linear-gradient(0deg, rgba(74,14,26,.28) 0%, transparent 35%), radial-gradient(ellipse at 100% 0%, rgba(255,190,90,.10), transparent 55%); }
 }

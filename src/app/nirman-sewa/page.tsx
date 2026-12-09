@@ -16,7 +16,7 @@ const membershipPlans = [
 const projectHighlights = [
   { label: "Spiritual Campus in Vrindavan", icon: Landmark }, { label: "Eco-Friendly & Sustainable Design", icon: Leaf }, { label: "Community & Spiritual Learning", icon: UsersRound }, { label: "Gita Wisdom & Meditation Programs", icon: BookOpen }, { label: "Open to Diverse Communities", icon: HeartHandshake },
 ];
-const heroImage = "/images/nirman-sewa/sakshi-dham-hero-hd.webp";
+const heroImage = "/images/nirman-sewa/sakshi-dham-hero-clean.webp";
 const transformationImage = "/images/nirman-sewa/sakshi-dham-transformation-courtyard.png";
 
 function SectionIntro({ eyebrow, title, children }: { eyebrow: string; title: string; children?: React.ReactNode }) {
@@ -28,7 +28,7 @@ export default function NirmanSewaPage() {
     <section className={styles.referenceHero} aria-labelledby="nirman-title">
       <div className={styles.heroMedia}><Image src={heroImage} alt="Sakshi Dham International at sunset" fill priority unoptimized quality={95} sizes="(max-width: 760px) 1920px, 100vw" className={styles.heroImage} /></div>
       <div className={styles.heroShade} />
-      <div className={styles.heroTextOverlay}><h1 id="nirman-title" className={styles.heroMainTitle}>NIRMAN SEWA</h1><p className={styles.heroEyebrow}>SAKSHI DHAM INTERNATIONAL · A DIVINE ABODE FOR A BRIGHTER TOMORROW</p><p className={styles.heroSubtitle}>A Spiritual Center in Vrindavan for Inner Transformation and a More Conscious World.</p><div className={styles.heroButtons}><a className={styles.heroCtaButton} href="#contribute">DONATE NOW <ArrowRight size={17} aria-hidden="true" /></a><a className={styles.heroVolunteerButton} href="/volunteer">JOIN OUR VOLUNTEER</a></div></div>
+      <div className={styles.heroTextOverlay}><h1 id="nirman-title" className={styles.heroMainTitle}>NIRMAN <span>SEWA</span></h1><p className={styles.heroEyebrow}>SAKSHI DHAM INTERNATIONAL · A DIVINE ABODE FOR A BRIGHTER TOMORROW</p><p className={styles.heroSubtitle}>A Spiritual Center in Vrindavan for Inner Transformation and a More Conscious World.</p><div className={styles.heroButtons}><a className={styles.heroCtaButton} href="#contribute">DONATE NOW <ArrowRight size={17} aria-hidden="true" /></a><a className={styles.heroVolunteerButton} href="/volunteer">JOIN OUR VOLUNTEER</a></div></div>
     </section>
 
     <section className={styles.visionContribution} aria-labelledby="vision-title">

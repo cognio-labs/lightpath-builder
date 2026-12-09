@@ -183,7 +183,7 @@ export default function AnnapurnaSewaPage() {
       <div className="relative z-10 w-full max-w-[1440px] mx-auto px-5 sm:px-6 lg:px-8 py-10 sm:py-12 lg:py-16">
         <div className="w-full md:w-[44%] lg:w-[42%] flex flex-col items-center md:items-start text-center md:text-left space-y-3.5">
           <h1 className="font-serif text-3xl sm:text-4xl lg:text-[48px] font-extrabold leading-[1.08] tracking-wide text-white uppercase">
-            ANNAPURNA SEWA
+            ANNAPURNA <span className="text-[#F5C75A]">SEWA</span>
           </h1>
 
           <p className="text-xs sm:text-[13px] font-bold tracking-[0.2em] text-[#E8B86D] uppercase">

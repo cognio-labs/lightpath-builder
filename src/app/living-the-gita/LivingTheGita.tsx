@@ -74,24 +74,6 @@ const impact = [
   { icon: Globe2, number: "100+", label: "Cities & Communities", detail: "with ongoing initiatives" },
 ];
 
-const stories = [
-  {
-    image: "/images/uploads/2025/09/sneha.webp",
-    quote: "The Gita sessions have given me clarity and practical guidance for everyday life. I feel more calm and positive in facing challenges.",
-    name: "A Community Member",
-  },
-  {
-    image: "/images/uploads/2025/09/akhilesh.webp",
-    quote: "The teachings have helped me stay focused and build a positive mindset. It's relevant and very practical for today's generation.",
-    name: "A Young Learner",
-  },
-  {
-    image: "/images/uploads/2025/09/guruji-1.webp",
-    quote: "This movement is creating a real change in society. More people are discovering the practical wisdom of the Gita and living better lives.",
-    name: "A Supporter",
-  },
-];
-
 const faqs = [
   {
     q: "How will my donation be used?",
@@ -162,10 +144,10 @@ export default function LivingTheGita() {
               TIMELESS WISDOM | STRONGER SOCIETY | BRIGHTER TOMORROW
             </p>
 
-            <h1 className="font-serif text-3xl sm:text-4xl lg:text-[48px] font-extrabold leading-[1.08] tracking-wide text-[#F7D78A] uppercase">
+            <h1 className="font-serif text-3xl sm:text-4xl lg:text-[48px] font-extrabold leading-[1.08] tracking-wide text-white uppercase">
               Living The Gita
               <br />
-              Movement
+              <span className="text-[#F5C75A]">Movement</span>
             </h1>
 
             <p className="text-sm sm:text-base lg:text-[17px] text-[#FFF3DE]/95 leading-relaxed font-normal max-w-[520px]">
@@ -358,28 +340,6 @@ export default function LivingTheGita() {
                 </article>
               ))}
             </div>
-          </div>
-        </div>
-      </section>
-
-      {/* 6. HEARTFELT STORIES */}
-      <section className={styles.stories} id="stories">
-        <div className={styles.container}>
-          <div className={styles.sectionTitle}>
-            <h2>HEARTFELT STORIES</h2>
-            <p>Real experiences from people whose lives have been touched by the movement.</p>
-          </div>
-          <div className={styles.storyGrid}>
-            {stories.map((story) => (
-              <article className={styles.storyCard} key={story.name}>
-                <img src={story.image} alt={story.name} loading="lazy" />
-                <div>
-                  <span className={styles.quoteMark}>“</span>
-                  <blockquote>{story.quote}</blockquote>
-                  <cite>- {story.name}</cite>
-                </div>
-              </article>
-            ))}
           </div>
         </div>
       </section>
