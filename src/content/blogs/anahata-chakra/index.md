@@ -21,7 +21,7 @@ In the vast expanse of spiritual practice, the Anahata Chakra emerges as a beaco
 
 ### **What is Anahata Chakra?**
 
-![](/images/blog/anahata-chakra/Heart-Chakra.webp) The Anahata Chakra, also known as the heart chakra, is the fourth primary chakra in the body's energy system. Representing the bridge between the lower chakras—associated with material existence—and the higher chakras—connected to consciousness and spirituality—the Anahata [**Chakra**](https://sciencedivine.org/7-chakras-of-body/) in body plays a pivotal role. It governs our ability to love unconditionally, empathize with others, and nurture a deep sense of peace and connectedness.
+![](/images/blog/anahata-chakra/Heart-Chakra.webp) The Anahata Chakra, also known as the heart chakra, is the fourth primary chakra in the body's energy system. Representing the bridge between the lower chakras, associated with material existence, and the higher chakras, connected to consciousness and spirituality, the Anahata [**Chakra**](https://sciencedivine.org/7-chakras-of-body/) in body plays a pivotal role. It governs our ability to love unconditionally, empathize with others, and nurture a deep sense of peace and connectedness.
 
 ### **Where is Anahata Chakra Location?**
 
@@ -33,7 +33,7 @@ Activating the Anahata Chakra offers a multitude of benefits. It enhances our ca
 
 ### **Anahata Chakra Mudra & Meditation:**
 
-![](/images/blog/anahata-chakra/Anahata-Chakra-Mudra-and-Meditation.webp) One effective way to engage with the Anahata Chakra is through the Anahata Chakra mudra, a specific hand gesture that facilitates the flow of energy to this center. Coupling the mudra with meditation for Anahata Chakra can significantly amplify the effects. Such meditation often involves visualizing the color green—the chakra's color—or chanting the seed mantra "**YAM**" to resonate with and activate the heart chakra.
+![](/images/blog/anahata-chakra/Anahata-Chakra-Mudra-and-Meditation.webp) One effective way to engage with the Anahata Chakra is through the Anahata Chakra mudra, a specific hand gesture that facilitates the flow of energy to this center. Coupling the mudra with meditation for Anahata Chakra can significantly amplify the effects. Such meditation often involves visualizing the color green, the chakra's color, or chanting the seed mantra "**YAM**" to resonate with and activate the heart chakra.
 
 ### **How to Activate Anahata Chakra:**
 

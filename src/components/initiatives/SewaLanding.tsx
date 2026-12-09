@@ -1,6 +1,7 @@
 "use client";
 
 import Image from "next/image";
+import Link from "next/link";
 import { useState } from "react";
 import { DonationForm } from "@/components/donation/DonationForm";
 import { sewaContent } from "./sewa-content";
@@ -11,10 +12,8 @@ export default function SewaLanding({ initiative }: { initiative: keyof typeof s
   const [shareStatus, setShareStatus] = useState("");
   const [shareFallback, setShareFallback] = useState("");
   const assets = `/images/${data.slug}`;
-  const heroImage = initiative === "gau" ? `${assets}/support-2.webp` : `${assets}/hero.webp`;
-  const visionImage = initiative === "health" ? `${assets}/support-1.webp` : `${assets}/vision.webp`;
-  const email = (subject: string, body: string) => `mailto:info@sciencedivine.org?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
-  const volunteer = email(`Volunteering for ${data.name}`, `Hello Science Divine Foundation,\n\nI would like to volunteer for ${data.name}. Please share the available opportunities and how I can get involved.\n\nThank you.`);
+  const heroImage = initiative === "gau" ? `${assets}/hero-vet.webp` : `${assets}/hero.webp`;
+  const visionImage = initiative === "health" ? `${assets}/vision-care.jpg` : `${assets}/vision.webp`;
 
   async function share() {
     const url = `${window.location.origin}/${data.slug}`;
@@ -29,16 +28,23 @@ export default function SewaLanding({ initiative }: { initiative: keyof typeof s
   }
 
   return <div className={`${styles.page} sewa-page`}>
-    <section className={`${styles.hero} ${initiative === "gau" ? styles.gauHero : ""}`} style={{ backgroundImage: `url('${heroImage}')` }}>
+    <section className={styles.hero}>
+      <div className={`${styles.heroMedia} ${initiative === "gau" ? styles.heroMediaGau : ""}`} aria-hidden="true">
+        <Image src={heroImage} alt="" fill priority sizes="58vw" />
+        <div className={styles.heroFade} />
+      </div>
       <div className={styles.heroInner}>
         <p className={styles.eyebrow}>A SCIENCE DIVINE FOUNDATION INITIATIVE</p>
-        <h1><span lang="hi" className={styles.hindi}>{data.hindi}</span><span>{data.name}</span></h1>
+        <h1>{data.hindi ? <span lang="hi" className={styles.hindi}>{data.hindi}</span> : null}<span>{data.name}</span></h1>
         <p className={styles.tagline}>{data.tagline}</p>
         <p className={styles.intro}>{data.intro}</p>
-        <a className={styles.goldButton} href="#contribution">Donate Now</a>
+        <div className={styles.heroActions}>
+          <a className={styles.heroDonate} href="#contribution">Donate Now <span aria-hidden="true">→</span></a>
+          <Link className={styles.heroVolunteer} href="/volunteer">Join Our Volunteer</Link>
+        </div>
       </div>
       <div className={styles.heroMobileMedia}>
-        <Image src={heroImage} alt={initiative === "gau" ? "A veterinarian caring for a cow" : data.name} width={1600} height={960} priority sizes="100vw" />
+        <Image src={heroImage} alt={data.name} width={1600} height={960} priority sizes="100vw" />
       </div>
     </section>
 
@@ -69,7 +75,7 @@ export default function SewaLanding({ initiative }: { initiative: keyof typeof s
     <section className={styles.involved}><div className={styles.container}><div className={styles.centerEyebrow}><p className={styles.eyebrow}>GET INVOLVED</p></div><h2>Three ways to support {data.name}</h2>
       <div className={styles.cards}>
         <a className={styles.actionCard} href="#contribution"><h3>Make a Contribution</h3><p>{data.contribution}</p></a>
-        <a className={styles.actionCard} href={volunteer}><h3>Volunteer Your Time</h3><p>Ask the Foundation about volunteering opportunities.</p></a>
+        <Link className={styles.actionCard} href="/volunteer"><h3>Volunteer Your Time</h3><p>Ask the Foundation about volunteering opportunities.</p></Link>
         <button type="button" className={styles.actionCard} onClick={share}><h3>Share the Initiative</h3><p>{data.share}</p></button>
       </div>
       <p role="status" className={styles.shareStatus}>{shareStatus}</p>

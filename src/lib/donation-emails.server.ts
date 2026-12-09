@@ -82,7 +82,7 @@ export async function sendDonationReceipt(args: {
         : `Thank you for supporting ${label}`;
 
   const intro = booking
-    ? `Dear ${name},<br><br>Thank you — we have received your contribution of <strong>${formatInr(amount)}</strong> for your <strong>Personal Session with Sadguru Sakshi Shree</strong>. Your contribution supports the Jhuggi Jhopdi Shiksha Sewa Mission.<br><br><strong>Our team will contact you within 24 hours</strong> on your phone or email to schedule your session.`
+    ? `Dear ${name},<br><br>Thank you, we have received your contribution of <strong>${formatInr(amount)}</strong> for your <strong>Personal Session with Sadguru Sakshi Shree</strong>. Your contribution supports the Jhuggi Jhopdi Shiksha Sewa Mission.<br><br><strong>Our team will contact you within 24 hours</strong> on your phone or email to schedule your session.`
     : kind === "monthly_first"
       ? `Dear ${name},<br><br>Thank you for becoming a monthly supporter of <strong>${escapeHtml(label)}</strong>. Your auto-pay of <strong>${formatInr(amount)} every month</strong> is now active, and your first payment has been received.`
       : kind === "monthly_renewal"
@@ -122,7 +122,7 @@ export async function sendDonationReceipt(args: {
     kind === "one_time" ? "" : "This amount is charged automatically every month. You can cancel anytime from your UPI app or bank, or by writing to us.",
     "For your 80G receipt, reply to this email with your PAN.",
     "",
-    `Science Divine Foundation — ${CONTACT_EMAIL}`,
+    `Science Divine Foundation | ${CONTACT_EMAIL}`,
   ].join("\n");
 
   await sendEmail({ to: donor.email, subject: title, html, text });
@@ -151,7 +151,7 @@ export async function sendPaymentFailed(args: {
 
   const intro = monthly
     ? `Dear ${name},<br><br>We tried to collect your monthly auto-pay donation of <strong>${formatInr(amount)}</strong> to <strong>${escapeHtml(label)}</strong>, but the payment did not go through. Razorpay will retry automatically. If it keeps failing, please check your UPI Autopay or card mandate, or set up your monthly donation again.`
-    : `Dear ${name},<br><br>Your payment of <strong>${formatInr(amount)}</strong> for <strong>${escapeHtml(label)}</strong> could not be completed${booking ? ", so your session is not booked yet" : ""}. <strong>No money has been taken</strong> — if any amount was debited, it will be refunded automatically by your bank.`;
+    : `Dear ${name},<br><br>Your payment of <strong>${formatInr(amount)}</strong> for <strong>${escapeHtml(label)}</strong> could not be completed${booking ? ", so your session is not booked yet" : ""}. <strong>No money has been taken</strong>, if any amount was debited, it will be refunded automatically by your bank.`;
 
   const rows: [string, string][] = [
     [booking ? "Booking" : "Sewa", label],
@@ -163,7 +163,7 @@ export async function sendPaymentFailed(args: {
     title,
     `<p style="font-size:15px;line-height:1.6;margin:0">${intro}</p>
      ${detailsTable(rows)}
-     ${monthly ? "" : `<p style="font-size:13px;color:#5a4448;line-height:1.6">If you retried and your payment went through, you will receive a separate receipt — you can ignore this email.</p>`}
+     ${monthly ? "" : `<p style="font-size:13px;color:#5a4448;line-height:1.6">If you retried and your payment went through, you will receive a separate receipt, you can ignore this email.</p>`}
      ${button(retryUrl, booking ? "Book again" : monthly ? "Set up monthly donation again" : "Try again")}`,
   );
 
@@ -179,7 +179,7 @@ export async function sendPaymentFailed(args: {
       : "No money has been taken. If you retried and your payment went through, you will receive a separate receipt.",
     `Try again: ${retryUrl}`,
     "",
-    `Science Divine Foundation — ${CONTACT_EMAIL}`,
+    `Science Divine Foundation | ${CONTACT_EMAIL}`,
   ].join("\n");
 
   await sendEmail({ to: donor.email, subject: title, html, text });
@@ -196,13 +196,13 @@ export async function sendSessionBookingAlert(args: {
   if (!to) return;
   const { donor, amount, paymentId } = args;
   const who = donor.name?.trim() || donor.email || "a visitor";
-  const title = `New Personal Session booking — ${who}`;
+  const title = `New Personal Session booking: ${who}`;
   const adminUrl = `${SITE_URL}/admin?tab=session`;
 
   const rows: [string, string][] = [
-    ["Name", donor.name?.trim() || "—"],
-    ["Email", donor.email || "—"],
-    ["Phone", donor.phone || "—"],
+    ["Name", donor.name?.trim() || "-"],
+    ["Email", donor.email || "-"],
+    ["Phone", donor.phone || "-"],
     ["Amount", formatInr(amount)],
     ["Paid on", istDate(args.paidAt)],
     ["Payment ID", paymentId],
@@ -210,7 +210,7 @@ export async function sendSessionBookingAlert(args: {
 
   const html = layout(
     title,
-    `<p style="font-size:15px;line-height:1.6;margin:0">A Personal Session with Sadguru Sakshi Shree has been booked and paid. Please contact them within 24 hours to schedule it — replying to this email goes straight to them.</p>
+    `<p style="font-size:15px;line-height:1.6;margin:0">A Personal Session with Sadguru Sakshi Shree has been booked and paid. Please contact them within 24 hours to schedule it, replying to this email goes straight to them.</p>
      ${detailsTable(rows)}
      ${button(adminUrl, "Open in admin")}`,
   );

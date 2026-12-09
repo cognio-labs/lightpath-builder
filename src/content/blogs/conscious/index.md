@@ -16,9 +16,9 @@ tags:
 ---
 
 
-Life is full of busy moments. Sometimes, we go through our days not really paying attention to what’s happening around us. But when we take time to be more conscious—really seeing, hearing, and feeling what’s around us—we can change how we live in amazing ways. This guide will show you simple steps to help your mind wake up every day, making life brighter and more interesting.
+Life is full of busy moments. Sometimes, we go through our days not really paying attention to what’s happening around us. But when we take time to be more conscious, really seeing, hearing, and feeling what’s around us, we can change how we live in amazing ways. This guide will show you simple steps to help your mind wake up every day, making life brighter and more interesting.
 
-Waking up isn't just about getting out of bed. It's about becoming conscious—fully aware and present in the moment. But what does it mean to be conscious, and how can we cultivate this state of heightened awareness every day? Let's explore simple steps to wake up your mind and live more consciously.
+Waking up isn't just about getting out of bed. It's about becoming conscious, fully aware and present in the moment. But what does it mean to be conscious, and how can we cultivate this state of heightened awareness every day? Let's explore simple steps to wake up your mind and live more consciously.
 
 Being more conscious means noticing what’s going on inside you and around you. It's like turning on a light in your mind so you can see and understand your thoughts and feelings better. It also means seeing the world more clearly and knowing how you fit into it.
 

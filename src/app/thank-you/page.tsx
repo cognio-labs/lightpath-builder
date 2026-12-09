@@ -29,7 +29,7 @@ function message({ for: paidFor, monthly }: Params) {
     title: `Thank you for supporting ${sewa.label}`,
     body:
       monthly === "1"
-        ? "Your monthly auto-pay is now active and your first payment has been received. It will be charged automatically every month — a confirmation has been sent to your email."
+        ? "Your monthly auto-pay is now active and your first payment has been received. It will be charged automatically every month, a confirmation has been sent to your email."
         : "Your contribution has been received. A receipt has been sent to your email. Your generosity makes a real difference.",
     cta: { href: "/initiatives", label: "Explore initiatives" },
   };

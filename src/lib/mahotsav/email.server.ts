@@ -40,7 +40,7 @@ export async function sendPassEmail(input: PassEmailInput): Promise<string> {
         <tr><td style="padding:24px">
           <p style="font-size:17px;margin:0 0 12px">Jai Gurudev, ${name} 🙏</p>
           <p style="font-size:15px;line-height:1.6;margin:0 0 16px">
-            Thank you for registering for ${festival} — celebrating the birthday of ${EVENT_CONFIG.honoree}.
+            Thank you for registering for ${festival}, celebrating the birthday of ${EVENT_CONFIG.honoree}.
             Your personal Entry Pass is below and attached to this email. Please show it at the entry.
           </p>
           <table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="font-size:14px;background:#F6ECDA;border-radius:10px;padding:12px 16px;margin-bottom:18px">
@@ -80,7 +80,7 @@ export async function sendPassEmail(input: PassEmailInput): Promise<string> {
     body: JSON.stringify({
       from,
       to: [input.to],
-      subject: `Your Entry Pass — ${festival}`,
+      subject: `Your Entry Pass: ${festival}`,
       html,
       text,
       attachments: [

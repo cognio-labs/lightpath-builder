@@ -37,7 +37,7 @@ export default async function AdminEventsPage({
         </Link>
       </header>
 
-      {saved && <p className="mb-4 rounded-xl bg-green-50 px-4 py-2.5 text-sm font-medium text-green-800">Event saved — it is now live on the Events page.</p>}
+      {saved && <p className="mb-4 rounded-xl bg-green-50 px-4 py-2.5 text-sm font-medium text-green-800">Event saved, it is now live on the Events page.</p>}
       {deleted && <p className="mb-4 rounded-xl bg-amber-50 px-4 py-2.5 text-sm font-medium text-amber-800">Event deleted.</p>}
 
       {loadError ? (

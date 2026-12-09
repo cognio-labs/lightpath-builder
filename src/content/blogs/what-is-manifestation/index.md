@@ -23,7 +23,7 @@ Have you ever wished for something so badly but didn't know how to make it come 
 
 ![What is Manifestation](/images/blog/what-is-manifestation/What-is-Manifestation.webp "What is Manifestation")
 
-Manifestation is the process of bringing your desires and intentions into reality through the power of thought, belief, and action. It's based on the principle that your thoughts and feelings can influence the outcome of your life. By focusing on positive or specific goals, and believing in the possibility of achieving them, you align your energy with what you wish to attract. This concept is often associated with the Law of Attraction, which suggests that like attracts like—meaning positive thoughts will attract positive outcomes, and negative thoughts will attract negative outcomes. Manifestation encourages mindfulness and proactive behaviour towards achieving personal goals, emphasizing the power of individual thought and emotion in shaping one's reality.
+Manifestation is the process of bringing your desires and intentions into reality through the power of thought, belief, and action. It's based on the principle that your thoughts and feelings can influence the outcome of your life. By focusing on positive or specific goals, and believing in the possibility of achieving them, you align your energy with what you wish to attract. This concept is often associated with the Law of Attraction, which suggests that like attracts like, meaning positive thoughts will attract positive outcomes, and negative thoughts will attract negative outcomes. Manifestation encourages mindfulness and proactive behaviour towards achieving personal goals, emphasizing the power of individual thought and emotion in shaping one's reality.
 
 ### How Manifestation Works?
 

@@ -124,7 +124,7 @@ export default function Page() {
               </p>
               <div style={{ display: "flex", gap: "16px", alignItems: "center", marginBottom: "24px" }}>
                 <a href={RAZORPAY_DONATION_LINK} target="_blank" rel="noopener noreferrer" style={{ display: "inline-flex", alignItems: "center", gap: "8px", background: "linear-gradient(135deg, #521623, #D4AF37)", color: "#0F172A", padding: "16px 36px", borderRadius: "100px", fontWeight: 700, fontSize: "1rem", textDecoration: "none", boxShadow: "0 8px 30px rgba(212,175,55,0.3)" }}>
-                  Start Course - ₹499 <ArrowRight size={16} />
+                  Start Course - ₹1,099 <ArrowRight size={16} />
                 </a>
               </div>
               <div style={{ display: "flex", alignItems: "center", gap: "10px" }}>
@@ -284,12 +284,12 @@ export default function Page() {
           <div style={{ background: "#FFFFFF", border: "2px dashed #D4AF37", borderRadius: "24px", padding: "40px", boxShadow: "0 10px 30px rgba(212,175,55,0.06)", position: "relative" }}>
             <h3 style={{ fontSize: "1.35rem", fontWeight: 800, color: "#0F172A", marginBottom: "12px" }}>Design Your Destiny / Science of Joyful Living</h3>
             <div style={{ display: "flex", justifyContent: "center", alignItems: "baseline", gap: "8px", marginBottom: "12px" }}>
-              <span style={{ fontSize: "2rem", fontWeight: 900, color: "#521623" }}>₹499/-</span>
+              <span style={{ fontSize: "2rem", fontWeight: 900, color: "#521623" }}>₹1,099/-</span>
               <span style={{ textDecoration: "line-through", color: "#94A3B8", fontSize: "1.1rem" }}>₹5,100/-</span>
             </div>
             <p style={{ color: "#64748B", fontSize: "0.85rem", fontWeight: 600, marginBottom: "28px" }}>Lifetime Access + Personalized Meditation Tools & Digital Kit Included</p>
             <a href={RAZORPAY_DONATION_LINK} target="_blank" rel="noopener noreferrer" style={{ display: "inline-block", background: "linear-gradient(135deg, #521623, #D4AF37)", color: "#0F172A", padding: "16px 48px", borderRadius: "100px", fontWeight: 800, fontSize: "1rem", textDecoration: "none", boxShadow: "0 8px 25px rgba(212,175,55,0.3)" }}>
-              BUY NOW - ₹499/-
+              BUY NOW - ₹1,099/-
             </a>
           </div>
         </div>

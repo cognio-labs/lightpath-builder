@@ -65,7 +65,7 @@ export const EVENT_CONFIG = {
 } as const;
 
 export const LOVE_AND_JOY_PARAGRAPHS = [
-  "The birthday celebration of Sadguru Sakshi Shree is one such special occasion — a day to come together, express our gratitude, experience joy and create unforgettable moments with our loved ones.",
+  "The birthday celebration of Sadguru Sakshi Shree is one such special occasion, a day to come together, express our gratitude, experience joy and create unforgettable moments with our loved ones.",
   "From the auspicious morning Aarti and delightful cultural performances by our school children to the joyful experience of Bhajan Clubbing, inspiring discourses, blessings and Prasad, every moment of this celebration is designed to bring us closer through love, happiness and togetherness.",
   "Come with your family and friends and be a part of this memorable celebration.",
 ];
@@ -171,7 +171,7 @@ export const ABOUT_PILLARS = [
   {
     title: "Self-Realization",
     description:
-      "Living with love, wisdom, and joyful balance — Bheetar se Sanyaas, Bahar se Sansaar.",
+      "Living with love, wisdom, and joyful balance, Bheetar se Sanyaas, Bahar se Sansaar.",
   },
 ];
 

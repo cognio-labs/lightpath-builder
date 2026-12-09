@@ -166,12 +166,12 @@ export default function PracharPrasarSewaPage() {
     <main className={styles.page}>
       <section className={styles.hero}>
         <div className={styles.heroCopy}>
-          <p className={styles.heroBadge}><Megaphone size={15} /> PRACHAR-PRASAR SEWA</p>
           <p className={styles.heroKicker}>A flagship initiative of Science Divine Foundation</p>
-          <h1>Help take the light of wisdom <em>to every home</em></h1>
-          <p className={styles.heroLead}>Be a part of spreading the teachings of Sadguru Sakshi Shree Ji and bringing awareness, meditation and self-discovery to people across India and beyond.</p>
+          <h1>Prachar Prasar <em>Sewa</em></h1>
+          <p className={styles.heroLead}><strong>Help take the light of wisdom to every home</strong>, be a part of spreading the teachings of Sadguru Sakshi Shree Ji and bringing awareness, meditation and self-discovery to people across India and beyond.</p>
           <div className={styles.heroActions}>
             <Link className={styles.primaryButton} href="#contribution">Contribute to Prachar-Prasar Sewa <ArrowRight size={17} /></Link>
+            <Link className={styles.volunteerButton} href="/volunteer">Join Our Volunteer</Link>
             <a className={styles.textLink} href="#why-it-matters">Why this sewa matters <ArrowDownRight size={15} /></a>
           </div>
           <div className={styles.heroNote}><span className={styles.noteMark}>✦</span><p>Every program, teaching and message can transform a life. Your support helps carry it beyond the walls of our centres and into more homes.</p></div>
@@ -187,7 +187,7 @@ export default function PracharPrasarSewaPage() {
           <p>Reaching them takes consistent communication: digital promotion, creative content, program awareness and outreach. Prachar-Prasar Sewa helps bring the Foundation’s initiatives to people who may not yet know about them.</p>
         </div>
         <figure className={styles.whyImage}>
-          <Image src="/images/volunteer/prachar-prasar-seva-hd.webp" alt="Community members receiving learning materials through a Science Divine outreach initiative" fill sizes="(max-width: 800px) 100vw, 40vw" />
+          <Image src="/images/prachar-prasar-auditorium.png" alt="Sadguru Sakshi Shree addressing a large audience at a Science Divine event" fill sizes="(max-width: 800px) 100vw, 40vw" />
           <figcaption><span>Reach more people</span><span>Share what helps</span></figcaption>
         </figure>
       </section>

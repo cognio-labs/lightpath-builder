@@ -8,7 +8,7 @@ export const COURSES_DATA = [
     category: "Mastery Course",
     tagline: "Manifest your dreams & unlock your full potential",
     desc: "Embark on a profound journey of self-discovery and empowerment with 'Design Your Destiny'. This transformative course empowers you to manifest your dreams, unlock your full potential, and create a life of success, fulfilment, and lasting happiness through powerful teachings and practical strategies.",
-    price: 499,
+    price: 1099,
     originalPrice: 5100,
     image: "/images/courses/design-your-destiny.jpg",
     objectPosition: "center 25%",
@@ -20,7 +20,7 @@ export const COURSES_DATA = [
     category: "Life Transformation",
     tagline: "Discover tools for joy, purpose, and well-being",
     desc: "Experience the transformative impact of the 'Science of Joyful Living course'. Discover tools for joy, purpose, and well-being, empowering you to live a fulfilling, balanced, and deeply meaningful life.",
-    price: 459,
+    price: 1099,
     originalPrice: 5100,
     image: "/images/courses/science-of-joyful-living.jpg",
     objectPosition: "center 25%",
@@ -88,7 +88,7 @@ export function CourseCardsGrid() {
               {/* Price Section */}
               <div className="flex flex-wrap items-baseline gap-2.5">
                 <span className="text-2xl sm:text-3xl font-extrabold text-[#521623] leading-none whitespace-nowrap">
-                  ₹{c.price}
+                  ₹{c.price.toLocaleString("en-IN")}
                 </span>
               </div>
 

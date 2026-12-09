@@ -130,50 +130,84 @@ const faqs = [
 export default function LivingTheGita() {
   return (
     <div className={`${styles.page} gita-page`}>
-      {/* 1. HERO SECTION — Full Panoramic Banner matching reference design with audience & Guruji */}
+      {/* 1. HERO SECTION — Selectable Text + Copyable Clean Auditorium Photo */}
       <section
         id="top"
-        className="relative w-full overflow-hidden bg-[#240407]"
+        className="relative w-full overflow-hidden text-white bg-[#2E0907]"
         aria-label="Living the Gita Movement Banner"
       >
-        <div className="sr-only">
-          <h1>HELP THE GITA REACH EVERY HOME</h1>
-          <p>TIMELESS WISDOM | STRONGER SOCIETY | BRIGHTER TOMORROW</p>
-          <p>
-            Your contribution helps us take practical Gita wisdom, learning programs and community
-            initiatives to millions of people across India and beyond.
-          </p>
+        {/* Desktop Right-side Clean Photo (copyable/downloadable) */}
+        <div className="hidden md:block absolute inset-y-0 right-0 w-[60%] lg:w-[62%] z-0">
+          <img
+            src="/images/prachar-prasar-auditorium.png"
+            alt="Sadguru Sakshi Shree addressing a massive audience at the Living the Gita Movement auditorium"
+            style={{ width: "100%", height: "100%", objectFit: "cover", objectPosition: "center 35%" }}
+            loading="eager"
+            fetchPriority="high"
+            className="block"
+          />
+          <div
+            className="absolute inset-y-0 left-0 w-[34%] pointer-events-none"
+            style={{
+              background:
+                "linear-gradient(to right, #2E0907 0%, rgba(46,9,7,0.85) 36%, rgba(46,9,7,0.32) 72%, transparent 100%)",
+            }}
+          />
         </div>
 
-        <div className={styles.heroArtwork}>
-          <picture>
-            <img
-              src="/images/living-the-moment/living-the-gita-hero-clean.webp"
-              alt="Help the Gita Reach Every Home, Living the Gita Movement with Sadguru Sakshi Shree addressing a massive audience"
-              className={styles.heroBannerImage}
-              width={2048}
-              height={768}
-              loading="eager"
-              fetchPriority="high"
-            />
-          </picture>
+        {/* Left Text Content (selectable & copyable) */}
+        <div className="relative z-10 max-w-[1320px] mx-auto px-5 sm:px-8 lg:px-12 py-12 sm:py-16 lg:py-20">
+          <div className="w-full md:w-[46%] lg:w-[45%] flex flex-col items-start text-left space-y-4 select-text">
+            <p className="text-[11px] sm:text-xs font-semibold tracking-[0.22em] text-[#E6BC6A] uppercase">
+              TIMELESS WISDOM | STRONGER SOCIETY | BRIGHTER TOMORROW
+            </p>
 
-          <div className={styles.mobileHeroCopy}>
-            <span>Timeless wisdom · Brighter tomorrow</span>
-            <h2>Help the Gita reach every home</h2>
-            <p>Take practical Gita wisdom and learning programs to communities everywhere.</p>
+            <h1 className="font-serif text-3xl sm:text-4xl lg:text-[48px] font-extrabold leading-[1.08] tracking-wide text-[#F7D78A] uppercase">
+              Living The Gita
+              <br />
+              Movement
+            </h1>
+
+            <p className="text-sm sm:text-base lg:text-[17px] text-[#FFF3DE]/95 leading-relaxed font-normal max-w-[520px]">
+              <strong className="text-[#F7D78A] font-semibold">Help the Gita reach every home</strong>, your contribution helps us take practical Gita wisdom, learning programs and community
+              initiatives to millions of people across India and beyond.
+            </p>
+
+            {/* Decorative Gold Line */}
+            <div className="w-56 h-[1px] bg-gradient-to-r from-[#E6BC6A]/80 via-[#E6BC6A]/40 to-transparent my-1" />
+
+            <div className="pt-1 flex flex-wrap items-center gap-3">
+              <a
+                href="#gita-contribution"
+                className="inline-flex items-center gap-2.5 px-7 py-3 rounded-full bg-[#F7C951] hover:bg-[#FFDC73] text-[#4A0F13] font-extrabold text-xs sm:text-sm tracking-wider uppercase shadow-lg shadow-black/30 transition-all duration-200 hover:-translate-y-0.5"
+                aria-label="Donate Now to Living the Gita Movement"
+              >
+                <span>DONATE NOW</span>
+                <ArrowRight size={17} aria-hidden="true" />
+              </a>
+              <a
+                href="/volunteer"
+                className="inline-flex items-center gap-2.5 px-7 py-3 rounded-full bg-white/10 hover:bg-white/20 text-white border border-white/30 backdrop-blur-sm font-bold text-xs sm:text-sm tracking-wider uppercase transition-all duration-200 hover:-translate-y-0.5"
+              >
+                <span>JOIN OUR VOLUNTEER</span>
+              </a>
+            </div>
           </div>
+        </div>
 
-          {/* Interactive "DONATE NOW" button hotspot directly over the graphic button */}
-          <a
-            href="#gita-contribution"
-            className={styles.heroDonateCta}
-            aria-label="Donate Now to Living the Gita Movement"
-            title="Donate Now to Living the Gita Movement"
-          >
-            <span>Donate now</span>
-            <ArrowRight size={17} aria-hidden="true" />
-          </a>
+        {/* Mobile Photo (below text with smooth top blend) */}
+        <div className="w-full md:hidden relative z-10">
+          <div
+            className="absolute inset-x-0 top-0 h-12 pointer-events-none z-10"
+            style={{
+              background: "linear-gradient(to bottom, #2E0907 0%, transparent 100%)",
+            }}
+          />
+          <img
+            src="/images/prachar-prasar-auditorium.png"
+            alt="Sadguru Sakshi Shree addressing a massive audience at the Living the Gita Movement auditorium"
+            className="w-full h-auto object-cover block"
+          />
         </div>
       </section>
 

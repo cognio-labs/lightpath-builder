@@ -44,7 +44,8 @@ export default function SolutionBenefits({ topic, cards }: { topic: string; card
                   <img
                     src={card.image}
                     alt={card.title}
-                    className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+                    style={{ width: "100%", height: "100%", objectFit: "cover", objectPosition: "center center" }}
+                    className="group-hover:scale-105 transition-transform duration-500 block"
                     loading="lazy"
                   />
                 </div>

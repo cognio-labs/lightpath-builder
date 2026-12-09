@@ -231,7 +231,7 @@ export default function Page() {
                     boxShadow: "0 6px 25px rgba(75,16,27,0.35)",
                   }}
                 >
-                  Book a Session <ArrowRight size={15} />
+                  Book a Personal Session <ArrowRight size={15} />
                 </Link>
                 <Link
                   href="/events"

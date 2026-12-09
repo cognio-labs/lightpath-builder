@@ -87,7 +87,7 @@ export function useSewaCheckout() {
       const rzp = new window.Razorpay({
         key: created.keyId,
         name: "Science Divine Foundation",
-        description: `${SEWAS[next.sewa].label} – ${formatInr(next.amount)}${monthly ? " / month" : ""}`,
+        description: `${SEWAS[next.sewa].label} - ${formatInr(next.amount)}${monthly ? " / month" : ""}`,
         image: "/favicon.ico",
         ...("subscriptionId" in created
           ? { subscription_id: created.subscriptionId }

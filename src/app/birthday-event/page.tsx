@@ -8,7 +8,7 @@ import { Calendar, Clock, MapPin, Gift, Star, ChevronDown } from "lucide-react";
 
 const AGENDA = [
   { time: "10:00 AM - 10:30 AM", title: "Arrival & Welcome", desc: "Seating, introduction, and opening musical invocation to set a peaceful tone.", icon: "🙏" },
-  { time: "10:30 AM - 11:30 AM", title: "Guided Meditation", desc: "Experiencing 'The Silence That Speaks' – a powerful hour of guided inner transformation.", icon: "🧘" },
+  { time: "10:30 AM - 11:30 AM", title: "Guided Meditation", desc: "Experiencing 'The Silence That Speaks': a powerful hour of guided inner transformation.", icon: "🧘" },
   { time: "11:30 AM - 12:30 PM", title: "Divine Pravachan", desc: "Guruji's discourse on selfless service, education, and inner peace (Shiksha Sewa).", icon: "📿" },
   { time: "12:30 PM - 01:00 PM", title: "Birthday Blessings", desc: "A special opportunity for individual and collective blessings from Sakshi Shree Guruji.", icon: "✨" },
   { time: "01:00 PM onwards", title: "Mahaprasad & Conclusion", desc: "Distribution of blessed food (Prasad) and departure.", icon: "🌸" },

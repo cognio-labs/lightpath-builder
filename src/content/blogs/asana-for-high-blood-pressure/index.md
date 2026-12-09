@@ -21,7 +21,7 @@ High Blood pressure affects millions worldwide, yet managing it doesn't always r
 
 ### Why Choose Yoga?
 
-Yoga has been shown to reduce stress levels, which often contribute to elevated blood pressure. By practicing specific asanas or poses, you can stimulate relaxation responses within the body, leading to better cardiovascular health. Additionally, regular practice promotes flexibility, balance, and strength—all essential components of maintaining good physical health.
+Yoga has been shown to reduce stress levels, which often contribute to elevated blood pressure. By practicing specific asanas or poses, you can stimulate relaxation responses within the body, leading to better cardiovascular health. Additionally, regular practice promotes flexibility, balance, and strength, all essential components of maintaining good physical health.
 
 ### Science Behind Yoga asanas for High Blood Pressure:
 
@@ -33,7 +33,7 @@ Yoga, with its roots deeply embedded in ancient Indian culture, has been scienti
 
 ![asana for high blood pressure Shavasana (Corpse Pose)](/images/blog/asana-for-high-blood-pressure/asana-for-high-blood-pressure-Shavasana-Corpse-Pose.webp "asana for high blood pressure Shavasana (Corpse Pose)")
 
-To perform Shavasana (Corpse Pose), Lie flat on your back with legs together but not touching, and arms close to the body with palms facing up. Close your eyes and take slow, deep breaths through your nose. Scan your body from head to toe, finding and releasing tension. Maintain this position for 5–15 minutes, focusing on complete relaxation.
+To perform Shavasana (Corpse Pose), Lie flat on your back with legs together but not touching, and arms close to the body with palms facing up. Close your eyes and take slow, deep breaths through your nose. Scan your body from head to toe, finding and releasing tension. Maintain this position for 5-15 minutes, focusing on complete relaxation.
 
 #### Baddha Konasana (Butterfly Pose):
 

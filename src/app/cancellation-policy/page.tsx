@@ -19,7 +19,7 @@ export default function Page() {
           </p>
           <h2 className="font-display text-xl font-bold text-gray-900 pt-4" style={{ borderBottom: "1px solid rgba(212,175,55,0.2)", paddingBottom: "0.5rem" }}>Refunds</h2>
           <p>
-            Approved refunds are processed within 7–10 business days to the original payment method.
+            Approved refunds are processed within 7-10 business days to the original payment method.
           </p>
           <h2 className="font-display text-xl font-bold text-gray-900 pt-4" style={{ borderBottom: "1px solid rgba(212,175,55,0.2)", paddingBottom: "0.5rem" }}>Personal Sessions</h2>
           <p>

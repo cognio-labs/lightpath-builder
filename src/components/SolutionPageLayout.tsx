@@ -206,7 +206,7 @@ export function SolutionPageLayout({
                     background: "linear-gradient(135deg, #F59E0B, #D4AF37)",
                   }}
                 >
-                  Book Personal Session <ArrowRight size={15} />
+                  Book a Personal Session <ArrowRight size={15} />
                 </Link>
                 <Link
                   href="/courses"

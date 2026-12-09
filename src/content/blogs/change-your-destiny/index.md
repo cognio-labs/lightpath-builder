@@ -89,7 +89,7 @@ This isn’t about self-criticism but recognizing your strengths and using them 
 
 ### Setting SMART Goals
 
-Once you have identified areas for growth, set SMART goals—Specific, Measurable, Achievable, Relevant, and Time-bound.
+Once you have identified areas for growth, set SMART goals, Specific, Measurable, Achievable, Relevant, and Time-bound.
 
 - **Specific:** Answer the “wh-” questions (who, what, where, when, which, why).
 - **Measurable:** Track your progress.

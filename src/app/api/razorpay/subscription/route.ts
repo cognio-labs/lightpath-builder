@@ -42,7 +42,7 @@ async function planIdFor(sewa: SewaKey, amount: number) {
       period: "monthly",
       interval: 1,
       item: {
-        name: `${SEWAS[sewa].label} – ₹${amount.toLocaleString("en-IN")} / month`,
+        name: `${SEWAS[sewa].label} - ₹${amount.toLocaleString("en-IN")} / month`,
         amount: toPaise(amount),
         currency: "INR",
       },

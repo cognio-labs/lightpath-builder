@@ -75,7 +75,6 @@ export function GallerySection({ items }: { items: GalleryItem[] }) {
               </button>
 
               <div className="absolute inset-x-0 bottom-0 p-5 text-[#FDF8EF]">
-                <span className="mb-2 block h-[2px] w-10 rounded-full bg-[#F2C97D]" aria-hidden="true" />
                 <h3 className="font-mahotsav-display text-xl font-bold leading-tight sm:text-2xl">
                   {item.title}
                 </h3>

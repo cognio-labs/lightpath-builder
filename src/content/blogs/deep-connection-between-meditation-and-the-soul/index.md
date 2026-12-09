@@ -38,7 +38,7 @@ Once you have found your quiet space, it’s time to focus on your breath. Breat
 
 ### Step 3: Letting Go of External Thoughts
 
-Now comes the tricky part—letting go of thoughts. Thoughts are like uninvited guests that love to crash your meditation party. But instead of pushing them away, acknowledge them and gently let them go. Imagine your thoughts as clouds passing by in the sky. They come and go, but they don’t linger. The more you practice this, the easier it becomes to dive deeper into your meditation, where you can truly connect with your soul.
+Now comes the tricky part, letting go of thoughts. Thoughts are like uninvited guests that love to crash your meditation party. But instead of pushing them away, acknowledge them and gently let them go. Imagine your thoughts as clouds passing by in the sky. They come and go, but they don’t linger. The more you practice this, the easier it becomes to dive deeper into your meditation, where you can truly connect with your soul.
 
 ### Step 4: Embracing the Stillness
 

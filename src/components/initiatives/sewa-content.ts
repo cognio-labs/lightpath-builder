@@ -1,7 +1,7 @@
 export const sewaContent = {
   gau: {
-    name: "Gau Sewa", hindi: "गौ सेवा", slug: "gau-sewa",
-    tagline: "NOURISH. PROTECT. CARE.",
+    name: "Gau Sewa", hindi: "", slug: "gau-sewa",
+    tagline: "Nourish. Protect. Care.",
     intro: "Help provide nourishing fodder, veterinary care and a safe place to rest for cows in need.",
     pillars: ["Nutritious Fodder", "Veterinary Care", "Safe Shelter", "Compassionate Care"],
     visionTitle: "Compassion begins with everyday care",
@@ -21,13 +21,13 @@ export const sewaContent = {
     closing: "Help care for cows, one day at a time",
   },
   health: {
-    name: "Swasthya Sewa", hindi: "स्वास्थ्य सेवा", slug: "swasthya-seva",
+    name: "Swasthya Sewa", hindi: "", slug: "swasthya-seva",
     tagline: "CARE CLOSER TO HOME",
     intro: "Help bring basic health check-ups, health awareness and care guidance closer to communities.",
     pillars: ["Health Check-ups", "Health Awareness", "Follow-up Guidance", "Compassionate Care"],
     visionTitle: "Bringing basic care closer to home",
     vision: "Science Divine Foundation aims to help communities access basic check-ups, learn about preventive care and find the right follow-up support.",
-    visionAlt: "Doctor listening to an older patient at a community health camp",
+    visionAlt: "Doctor checking an elderly woman's blood pressure at an outdoor Swasthya Sewa community health camp",
     support: [
       { title: "Community Health Camps", text: "Support outreach camps where people can speak with healthcare professionals and receive basic check-ups.", alt: "Doctor consulting with an older patient at a health camp" },
       { title: "Health Awareness", text: "Support sessions that explain preventive care and when to seek professional help in everyday language.", alt: "Doctor explaining preventive care to community members" },

@@ -5,7 +5,7 @@ export const metadata: Metadata = {
   title: "Gau Sewa | Science Divine Foundation",
   description: "Help provide nourishing fodder, veterinary care and a safe place to rest for cows in need.",
   alternates: { canonical: "/gau-sewa" },
-  openGraph: { title: "Gau Sewa | Science Divine Foundation", url: "/gau-sewa", images: ["/images/gau-sewa/hero.webp"] },
+  openGraph: { title: "Gau Sewa | Science Divine Foundation", url: "/gau-sewa", images: ["/images/gau-sewa/hero-vet.webp"] },
 };
 
 export default function Page() { return <SewaLanding initiative="gau" />; }

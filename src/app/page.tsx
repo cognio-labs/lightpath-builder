@@ -460,7 +460,7 @@ export default async function Page() {
                 integral part of everyday life, freeing humanity from ideologies and belief systems that have divided us through the ages.
               </p>
               <p className="text-gray-700 leading-relaxed font-medium text-base sm:text-lg max-w-full lg:max-w-2xl">
-                Our fundamental maxim is <span className="font-serif italic font-semibold text-[#8B6914] text-lg lg:text-xl">&quot;Bheetar se sanyaas, bahar se sansaar&quot;</span> – total participation in worldly life while enjoying complete inner renunciation.
+                Our fundamental maxim is <span className="font-serif italic font-semibold text-[#8B6914] text-lg lg:text-xl">&quot;Bheetar se sanyaas, bahar se sansaar&quot;</span>, total participation in worldly life while enjoying complete inner renunciation.
               </p>
               <div className="pt-3">
                 <Link
@@ -479,10 +479,10 @@ export default async function Page() {
           {/* Responsive Portrait — single DOM image for mobile & desktop */}
           <div className="mt-4 flex justify-center w-full relative z-20 -mb-1 lg:mt-0 lg:w-auto lg:flex lg:items-end lg:justify-end lg:absolute lg:-top-6 lg:bottom-0 lg:right-10 xl:right-14 lg:z-10 lg:pointer-events-none">
             <Image
-              src="/images/about-sakshi-shree-user.webp"
+              src="/images/sakshi-shree-new-portrait.png"
               alt="Sadguru Sakshi Shree"
-              width={1600}
-              height={2400}
+              width={1024}
+              height={2048}
               quality={85}
               sizes="(max-width: 640px) calc(100vw - 32px), (max-width: 1023px) 400px, (max-width: 1280px) 440px, 520px"
               className="w-full max-w-[340px] sm:max-w-[400px] h-auto lg:w-auto lg:h-full lg:max-w-[520px] lg:max-h-full xl:max-w-[600px] object-contain object-bottom block drop-shadow-[0_16px_28px_rgba(40,20,10,0.18)] lg:drop-shadow-[0_24px_36px_rgba(40,20,10,0.18)]"
@@ -697,7 +697,7 @@ export default async function Page() {
             <h2 className="font-serif text-3xl sm:text-4xl md:text-5xl font-normal text-[#521623]">
               Our Impact
             </h2>
-            <p className="text-sm sm:text-base text-gray-600 font-normal tracking-wide">
+            <p className="mx-auto w-full text-center text-sm sm:text-base text-gray-600 font-normal tracking-wide">
               A growing movement of awareness, peace and service.
             </p>
           </div>

@@ -1,7 +1,7 @@
 import { ImageResponse } from "next/og";
 import { EVENT_CONFIG } from "@/lib/mahotsav/event";
 
-export const alt = `${EVENT_CONFIG.honoree} — ${EVENT_CONFIG.title}`;
+export const alt = `${EVENT_CONFIG.honoree}: ${EVENT_CONFIG.title}`;
 export const size = {
   width: 1200,
   height: 630,
@@ -92,7 +92,7 @@ export default function OpenGraphImage() {
               lineHeight: 1.35,
             }}
           >
-            A Day of Love, Joy & Celebration — Morning Aarti, Cultural
+            A Day of Love, Joy & Celebration, Morning Aarti, Cultural
             Performances, Live Bhajan Clubbing, Spiritual Discourses & Prasad.
           </div>
         </div>

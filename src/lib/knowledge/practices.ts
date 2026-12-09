@@ -6,7 +6,7 @@ export const practicesKnowledge: KnowledgeItem[] = [
     id: "practice-meditation",
     title: "Meditation in Science Divine",
     category: "MEDITATION",
-    content: `In Science Divine, meditation is not passive sitting or escaping worldly reality — it is the direct science of knowing yourself. 
+    content: `In Science Divine, meditation is not passive sitting or escaping worldly reality, it is the direct science of knowing yourself. 
 Key meditation practices include:
 - Sakshi Sadhana: Cultivating non-judgmental awareness (witnessing thoughts as clouds passing in the sky).
 - Vipassana & Breath Awareness: Anchoring consciousness into the present moment.
@@ -59,7 +59,7 @@ Practices include:
     id: "practice-mindfulness",
     title: "Mindfulness & Present-Moment Awareness",
     category: "PRACTICES",
-    content: `Mindfulness is the art of being 100% present in whatever you are doing — eating, working, conversing, or resting.
+    content: `Mindfulness is the art of being 100% present in whatever you are doing, eating, working, conversing, or resting.
 When you live mindfully, the subconscious loops of regret about the past and anxiety about the future lose their grip. 
 Science Divine teaches 'Just Sitting Doing Nothing' and conscious everyday living to restore clarity and peaceful focus.`,
     sourceUrl: scienceDivineLinks.mindfulness,

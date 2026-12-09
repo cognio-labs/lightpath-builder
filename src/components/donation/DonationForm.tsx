@@ -37,7 +37,7 @@ export function DonationForm({
   const [donor, setDonor] = useState<Donor>({ name: "", email: "", phone: "" });
   const amount = Number(amountInput);
   const monthly = frequency === "monthly";
-  const formattedAmount = amount > 0 ? amount.toLocaleString("en-IN") : "—";
+  const formattedAmount = amount > 0 ? amount.toLocaleString("en-IN") : "-";
 
   // Coming back from the Razorpay page via Back restores this page from cache.
   useEffect(() => {

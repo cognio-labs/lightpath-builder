@@ -7,6 +7,8 @@ import {
   FaWhatsapp,
   FaXTwitter,
   FaLinkedinIn,
+  FaNewspaper,
+  FaRadio,
 } from "react-icons/fa6";
 import { SiGoogleads } from "react-icons/si";
 
@@ -19,10 +21,12 @@ const PLATFORMS = [
   { name: "X", Icon: FaXTwitter, color: "#ffffff", bg: "linear-gradient(135deg,#2b2b2b,#000000)" },
   { name: "LinkedIn", Icon: FaLinkedinIn, color: "#ffffff", bg: "linear-gradient(135deg,#2a8bd6,#0a66c2)" },
   { name: "Google Ads", Icon: SiGoogleads, color: "#4285F4", bg: "#ffffff" },
+  { name: "News & Print", Icon: FaNewspaper, color: "#ffffff", bg: "linear-gradient(135deg,#8b1e3f,#5a1a2a)" },
+  { name: "Radio", Icon: FaRadio, color: "#ffffff", bg: "linear-gradient(135deg,#f0a93b,#c97a12)" },
 ];
 
 const DURATION = 60; // seconds per rotation (bada = dheema)
-const RADIUS = 39; // % of container size
+const RADIUS = 40; // % of container size
 
 export default function SocialOrbit() {
   const n = PLATFORMS.length;
@@ -30,20 +34,20 @@ export default function SocialOrbit() {
     <div className="so-wrap" aria-label="Social media platforms for sharing the teachings">
       <style>{`
         .so-wrap {
-          --size: min(540px, 92vw);
+          --size: min(470px, 92vw);
           position: relative; width: var(--size); height: var(--size); margin: 0 auto;
           isolation: isolate;
         }
         .so-wrap .halo {
           position: absolute; inset: -6%; z-index: -1; border-radius: 50%;
-          background: radial-gradient(circle, rgba(232,186,110,.28) 0%, rgba(232,186,110,.10) 45%, rgba(232,186,110,0) 70%);
+          background: radial-gradient(circle, rgba(242,203,105,.30) 0%, rgba(242,203,105,.10) 45%, rgba(232,186,110,0) 70%);
           pointer-events: none;
         }
         .so-wrap .orbit-line {
           position: absolute; left: 50%; top: 50%; z-index: 0;
           width: ${RADIUS * 2}%; height: ${RADIUS * 2}%;
           transform: translate(-50%, -50%); border-radius: 50%;
-          border: 1px solid rgba(168,105,31,.30);
+          border: 1px solid rgba(242,203,105,.45);
           pointer-events: none;
         }
         .so-wrap .ring {
@@ -62,7 +66,7 @@ export default function SocialOrbit() {
         .so-wrap .badge {
           position: relative; width: 58px; height: 58px;
           display: grid; place-items: center; border-radius: 18px; font-size: 26px;
-          box-shadow: 0 0 0 4px rgba(255,255,255,.75), 0 10px 24px rgba(90,26,42,.16),
+          box-shadow: 0 0 0 4px rgba(255,255,255,.85), 0 10px 26px rgba(20,3,8,.45),
                       inset 0 1px 0 rgba(255,255,255,.35);
           animation: so-counter ${DURATION}s linear infinite !important;
           animation-duration: ${DURATION}s !important;
@@ -72,14 +76,14 @@ export default function SocialOrbit() {
         }
         .so-wrap .badge small {
           position: absolute; top: 70px; left: 50%; transform: translateX(-50%);
-          font: 600 12px/1 Inter, system-ui, sans-serif; color: #6b4a42; white-space: nowrap;
+          font: 600 12px/1 Inter, system-ui, sans-serif; color: #f6e2b8; white-space: nowrap; text-shadow: 0 1px 6px rgba(30,5,10,.6);
         }
         .so-wrap .center {
           position: absolute; left: 50%; top: 50%; z-index: 1;
           width: 46%; height: 46%; transform: translate(-50%, -50%);
           border-radius: 50%; background: radial-gradient(circle at 30% 25%, #fff, #fff6e6 80%);
           display: grid; place-items: center; text-align: center; padding: 5%;
-          box-shadow: 0 24px 60px rgba(168,105,31,.20), 0 0 0 8px rgba(255,255,255,.55),
+          box-shadow: 0 24px 60px rgba(20,3,8,.45), 0 0 0 8px rgba(255,255,255,.28),
                       inset 0 0 0 1px rgba(168,105,31,.14);
         }
         .so-wrap .center .tag { display: block; font: 700 10px Inter, sans-serif; letter-spacing: .14em; color: #a8691f; white-space: nowrap; }

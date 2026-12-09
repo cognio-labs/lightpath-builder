@@ -149,14 +149,14 @@ export function EventForm({ event }: { event?: SiteEvent }) {
           />
         </label>
         <label className={`${labelClass} sm:col-span-2`}>
-          Registration link <span className="font-normal text-[#7A6165]">(optional — e.g. a Razorpay page or Google Form; shown as a Register button while the event is upcoming)</span>
+          Registration link <span className="font-normal text-[#7A6165]">(optional, e.g. a Razorpay page or Google Form; shown as a Register button while the event is upcoming)</span>
           <input name="register_url" type="url" defaultValue={event?.register_url ?? ""} placeholder="https://" className={inputClass} />
         </label>
       </section>
 
       {/* Gallery */}
       <section className="rounded-2xl border border-[#E8D6B5] bg-white p-5 shadow-sm">
-        <p className={labelClass}>Event photos <span className="font-normal text-[#7A6165]">(optional — shown as the recap gallery on the event page)</span></p>
+        <p className={labelClass}>Event photos <span className="font-normal text-[#7A6165]">(optional, shown as the recap gallery on the event page)</span></p>
         <div className="mt-3 grid grid-cols-2 gap-3 sm:grid-cols-4">
           {gallery.map((url) => (
             <div key={url} className="relative overflow-hidden rounded-xl border border-[#E8D6B5]">

@@ -1,7 +1,7 @@
 "use client";
 import Link from "next/link";
 import { useCallback, useEffect, useRef, useState, type ReactNode } from "react";
-import { animate, motion, useInView, useMotionValue, useReducedMotion, useScroll, useTransform } from "framer-motion";
+import { animate, motion, useInView, useMotionValue, useReducedMotion, useTransform } from "framer-motion";
 import { ArrowRight, BookOpen, ChevronLeft, ChevronRight, CookingPot, Landmark, School } from "lucide-react";
 
 const EASE = [0.22, 1, 0.36, 1] as const;
@@ -640,57 +640,6 @@ function JourneyTimeline() {
   );
 }
 
-/* ─────────────────────────── LIVING THE GITA ─────────────────────────── */
-
-function LivingTheGita() {
-  const reduce = useReducedMotion();
-  const sectionRef = useRef<HTMLElement>(null);
-  const { scrollYProgress } = useScroll({ target: sectionRef, offset: ["start end", "end start"] });
-  const scale = useTransform(scrollYProgress, [0, 0.7], reduce ? [1, 1] : [1.12, 1]);
-
-  return (
-    <section ref={sectionRef} className="relative overflow-hidden bg-[#5A0F1F]">
-      <motion.img
-        src="/images/about-movement/gita-bg.jpg"
-        alt=""
-        aria-hidden="true"
-        loading="lazy"
-        decoding="async"
-        style={{ ...FILL, scale }}
-        className="absolute inset-0 w-full object-cover object-[78%_center]"
-      />
-      <div className="absolute inset-0 bg-[#4A0C1A]/75 backdrop-blur-[1px]" />
-
-      <div className="container-page relative py-10 sm:py-12 flex justify-center">
-        <div className="max-w-3xl mx-auto text-center flex flex-col items-center">
-          <Reveal>
-            <Eyebrow light center>Living the Gita Movement</Eyebrow>
-          </Reveal>
-          <Reveal delay={0.1}>
-            <h2 style={SERIF} className="mt-5 font-medium leading-[1.1] text-[#FBF3E4] text-[clamp(2.4rem,5vw,3.9rem)] text-center">
-              From knowing the wisdom
-              <br />
-              <span className="italic text-[#E9B949]">to living it.</span>
-            </h2>
-          </Reveal>
-          <Reveal delay={0.2}>
-            <p className="mt-5 text-base sm:text-lg leading-relaxed text-[#F3E6D2] text-center max-w-xl mx-auto">
-              Discover timeless Gita wisdom for a more aware, purposeful everyday life.
-            </p>
-          </Reveal>
-          <Reveal delay={0.3}>
-            <div className="mt-8 flex justify-center">
-              <PrimaryButton href="/courses" variant="gold">
-                Discover the Movement
-              </PrimaryButton>
-            </div>
-          </Reveal>
-        </div>
-      </div>
-    </section>
-  );
-}
-
 /* ─────────────────────────── CLOSING CTA ─────────────────────────── */
 
 function JourneyCta() {
@@ -723,7 +672,6 @@ export default function Page() {
       <Vision />
       <ServiceInitiatives />
       <JourneyTimeline />
-      <LivingTheGita />
       <JourneyCta />
     </>
   );

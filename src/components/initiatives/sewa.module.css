@@ -62,40 +62,6 @@
   scroll-margin-top: 115px;
 }
 
-/* Hero: the image is a quiet backdrop; the copy always owns a predictable column. */
-.hero {
-  display: flex;
-  min-height: clamp(31rem, 43vw, 41rem);
-  color: #fff7e8;
-  background-color: #560f1b;
-  background-repeat: no-repeat;
-  background-position: right center;
-  background-size: auto 100%;
-}
-
-.heroInner {
-  display: flex;
-  width: 100%;
-  min-height: inherit;
-  flex-direction: column;
-  justify-content: center;
-  padding: clamp(3rem, 6vw, 5.5rem) clamp(1.5rem, 6vw, 6rem);
-  background: linear-gradient(90deg, #560f1b 0%, #560f1b 26%, rgba(86, 15, 27, 0.85) 42%, rgba(86, 15, 27, 0.2) 60%, rgba(86, 15, 27, 0) 74%);
-}
-
-.hero.gauHero {
-  background-position: right center;
-  background-size: auto 75%;
-}
-
-.hero.gauHero .heroInner {
-  background: linear-gradient(90deg, #560f1b 0%, #560f1b 26%, rgba(86, 15, 27, .78) 39%, rgba(86, 15, 27, .2) 51%, transparent 59%);
-}
-
-.heroMobileMedia {
-  display: none;
-}
-
 .page .eyebrow {
   color: #a95000;
   font-size: clamp(0.6875rem, 0.8vw, 0.875rem);
@@ -112,40 +78,11 @@
   text-align: center;
 }
 
-.hero .eyebrow,
-.hero .tagline {
-  color: #f6cb57;
-}
-
-.hero h1 {
-  display: flex;
-  max-width: 42rem;
-  flex-direction: column;
-  margin: clamp(1rem, 2vw, 1.5rem) 0 0.75rem;
-  font-size: clamp(3rem, 5.9vw, 4.875rem);
-  line-height: 1.05;
-  overflow-wrap: break-word;
-}
-
-.hero .hindi {
-  color: #f6cb57;
-  font-family: Georgia, "Nirmala UI", serif;
-  font-size: 1em;
-  line-height: 1.2;
-}
-
 .tagline {
   margin-bottom: 1rem !important;
   font-size: clamp(0.75rem, 1vw, 0.9375rem);
   font-weight: 700;
   letter-spacing: 0.01em;
-}
-
-.hero .intro {
-  max-width: 30rem;
-  margin-bottom: 2rem;
-  font-size: clamp(1.05rem, 1.55vw, 1.375rem);
-  line-height: 1.25;
 }
 
 .goldButton {
@@ -507,29 +444,7 @@
   white-space: nowrap;
 }
 
-@media (min-width: 1600px) {
-  .hero {
-    background-size: auto 112%;
-  }
-}
-
 @media (max-width: 1050px) {
-  .hero {
-    background-size: cover;
-    background-position: 68% center;
-  }
-
-  .heroInner {
-    background: linear-gradient(90deg, #560f1bf5 0%, #560f1bdc 45%, #560f1b59 100%);
-  }
-
-  .hero.gauHero {
-    background-size: auto 68%;
-  }
-
-  .hero.gauHero .heroInner {
-    background: linear-gradient(90deg, #560f1b 0%, #560f1b 31%, rgba(86, 15, 27, .68) 45%, transparent 58%);
-  }
 
   .visionSection {
     grid-template-columns: 1fr;
@@ -542,6 +457,7 @@
 }
 
 @media (max-width: 900px) {
+
   .visionCard {
     grid-template-columns: 1fr;
   }
@@ -560,55 +476,6 @@
 }
 
 @media (max-width: 767px) {
-  .hero {
-    min-height: 0;
-    flex-direction: column;
-    background-color: #560f1b;
-    background-image: linear-gradient(105deg, #3d0a12 0%, #5c1421 45%, #6b1a28 70%, #9b4e2a 100%) !important;
-  }
-
-  .heroInner {
-    min-height: 0;
-    padding: 2rem 5.5rem 1.75rem 1.25rem;
-    background: none;
-  }
-
-  .hero.gauHero .heroInner {
-    background: none;
-  }
-
-  .heroMobileMedia {
-    display: block;
-    width: 100%;
-    overflow: hidden;
-  }
-
-  .heroMobileMedia img {
-    display: block;
-    width: 100%;
-    height: auto;
-    max-height: 280px;
-    object-fit: cover;
-    object-position: right center;
-  }
-
-  .hero.gauHero .heroMobileMedia img {
-    max-height: 340px;
-    object-position: center;
-  }
-
-  .hero h1 {
-    max-width: 100%;
-    margin-top: 0.875rem;
-    font-size: clamp(2.2rem, 9.5vw, 3rem);
-    line-height: 1.08;
-  }
-
-  .hero .intro {
-    max-width: 24rem;
-    margin-bottom: 1.35rem;
-    font-size: clamp(0.95rem, 4vw, 1.1rem);
-  }
 
   .goldButton {
     min-height: 2.75rem;
@@ -663,19 +530,6 @@
 }
 
 @media (max-width: 359px) {
-  .heroInner {
-    min-height: 34rem;
-    padding-right: 3.75rem;
-    padding-left: 1rem;
-  }
-
-  .hero h1 {
-    font-size: clamp(2.25rem, 12vw, 2.8rem);
-  }
-
-  .hero .intro {
-    font-size: 1rem;
-  }
 
   .pillars {
     padding-inline: 0.75rem;
@@ -791,3 +645,200 @@ section.faq .faqGrid {
   background-position: center;
 }
 
+
+/* Hero — shared Science Divine sewa theme (same look as Shiksha Sewa) */
+.hero {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  color: #fff;
+  background: #5c1421;
+}
+
+.heroMedia {
+  position: absolute;
+  top: 0;
+  right: 0;
+  bottom: 0;
+  z-index: 0;
+  width: 58%;
+}
+
+.heroMedia img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+  -webkit-mask-image: linear-gradient(to right, transparent 0%, #000 30%);
+  mask-image: linear-gradient(to right, transparent 0%, #000 30%);
+}
+
+/* Gau Sewa: keep the vet's head in frame (wide, short hero crops top/bottom) */
+.heroMediaGau img {
+  object-position: center 0%;
+}
+
+.heroFade {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(to right, #5c1421 0%, rgba(92, 20, 33, 0.92) 12%, rgba(92, 20, 33, 0.75) 24%, rgba(92, 20, 33, 0.5) 38%, rgba(92, 20, 33, 0.25) 52%, rgba(92, 20, 33, 0.08) 68%, transparent 85%);
+}
+
+.heroInner {
+  position: relative;
+  z-index: 2;
+  display: flex;
+  min-height: min(500px, calc(100vh - 92px));
+  max-width: none;
+  margin: 0;
+  flex-direction: column;
+  justify-content: center;
+  padding: 2.5rem 2rem 2.5rem clamp(24px, 6vw, 100px);
+}
+
+.heroInner > * {
+  max-width: min(100%, 31rem);
+}
+
+.hero .eyebrow {
+  color: #e8b86d;
+  font-size: 0.6875rem;
+  font-weight: 700;
+  letter-spacing: 0.3em;
+  text-transform: uppercase;
+}
+
+.hero h1 {
+  display: flex;
+  flex-direction: column;
+  margin: 1rem 0 0.75rem;
+  color: #fff;
+  font-family: var(--font-playfair), Georgia, "Times New Roman", serif;
+  font-size: 1.875rem;
+  font-weight: 800;
+  line-height: 1.08;
+  letter-spacing: 0.025em;
+  text-transform: uppercase;
+  overflow-wrap: break-word;
+}
+
+@media (min-width: 640px) {
+  .hero h1 { font-size: 2.25rem; }
+}
+
+@media (min-width: 1024px) {
+  .hero h1 { font-size: 3rem; }
+}
+
+.hero h1 .hindi {
+  color: #fff;
+  font-family: Georgia, "Nirmala UI", serif;
+}
+
+.hero h1 > span:last-child {
+  color: #eba528;
+}
+
+.hero .tagline {
+  margin-bottom: 0.75rem !important;
+  color: #e8b86d;
+  font-size: 0.8125rem;
+  font-weight: 700;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+}
+
+.hero .intro {
+  max-width: 28rem;
+  margin-bottom: 1.5rem;
+  color: rgba(255, 255, 255, 0.9);
+  font-size: clamp(0.875rem, 1.2vw, 0.9375rem);
+  line-height: 1.65;
+}
+
+.heroActions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.875rem;
+}
+
+.heroDonate,
+.heroVolunteer {
+  display: inline-flex;
+  min-height: 2.75rem;
+  align-items: center;
+  justify-content: center;
+  gap: 0.625rem;
+  padding: 0.7rem 1.75rem;
+  border-radius: 99px;
+  font-size: 0.875rem;
+  transition: transform 0.2s, background 0.2s, border-color 0.2s;
+}
+
+.heroDonate {
+  background: #eba528;
+  color: #3b0910;
+  font-weight: 700;
+  box-shadow: 0 10px 24px rgba(120, 53, 15, 0.4);
+}
+
+.heroDonate:hover {
+  background: #d9941c;
+  transform: scale(1.04);
+}
+
+.heroVolunteer {
+  border: 1px solid rgba(255, 255, 255, 0.25);
+  background: rgba(255, 255, 255, 0.1);
+  color: #fff;
+  font-weight: 600;
+  backdrop-filter: blur(4px);
+}
+
+.heroVolunteer:hover {
+  border-color: rgba(255, 255, 255, 0.4);
+  background: rgba(255, 255, 255, 0.2);
+}
+
+.heroMobileMedia {
+  display: none;
+}
+
+@media (max-width: 767px) {
+  .heroMedia {
+    display: none;
+  }
+
+  .heroInner {
+    min-height: 0;
+    padding: 2rem 1.25rem 1.5rem;
+  }
+
+  .heroMobileMedia {
+    position: relative;
+    z-index: 2;
+    display: block;
+    width: 100%;
+  }
+
+  .heroMobileMedia img {
+    display: block;
+    width: 100%;
+    height: auto;
+    object-fit: cover;
+  }
+
+  .heroDonate,
+  .heroVolunteer {
+    padding-inline: 1.25rem;
+    font-size: 0.75rem;
+  }
+}
+
+@media (min-width: 1024px) {
+  .heroInner {
+    padding-right: 2rem;
+  }
+}

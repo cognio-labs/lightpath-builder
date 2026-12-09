@@ -14,7 +14,7 @@ tags:
 
 ![Build-Mental-Power](/images/blog/build-mental-power/Build-Mental-Power-2.webp "Build-Mental-Power")
 
-### "Mental toughness is essential to success." — Vince Lombardi
+### "Mental toughness is essential to success.", Vince Lombardi
 
 Everything starts with our mind - it's our fortress. Serena Williams once said that tennis is mostly mental, and whether you win or lose is decided even before you step onto the court. In today’s fast-paced world, mental power is a crucial asset as it helps us manage stress, make better decisions, and build resilience.
 

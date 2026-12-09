@@ -137,6 +137,9 @@
   padding: 28px max(24px, calc((100% - 1320px) / 2));
 }
 .pillar {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
   text-align: center;
   padding: 0 16px;
   border-right: 1px solid #e6d4b9;
@@ -630,32 +633,38 @@
 }
 
 .finalCta {
-  min-height: 220px;
+  min-height: 300px;
   position: relative;
   display: flex;
   align-items: center;
   justify-content: center;
   text-align: center;
   color: white;
-  background: linear-gradient(90deg, #270607dd 0%, #340b0bf0 35%, #340a0ce0 75%, #280707c0 100%), url('/images/initiatives/annapurna-sewa-serving.jpg') center/cover no-repeat;
-  padding: 36px max(24px, calc((100% - 1320px) / 2));
+  background: linear-gradient(180deg, rgba(43, 8, 10, 0.72) 0%, rgba(54, 11, 16, 0.84) 55%, rgba(43, 8, 10, 0.88) 100%), url('/images/initiatives/annapurna-final-cta.jpg') center 35%/cover no-repeat;
+  padding: 44px max(24px, calc((100% - 1320px) / 2));
 }
 .finalText {
   max-width: 720px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
 }
 .finalCta h2 {
   color: #fff0d5;
-  font-size: 28px;
-  margin-bottom: 6px;
+  font-size: 30px;
+  line-height: 1.2;
+  margin-bottom: 10px;
 }
 .finalText p {
-  font-size: 13px;
-  line-height: 1.5;
-  margin: 0 auto 16px;
+  font-size: 14px;
+  line-height: 1.55;
+  margin: 0 auto 20px;
   max-width: 600px;
+  color: rgba(255, 248, 236, 0.94);
 }
 .finalCta .goldButton {
   padding: 12px 28px;
+  margin-inline: auto;
 }
 .finalTagline {
   right: 4%;
@@ -768,12 +777,12 @@
     border-right: 1px solid #e6d4b9;
     border-bottom: 1px solid #e6d4b9;
   }
-  .pillar:nth-child(2),
-  .pillar:nth-child(4) {
+  .pillar:nth-of-type(2),
+  .pillar:nth-of-type(4) {
     border-right: 0;
   }
-  .pillar:nth-child(3),
-  .pillar:nth-child(4) {
+  .pillar:nth-of-type(3),
+  .pillar:nth-of-type(4) {
     border-bottom: 0;
   }
   .pillar h3 {
@@ -815,8 +824,8 @@
     flex-basis: 90px;
   }
   .finalCta {
-    padding: 34px 18px;
-    min-height: 200px;
+    padding: 38px 18px;
+    min-height: 270px;
   }
   .finalTagline {
     display: none;
@@ -1001,13 +1010,15 @@
     font-size: 12.5px;
   }
   .finalCta {
-    padding: 28px 14px;
+    padding: 34px 16px;
+    min-height: 250px;
   }
   .finalCta h2 {
-    font-size: 21px;
+    font-size: 22px;
+    line-height: 1.25;
   }
   .finalText p {
-    font-size: 12.5px;
-    margin-bottom: 14px;
+    font-size: 13px;
+    margin-bottom: 16px;
   }
 }

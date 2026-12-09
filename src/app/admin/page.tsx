@@ -31,7 +31,7 @@ const dateFmt = new Intl.DateTimeFormat("en-IN", {
   dateStyle: "medium",
   timeStyle: "short",
 });
-const fmtDate = (value: unknown) => (value ? dateFmt.format(new Date(String(value))) : "—");
+const fmtDate = (value: unknown) => (value ? dateFmt.format(new Date(String(value))) : "-");
 const money = (value: unknown) => formatInr(Number(value ?? 0));
 
 function startOfMonthIst() {
@@ -271,13 +271,13 @@ async function DonationsTable({ db, sewa, params }: { db: SupabaseClient; sewa: 
             : []),
           ...(SEWAS[sewa].kind === "booking"
             ? ([
-                ["Session", (r: Row) => String(r.session_status ?? "—").replace("_", " ")],
+                ["Session", (r: Row) => String(r.session_status ?? "-").replace("_", " ")],
                 ["Scheduled for", (r: Row) => fmtDate(r.session_at)],
               ] as const)
             : []),
           ["Status", (r) => <StatusBadge status={String(r.status)} />],
           ["Paid at", (r) => fmtDate(r.paid_at)],
-          ["Method", (r) => String(r.payment_method ?? "—")],
+          ["Method", (r) => String(r.payment_method ?? "-")],
           ["PAN", (r) => <Mono>{r.donor_pan}</Mono>],
           [
             "Razorpay",
@@ -416,7 +416,7 @@ async function MahotsavRegistrations({ db, params }: { db: SupabaseClient; param
               "Name",
               (r) => (
                 <div>
-                  <p className="font-semibold">{String(r.full_name ?? "—")}</p>
+                  <p className="font-semibold">{String(r.full_name ?? "-")}</p>
                   <p className="text-[11px] text-[#7A6165]">{String(r.city ?? "")}</p>
                 </div>
               ),
@@ -430,7 +430,7 @@ async function MahotsavRegistrations({ db, params }: { db: SupabaseClient; param
                 </div>
               ),
             ],
-            ["Number of Seats", (r) => <strong>{String(r.attendees ?? "—")}</strong>],
+            ["Number of Seats", (r) => <strong>{String(r.attendees ?? "-")}</strong>],
             [
               "Pass email",
               (r) => (
@@ -480,7 +480,7 @@ async function WebhookLog({ db }: { db: SupabaseClient }) {
         columns={[
           ["Received", (r) => fmtDate(r.received_at)],
           ["Event", (r) => <Mono>{r.event_type}</Mono>],
-          ["Sewa", (r) => String(r.sewa ?? "—")],
+          ["Sewa", (r) => String(r.sewa ?? "-")],
           [
             "Result",
             (r) =>
@@ -511,13 +511,13 @@ function Stat({ label, value }: { label: string; value: string }) {
 }
 
 function Mono({ children }: { children: unknown }) {
-  return children ? <code className="block font-mono text-[11px] text-[#5A4448]">{String(children)}</code> : <span className="text-[#B0A39C]">—</span>;
+  return children ? <code className="block font-mono text-[11px] text-[#5A4448]">{String(children)}</code> : <span className="text-[#B0A39C]">-</span>;
 }
 
 function Donor({ row }: { row: Row }) {
   return (
     <div>
-      <p className="font-semibold">{String(row.donor_name ?? "—")}</p>
+      <p className="font-semibold">{String(row.donor_name ?? "-")}</p>
       <p className="text-[11px] text-[#7A6165]">{String(row.donor_email ?? "")}</p>
       <p className="text-[11px] text-[#7A6165]">{String(row.donor_phone ?? "")}</p>
     </div>

@@ -146,7 +146,7 @@ export function SiteNav() {
       <div className="max-w-[1536px] w-full mx-auto px-4 sm:px-6 lg:px-8 xl:px-12 flex items-center justify-between">
         
         {/* Brand Logo */}
-        <Link href="/" className="flex items-center shrink-0 group py-1 mr-4 lg:mr-6 xl:mr-10">
+        <Link href="/" className="flex items-center shrink-0 group py-1 mr-3 lg:mr-4 xl:mr-5 2xl:mr-10">
           <Image
             src={LOGO_URL}
             alt="Science Divine Foundation"
@@ -160,7 +160,7 @@ export function SiteNav() {
 
         {/* Desktop Navigation Links */}
         <nav
-          className="hidden xl:flex items-center gap-1 xl:gap-2.5 2xl:gap-3.5 relative"
+          className="hidden xl:flex items-center gap-0.5 xl:gap-1.5 2xl:gap-3.5 relative"
           onMouseLeave={() => {
             setHoveredNav(null);
             setActiveDropdown(null);
@@ -180,7 +180,7 @@ export function SiteNav() {
             <motion.button
               whileHover={buttonHover}
               whileTap={buttonTap}
-              className={`flex items-center gap-1.5 px-3.5 py-2 text-xs xl:text-sm font-semibold rounded-full transition-colors cursor-pointer relative z-10 whitespace-nowrap ${
+              className={`flex items-center gap-1 px-2.5 2xl:px-3.5 py-2 text-xs 2xl:text-sm font-semibold rounded-full transition-colors cursor-pointer relative z-10 whitespace-nowrap ${
                 pathname.startsWith("/about") || activeDropdown === "about"
                   ? "text-[#521623] bg-amber-100/70"
                   : "text-[#521623] hover:text-[#B8860B] hover:bg-amber-100/50"
@@ -245,7 +245,7 @@ export function SiteNav() {
             <motion.button
               whileHover={buttonHover}
               whileTap={buttonTap}
-              className={`flex items-center gap-1.5 px-3.5 py-2 text-xs xl:text-sm font-semibold rounded-full transition-colors cursor-pointer relative z-10 whitespace-nowrap ${
+              className={`flex items-center gap-1 px-2.5 2xl:px-3.5 py-2 text-xs 2xl:text-sm font-semibold rounded-full transition-colors cursor-pointer relative z-10 whitespace-nowrap ${
                 pathname.startsWith("/get-solutions-for") || activeDropdown === "solutions"
                   ? "text-[#521623] bg-amber-100/70"
                   : "text-[#521623] hover:text-[#B8860B] hover:bg-amber-100/50"
@@ -335,7 +335,7 @@ export function SiteNav() {
             <motion.button
               whileHover={buttonHover}
               whileTap={buttonTap}
-              className={`flex items-center gap-1.5 px-3.5 py-2 text-xs xl:text-sm font-semibold rounded-full transition-colors cursor-pointer relative z-10 whitespace-nowrap ${
+              className={`flex items-center gap-1 px-2.5 2xl:px-3.5 py-2 text-xs 2xl:text-sm font-semibold rounded-full transition-colors cursor-pointer relative z-10 whitespace-nowrap ${
                 activeDropdown === "practices"
                   ? "text-[#521623] bg-amber-100/70"
                   : "text-[#521623] hover:text-[#B8860B] hover:bg-amber-100/50"
@@ -406,7 +406,7 @@ export function SiteNav() {
             <motion.button
               whileHover={buttonHover}
               whileTap={buttonTap}
-              className={`flex items-center gap-1.5 px-3.5 py-2 text-xs xl:text-sm font-semibold rounded-full transition-colors cursor-pointer relative z-10 whitespace-nowrap ${
+              className={`flex items-center gap-1 px-2.5 2xl:px-3.5 py-2 text-xs 2xl:text-sm font-semibold rounded-full transition-colors cursor-pointer relative z-10 whitespace-nowrap ${
                 pathname.startsWith("/initiatives") || activeDropdown === "initiatives"
                   ? "text-[#521623] bg-amber-100/70"
                   : "text-[#521623] hover:text-[#B8860B] hover:bg-amber-100/50"
@@ -480,11 +480,11 @@ export function SiteNav() {
         </nav>
 
         {/* Right CTA Action Buttons */}
-        <div className="flex items-center gap-2 xl:gap-3 shrink-0 ml-3 lg:ml-5 xl:ml-8">
+        <div className="flex items-center gap-1 xl:gap-2 2xl:gap-3 shrink-0 ml-2 lg:ml-3 xl:ml-4 2xl:ml-8">
           {/* Volunteer Button (Styled with Donate Colors) */}
           <Link
             href="/volunteer"
-            className="hidden md:inline-flex items-center justify-center bg-gradient-to-r from-[#521623] to-[#3B0F19] hover:from-[#3B0F19] hover:to-[#2A0A12] text-[#FFFDF5] border border-amber-400/40 rounded-full px-4 xl:px-5 py-2.5 text-xs xl:text-sm font-bold transition-all shadow-md hover:shadow-lg hover:scale-105 active:scale-95 cursor-pointer whitespace-nowrap"
+            className="hidden md:inline-flex items-center justify-center bg-gradient-to-r from-[#521623] to-[#3B0F19] hover:from-[#3B0F19] hover:to-[#2A0A12] text-[#FFFDF5] border border-amber-400/40 rounded-full px-2.5 xl:px-3 2xl:px-5 py-2.5 text-[11px] xl:text-xs 2xl:text-sm font-bold transition-all shadow-md hover:shadow-lg hover:scale-105 active:scale-95 cursor-pointer whitespace-nowrap"
           >
             Volunteer
           </Link>
@@ -492,7 +492,7 @@ export function SiteNav() {
           {/* Donate Button */}
           <Link
             href="/donation"
-            className="hidden md:inline-flex items-center justify-center bg-gradient-to-r from-[#521623] to-[#3B0F19] hover:from-[#3B0F19] hover:to-[#2A0A12] text-[#FFFDF5] border border-amber-400/40 rounded-full px-4 xl:px-5 py-2.5 text-xs xl:text-sm font-bold transition-all shadow-md hover:shadow-lg hover:scale-105 active:scale-95 cursor-pointer whitespace-nowrap"
+            className="hidden md:inline-flex items-center justify-center bg-gradient-to-r from-[#521623] to-[#3B0F19] hover:from-[#3B0F19] hover:to-[#2A0A12] text-[#FFFDF5] border border-amber-400/40 rounded-full px-2.5 xl:px-3 2xl:px-5 py-2.5 text-[11px] xl:text-xs 2xl:text-sm font-bold transition-all shadow-md hover:shadow-lg hover:scale-105 active:scale-95 cursor-pointer whitespace-nowrap"
           >
             Donate
           </Link>
@@ -500,7 +500,7 @@ export function SiteNav() {
           {/* Book Session Button */}
           <Link
             href="/book-session"
-            className="hidden md:inline-flex items-center justify-center bg-[#551628] border border-[#551628] text-[#FFF8E8] hover:bg-[#3B0F19] hover:border-[#3B0F19] rounded-full px-4 xl:px-5 py-2.5 text-xs xl:text-sm font-bold transition-all shadow-[0_6px_16px_rgba(85,22,40,0.2)] hover:shadow-lg hover:scale-105 active:scale-95 cursor-pointer whitespace-nowrap"
+            className="hidden md:inline-flex items-center justify-center bg-[#551628] border border-[#551628] text-[#FFF8E8] hover:bg-[#3B0F19] hover:border-[#3B0F19] rounded-full px-2.5 xl:px-3 2xl:px-5 py-2.5 text-[11px] xl:text-xs 2xl:text-sm font-bold transition-all shadow-[0_6px_16px_rgba(85,22,40,0.2)] hover:shadow-lg hover:scale-105 active:scale-95 cursor-pointer whitespace-nowrap"
           >
             Book Session
           </Link>
@@ -701,7 +701,7 @@ function NavItem({
   return (
     <Link
       href={href}
-      className={`px-3.5 py-2 text-xs xl:text-sm font-semibold rounded-full transition-colors relative z-10 whitespace-nowrap ${
+      className={`px-2.5 2xl:px-3.5 py-2 text-xs 2xl:text-sm font-semibold rounded-full transition-colors relative z-10 whitespace-nowrap ${
         isActive
           ? "text-[#521623] bg-amber-100/70 font-bold"
           : "text-[#521623] hover:text-[#B8860B] hover:bg-amber-100/50"

@@ -286,7 +286,7 @@ export default function Page() {
                 Sakshi Shree is a world-renowned mystic and enlightened spiritual master with over 40 years of intense research and experience guiding people to harness the power of spirituality and meditation for profound self-discovery, and a life of purpose.
               </p>
               <p style={{ color: "#475569", fontSize: "0.95rem", lineHeight: 1.7, marginBottom: "32px" }}>
-                As the founder of the Science Divine Foundation, Sakshi Shree’s transformative techniques are uniquely designed to empower each person to tap into their innate, limitless potential, achieving both material success and spiritual heights. Sakshi Shree’s impact is truly global – he has transformed millions of lives across the world.
+                As the founder of the Science Divine Foundation, Sakshi Shree’s transformative techniques are uniquely designed to empower each person to tap into their innate, limitless potential, achieving both material success and spiritual heights. Sakshi Shree’s impact is truly global, he has transformed millions of lives across the world.
               </p>
 
               <div style={{ display: "grid", gridTemplateColumns: "1fr 1fr", gap: "16px" }}>

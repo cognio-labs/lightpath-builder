@@ -40,11 +40,11 @@ There are various types of meditation practices that cater to different preferen
 
 The benefits of meditation extend far beyond temporary relaxation, impacting various aspects of physical and mental health. Regular practice can significantly reduce stress, making meditation a powerful tool in today's high-pressure society. Moreover, meditation benefits for brain include enhanced focus, memory, and cognitive flexibility. Physiologically, meditation can lower blood pressure, improve sleep, and bolster the immune system. Emotionally, it cultivates resilience, emotional intelligence, and a sense of well-being, underscoring the power of meditation to transform lives.
 
-In a world filled with constant stimulation and distractions, carving out time for meditation is more crucial than ever. It offers us a sanctuary within ourselves where we can find peace amidst chaos, clarity amidst confusion, and strength amidst challenges. The importance of integrating meditation into our daily lives cannot be overstated – it is a gift we give ourselves that keeps on giving in countless ways.
+In a world filled with constant stimulation and distractions, carving out time for meditation is more crucial than ever. It offers us a sanctuary within ourselves where we can find peace amidst chaos, clarity amidst confusion, and strength amidst challenges. The importance of integrating meditation into our daily lives cannot be overstated, it is a gift we give ourselves that keeps on giving in countless ways.
 
 ### Meditation for Beginners
 
-If you are new to meditation, starting with guided meditations or beginner-friendly apps can be helpful in establishing a regular practice. These resources provide step-by-step instructions, soothing music or narration, and gentle guidance to ease beginners into the process of meditation. Remember that consistency is key – even short daily sessions can yield significant benefits over time.
+If you are new to meditation, starting with guided meditations or beginner-friendly apps can be helpful in establishing a regular practice. These resources provide step-by-step instructions, soothing music or narration, and gentle guidance to ease beginners into the process of meditation. Remember that consistency is key, even short daily sessions can yield significant benefits over time.
 
 ### How to Do Meditation at Home
 

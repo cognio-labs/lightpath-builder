@@ -26,9 +26,9 @@ function SectionIntro({ eyebrow, title, children }: { eyebrow: string; title: st
 export default function NirmanSewaPage() {
   return <div className={`${styles.page} sakshi-dham-page`}>
     <section className={styles.referenceHero} aria-labelledby="nirman-title">
-      <Image src={heroImage} alt="Sakshi Dham International at sunset" fill priority sizes="100vw" className={styles.heroImage} />
+      <div className={styles.heroMedia}><Image src={heroImage} alt="Sakshi Dham International at sunset" fill priority unoptimized quality={95} sizes="(max-width: 760px) 1920px, 100vw" className={styles.heroImage} /></div>
       <div className={styles.heroShade} />
-      <div className={styles.heroTextOverlay}><p className={styles.heroEyebrow}>A DIVINE ABODE FOR A BRIGHTER TOMORROW</p><h1 id="nirman-title" className={styles.heroMainTitle}>SAKSHI DHAM<br />INTERNATIONAL</h1><p className={styles.heroSubtitle}>A Spiritual Center in Vrindavan for Inner Transformation and a More Conscious World.</p><a className={styles.heroCtaButton} href="#contribute">DONATE NOW <ArrowRight size={17} aria-hidden="true" /></a></div>
+      <div className={styles.heroTextOverlay}><h1 id="nirman-title" className={styles.heroMainTitle}>NIRMAN SEWA</h1><p className={styles.heroEyebrow}>SAKSHI DHAM INTERNATIONAL · A DIVINE ABODE FOR A BRIGHTER TOMORROW</p><p className={styles.heroSubtitle}>A Spiritual Center in Vrindavan for Inner Transformation and a More Conscious World.</p><div className={styles.heroButtons}><a className={styles.heroCtaButton} href="#contribute">DONATE NOW <ArrowRight size={17} aria-hidden="true" /></a><a className={styles.heroVolunteerButton} href="/volunteer">JOIN OUR VOLUNTEER</a></div></div>
     </section>
 
     <section className={styles.visionContribution} aria-labelledby="vision-title">
@@ -50,7 +50,7 @@ export default function NirmanSewaPage() {
             <p>
               Sakshi Dham will be a living example of how spiritual wisdom can create a better individual, a better family and a better society.
             </p>
-            <cite>— Sadguru Sakshi Shree</cite>
+            <cite>Sadguru Sakshi Shree</cite>
           </blockquote>
         </div>
         <div className={styles.visionMedia}>

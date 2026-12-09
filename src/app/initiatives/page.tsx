@@ -289,7 +289,6 @@ export default function Page() {
 
           <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-3 max-w-[1200px] mx-auto">
             {INITIATIVES.map((init, idx) => {
-              const percent = init.goal && init.achieved !== null ? Math.min(100, Math.round((init.achieved / init.goal) * 100)) : 0;
               const IconComp = init.icon;
 
               return (
@@ -344,22 +343,8 @@ export default function Page() {
                       </ul>
                     </div>
 
-                    {/* Progress Bar & Buttons */}
-                    <div className="pt-3 border-t border-[#E8C969]/40 space-y-3">
-                      {init.achieved !== null && init.goal !== null && <div>
-                        <div className="flex justify-between text-[11px] font-bold text-[#521623] mb-1.5">
-                          <span>₹{init.achieved.toLocaleString()}</span>
-                          <span className="text-[#B8860B]">{percent}%</span>
-                          <span>₹{init.goal.toLocaleString()}</span>
-                        </div>
-                        <div className="w-full h-2.5 bg-[#FFF4CF] border border-[#E8C969]/50 rounded-full overflow-hidden">
-                          <div
-                            className="h-full bg-gradient-to-r from-[#D7A316] to-[#521623] rounded-full transition-all duration-700"
-                            style={{ width: `${percent}%` }}
-                          />
-                        </div>
-                      </div>}
-
+                    {/* Action Buttons */}
+                    <div className="pt-3 border-t border-[#E8C969]/40">
                       <div className="grid grid-cols-2 gap-2.5 pt-1">
                         <Link
                           href={init.donateUrl as any}
@@ -440,7 +425,7 @@ export default function Page() {
 
           <div className="flex flex-wrap items-center justify-center gap-4 pt-2">
             <Link
-              href="/contact"
+              href="/volunteer"
               className="px-8 py-3.5 rounded-full bg-white hover:bg-[#FFF4CF] text-[#521623] font-bold text-sm border-2 border-[#521623] shadow-sm transition-all"
             >
               Volunteer with Us

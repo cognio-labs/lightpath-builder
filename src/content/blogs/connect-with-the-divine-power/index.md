@@ -36,7 +36,7 @@ Mindfulness is also a form of meditation, involving being fully present in the m
 
 ### Prayer and Devotion-
 
-Prayer is a fundamental practice in many religious traditions and a direct way to communicate with the divine. Devotion, or bhakti, is another powerful way to connect with the divine. In the Bhagavad Gita, Lord Krishna says, "Those who worship Me with devotion, meditating on My transcendental form—to them I carry what they lack and preserve what they have" (Bhagavad Gita 9.22). Devotion means dedicating our actions, thoughts, and emotions to the divine, which creates a sense of unity and surrender. By engaging in devotional practices like chanting, singing hymns, or participating in religious ceremonies, we can deepen our connection with the divine power.
+Prayer is a fundamental practice in many religious traditions and a direct way to communicate with the divine. Devotion, or bhakti, is another powerful way to connect with the divine. In the Bhagavad Gita, Lord Krishna says, "Those who worship Me with devotion, meditating on My transcendental form, to them I carry what they lack and preserve what they have" (Bhagavad Gita 9.22). Devotion means dedicating our actions, thoughts, and emotions to the divine, which creates a sense of unity and surrender. By engaging in devotional practices like chanting, singing hymns, or participating in religious ceremonies, we can deepen our connection with the divine power.
 
 It can be a formal recitation of sacred texts or a personal conversation with God. The Bible encourages believers to pray continually, stating, "Pray without ceasing" (1 Thessalonians 5:17). Prayer helps us express our deepest thoughts, desires, and gratitude, creating a personal and intimate relationship with the divine.
 

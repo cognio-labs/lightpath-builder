@@ -295,7 +295,7 @@ export default function Volunteer() {
       <section id="sevas" className="vp-sevas">
         <div className="vp-wrap">
           <h2 className="vp-section-title vp-center">
-            Your Interest, Your Ability – Countless Seva Opportunities!
+            Your Interest, Your Ability, Countless Seva Opportunities!
           </h2>
           <p className="vp-sevas-sub">
             Explore 7 Special Seva Initiatives of Science Divine and choose the one that inspires you.
@@ -386,7 +386,7 @@ export default function Volunteer() {
           <div className="vp-register">
             <header className="vp-register-header">
               <Users size={20} />
-              <h2>Become a Volunteer – Today!</h2>
+              <h2>Become a Volunteer, Today!</h2>
               <p>Your seva journey starts here. Fill out the form below and be a part of our mission.</p>
             </header>
 
@@ -444,8 +444,8 @@ export default function Volunteer() {
                       <legend>3. Time Contribution</legend>
                       <div className="vp-radios-grid">
                         {[
-                          "2–4 Hours / Week",
-                          "5–10 Hours / Week",
+                          "2-4 Hours / Week",
+                          "5-10 Hours / Week",
                           "10+ Hours / Week",
                           "As Per Availability",
                         ].map((s) => (

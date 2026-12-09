@@ -260,7 +260,7 @@ export default function Page() {
               <span style={{ fontSize: "12px", color: "#D4AF37", fontWeight: 700, textTransform: "uppercase", letterSpacing: "0.15em" }}>Social Mission</span>
               <h2 style={{ fontFamily: "'Playfair Display', serif", fontSize: "2rem", fontWeight: 700, color: "#0F172A", marginTop: "8px", marginBottom: "20px" }}>Supports Jhuggi Kids' Education</h2>
               <p style={{ color: "#475569", fontSize: "1.05rem", lineHeight: 1.7, marginBottom: "24px" }}>
-                Your transformative session with Sakshi Shree does more than change your life – it helps change the lives of underprivileged children. All contributions directly fund the Jhuggi Jhopdi Shiksha Sewa Mission.
+                Your transformative session with Sakshi Shree does more than change your life, it helps change the lives of underprivileged children. All contributions directly fund the Jhuggi Jhopdi Shiksha Sewa Mission.
               </p>
 
               <div style={{ display: "grid", gridTemplateColumns: "1fr 1fr", gap: "16px" }}>

@@ -33,7 +33,7 @@ It emphasizes scientific and practical spiritual techniques rather than blind do
   },
   {
     id: "sound-body",
-    title: "Sound Body — Physical Vitality Pillar",
+    title: "Sound Body: Physical Vitality Pillar",
     category: "SOUND_BODY",
     content: `Sound Body is the physical pillar of Science Divine. The human body is viewed as the temple of the divine and the primary vehicle for all earthly actions and spiritual practices.
 Sound Body focuses on:
@@ -60,7 +60,7 @@ Sound Body focuses on:
   },
   {
     id: "sound-mind",
-    title: "Sound Mind — Mental Clarity & Balance Pillar",
+    title: "Sound Mind: Mental Clarity & Balance Pillar",
     category: "SOUND_MIND",
     content: `Sound Mind is the mental and emotional pillar of Science Divine. In today's fast-paced world, people constantly suffer from stress, chronic anxiety, overthinking, and emotional turbulence.
 Sound Mind focuses on:
@@ -87,7 +87,7 @@ Sound Mind focuses on:
   },
   {
     id: "self-realization",
-    title: "Self Realization — Awakening Higher Consciousness",
+    title: "Self Realization: Awakening Higher Consciousness",
     category: "SELF_REALIZATION",
     content: `Self Realization is the ultimate pinnacle of Science Divine's teachings. It is the direct experiential knowing that you are not merely a bundle of fleeting thoughts, emotions, or the physical body, but pure, infinite awareness (Chaitanya).
 Through guided deep meditation techniques, kriya practices, and Satsang with Sakshi Shree, seekers awaken to their boundless inner divine essence, leading to lasting freedom, fearlessness, and unconditional joy.`,

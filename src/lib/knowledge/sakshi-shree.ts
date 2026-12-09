@@ -60,7 +60,7 @@ The central pillars of his teachings are:
       "दर्शन",
     ],
     quotes: [
-      "Bheetar se sanyaas, bahar se sansaar — live in the world responsibly while remaining spiritually free within.",
+      "Bheetar se sanyaas, bahar se sansaar, live in the world responsibly while remaining spiritually free within.",
     ],
     suggestedQuestions: [
       "Sakshi Bhaav kya hota hai?",

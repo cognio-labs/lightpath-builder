@@ -60,10 +60,10 @@ export async function POST(request: Request) {
 
   const errors: Record<string, string> = {};
   if (fullName.length < 2 || fullName.length > 80) {
-    errors.fullName = "Please enter your full name (2–80 characters).";
+    errors.fullName = "Please enter your full name (2-80 characters).";
   }
   if (!EMAIL_RE.test(email) || email.length > 254) {
-    errors.email = "Please enter a valid email address — your pass is sent here.";
+    errors.email = "Please enter a valid email address, your pass is sent here.";
   }
   const digits = mobile.replace(/\D/g, "");
   if (digits.length < 10 || digits.length > 15) {

@@ -34,9 +34,9 @@ import {
 } from "@/lib/mahotsav/event";
 
 export const metadata: Metadata = {
-  title: `${EVENT_CONFIG.honoree} — ${EVENT_CONFIG.title} | ${EVENT_CONFIG.organiser}`,
+  title: `${EVENT_CONFIG.honoree}: ${EVENT_CONFIG.title} | ${EVENT_CONFIG.organiser}`,
   description:
-    "Join Science Divine Foundation on 13 December 2026 from 9:30 AM at Siddha Sudarshan Sakshi Dham, Ghaziabad for the Birthday Celebration of Sadguru Sakshi Shree — Morning Aarti, Cultural Performances, Live Bhajan Clubbing, Spiritual Discourses, Blessings & Prasad.",
+    "Join Science Divine Foundation on 13 December 2026 from 9:30 AM at Siddha Sudarshan Sakshi Dham, Ghaziabad for the Birthday Celebration of Sadguru Sakshi Shree, Morning Aarti, Cultural Performances, Live Bhajan Clubbing, Spiritual Discourses, Blessings & Prasad.",
   keywords: [
     "Sadguru Sakshi Shree",
     "Birthday Celebration 2026",
@@ -56,12 +56,12 @@ export const metadata: Metadata = {
     locale: "en_IN",
     url: SITE_URL,
     siteName: EVENT_CONFIG.organiser,
-    title: `${EVENT_CONFIG.honoree} — ${EVENT_CONFIG.title}`,
+    title: `${EVENT_CONFIG.honoree}: ${EVENT_CONFIG.title}`,
     description: `${EVENT_CONFIG.subtitle} • ${EVENT_CONFIG.dateDisplay} at ${EVENT_CONFIG.startTime} • ${EVENT_CONFIG.venueLocation}`,
   },
   twitter: {
     card: "summary_large_image",
-    title: `${EVENT_CONFIG.honoree} — ${EVENT_CONFIG.title}`,
+    title: `${EVENT_CONFIG.honoree}: ${EVENT_CONFIG.title}`,
     description: `${EVENT_CONFIG.subtitle} • ${EVENT_CONFIG.dateDisplay} starting at ${EVENT_CONFIG.startTime}. Reserve your presence today.`,
   },
   robots: {
@@ -109,7 +109,7 @@ export default function HomePage() {
   const eventJsonLd = {
     "@context": "https://schema.org",
     "@type": "Event",
-    name: `${EVENT_CONFIG.festivalName} — ${EVENT_CONFIG.honoree} Birthday Celebration`,
+    name: `${EVENT_CONFIG.festivalName}, ${EVENT_CONFIG.honoree} Birthday Celebration`,
     description: EVENT_CONFIG.heroDescription,
     startDate: EVENT_CONFIG.isoStartDate,
     endDate: EVENT_CONFIG.isoEndDate,
@@ -325,7 +325,7 @@ export default function HomePage() {
               <p className="mt-3 text-[15px] leading-relaxed text-[#F6ECDA]/90 sm:mt-4 sm:text-lg">
                 Experience the joy of devotional music in a vibrant and uplifting
                 atmosphere. Celebrate through melodies, rhythm and the collective
-                energy of everyone coming together — a soul-stirring musical
+                energy of everyone coming together, a soul-stirring musical
                 offering as part of Sadguru Sakshi Shree&apos;s Birthday Celebration
                 on <strong className="text-[#F2C97D]">{EVENT_CONFIG.dateDisplay}</strong>.
               </p>
@@ -431,7 +431,6 @@ export default function HomePage() {
                    Meditation,  Love &amp; Joy
                   </span>
                 </h2>
-                <div className="mx-auto mt-5 h-[3px] w-20 rounded-full bg-gradient-to-r from-[#5E1216] to-[#D49635] lg:mx-0" aria-hidden="true" />
               </div>
               <div className="relative rounded-[1.75rem] border border-[#D49635]/35 bg-[#FFFCF6]/85 p-6 shadow-[0_20px_50px_-20px_rgba(94,18,22,0.25)] backdrop-blur-sm sm:p-9">
                 {/* gold corner accents */}
@@ -501,7 +500,6 @@ export default function HomePage() {
                   Highlights
                 </span>
               </h2>
-              <div className="mx-auto mt-4 h-[3px] w-20 rounded-full bg-gradient-to-r from-[#D49635] to-[#F2C97D]" aria-hidden="true" />
               <p className="mt-4 text-[15px] text-[#F6ECDA]/80 sm:text-base">
                 Beginning at{" "}
                 <strong className="font-semibold text-[#F2C97D]">
@@ -511,7 +509,7 @@ export default function HomePage() {
                 <strong className="font-semibold text-[#F2C97D]">
                   {EVENT_CONFIG.dateDisplay}
                 </strong>{" "}
-                — an inspiring sequence of devotion, music, wisdom, and community
+, an inspiring sequence of devotion, music, wisdom, and community
                 grace.
               </p>
             </div>
@@ -548,7 +546,6 @@ export default function HomePage() {
                   Glimpses
                 </span>
               </h2>
-              <div className="mx-auto mt-4 h-[3px] w-20 rounded-full bg-gradient-to-r from-[#5E1216] to-[#D49635]" aria-hidden="true" />
               <p className="mt-4 text-[15px] text-[#695347] sm:text-base">
                 Cherished moments of devotion, cultural brilliance, Bhajan
                 Clubbing, and community seva from Science Divine Foundation
@@ -586,9 +583,9 @@ export default function HomePage() {
                     <strong className="font-semibold text-[#5E1216]">
                       Science Divine Foundation
                     </strong>
-                    , various initiatives — including{" "}
+                    , various initiatives, including{" "}
                     <em>Har Ghar Shiksha, Har Ghar Dhyan</em> and{" "}
-                    <em>Annapurna Sewa</em> — are undertaken to promote
+                    <em>Annapurna Sewa</em>, are undertaken to promote
                     education, meditation and a deeper understanding of life.
                   </p>
                   <p>

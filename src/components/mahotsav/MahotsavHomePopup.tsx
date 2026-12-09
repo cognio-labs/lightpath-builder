@@ -8,7 +8,7 @@ import "./mahotsav-popup.css";
 
 const POSTER = "/mahotsav/images/bhajan-clubbing-poster.jpg";
 const POSTER_ALT =
-  "Live Bhajan Clubbing with Arjun Bhowmick — Sunday 13 December 2026, Siddha Sudarshan Sakshi Dham, Ghaziabad. Get your free tickets now.";
+  "Live Bhajan Clubbing with Arjun Bhowmick, Sunday 13 December 2026, Siddha Sudarshan Sakshi Dham, Ghaziabad. Get your free tickets now.";
 
 // Opens once per full page load (a refresh shows it again), not on every
 // client-side navigation back to the home page.
@@ -84,7 +84,7 @@ export function MahotsavHomePopup() {
         ref={wrapRef}
         role="dialog"
         aria-modal="true"
-        aria-label="Live Bhajan Clubbing — you are invited"
+        aria-label="Live Bhajan Clubbing: you are invited"
         tabIndex={-1}
         className="mhp-wrap"
       >

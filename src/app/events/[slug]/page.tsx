@@ -61,12 +61,12 @@ export default async function EventPage({ params }: Props) {
               <p className="flex items-center gap-2.5 font-semibold text-[#521623]">
                 <Calendar size={16} className="shrink-0 text-[#8B6914]" />
                 {formatEventDate(event.starts_at)}
-                {endsOnAnotherDay && <> – {formatEventDate(event.ends_at!)}</>}
+                {endsOnAnotherDay && <> to {formatEventDate(event.ends_at!)}</>}
               </p>
               <p className="flex items-center gap-2.5 font-semibold text-[#521623]">
                 <Clock size={16} className="shrink-0 text-[#8B6914]" />
                 {formatEventTime(event.starts_at)}
-                {event.ends_at && <> – {formatEventTime(event.ends_at)}</>} IST
+                {event.ends_at && <> to {formatEventTime(event.ends_at)}</>} IST
               </p>
               {event.location && (
                 <p className="flex items-start gap-2.5 text-gray-600">

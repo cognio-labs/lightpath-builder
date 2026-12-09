@@ -107,7 +107,7 @@ export default function Page() {
             className="md:col-span-2 space-y-4"
           >
             <img
-              src="/images/about-sakshi-shree-new.webp"
+              src="/images/sakshi-shree-new-portrait.png"
               alt="Sakshi Shree"
               className="rounded-3xl shadow-xl w-full object-cover"
               loading="lazy"
