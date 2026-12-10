@@ -287,6 +287,7 @@ export default function ShikshaSewaPage() {
             src="/images/shiksha-sewa/hero-small-steps.webp"
             alt="Small Steps, Big Changes - Shiksha Sewa"
             className="w-full h-auto object-cover block"
+            style={{ WebkitMaskImage: "linear-gradient(to bottom, transparent 0%, #000 24%)", maskImage: "linear-gradient(to bottom, transparent 0%, #000 24%)" }}
           />
         </div>
 

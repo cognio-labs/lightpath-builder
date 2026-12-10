@@ -65,7 +65,9 @@
 .facilityCard:hover .facilityImage img { transform: scale(1.04); }
 .facilityBody { min-height: 200px; padding: 20px; }
 .facilityBody { display: flex; flex: 1; flex-direction: column; align-items: center; justify-content: flex-start; }
-.facilityBody h3, .membershipGrid h3, .referenceVisual .artworkCopy h2 { text-align: left; }
+.membershipGrid h3, .referenceVisual .artworkCopy h2 { text-align: left; }
+.facilityBody h3 { display: flex; align-items: center; justify-content: center; width: 100%; min-height: 2.4em; text-align: center; }
+.facilityBody p { text-align: center; }
 .facilityBody svg { width: 22px; height: 22px; margin-bottom: 13px; color: var(--gold); }
 .facilityBody h3, .membershipGrid h3 { color: #521623; font: 700 1.15rem/1.2 var(--font-playfair), Georgia, serif; }
 .facilityBody p { margin-top: 10px !important; color: #475569; font: 400 .9rem/1.6 var(--font-inter), Inter, sans-serif; }
@@ -109,4 +111,44 @@
 @media (min-width: 761px) {
   .heroMedia { left: auto; width: 68%; -webkit-mask-image: linear-gradient(to right, transparent 0%, rgba(0,0,0,.08) 6%, rgba(0,0,0,.25) 14%, rgba(0,0,0,.5) 24%, rgba(0,0,0,.78) 36%, rgba(0,0,0,.94) 46%, #000 56%); mask-image: linear-gradient(to right, transparent 0%, rgba(0,0,0,.08) 6%, rgba(0,0,0,.25) 14%, rgba(0,0,0,.5) 24%, rgba(0,0,0,.78) 36%, rgba(0,0,0,.94) 46%, #000 56%); }
   .heroShade { background: linear-gradient(0deg, rgba(74,14,26,.28) 0%, transparent 35%), radial-gradient(ellipse at 100% 0%, rgba(255,190,90,.10), transparent 55%); }
+}
+
+/* Construction gallery */
+.gallerySection { padding: 56px max(20px, calc((100vw - 1200px) / 2)) 64px; background: #fffdf9; border-top: 1px solid var(--line); }
+.galleryGrid { display: grid; grid-template-columns: repeat(4, 1fr); grid-auto-rows: 210px; gap: 14px; margin-top: 32px; }
+.galleryItem { position: relative; overflow: hidden; padding: 0; border: 0; border-radius: 18px; cursor: zoom-in; background: #eadcc6; box-shadow: 0 10px 26px rgba(71,13,24,.12); transition: transform .3s ease, box-shadow .3s ease; }
+.galleryItem img { object-fit: cover; transition: transform .6s ease; }
+.galleryItem:hover { transform: translateY(-3px); box-shadow: 0 16px 34px rgba(71,13,24,.2); }
+.galleryItem:hover img { transform: scale(1.06); }
+.galleryItem:focus-visible { outline: 3px solid var(--gold); outline-offset: 3px; }
+.galleryItemWide { grid-column: span 2; grid-row: span 2; }
+.galleryShade { position: absolute; inset: 0; background: linear-gradient(0deg, rgba(71,13,24,.35) 0%, transparent 45%); opacity: 0; transition: opacity .3s ease; pointer-events: none; }
+.galleryItem:hover .galleryShade { opacity: 1; }
+.lightbox { position: fixed; inset: 0; z-index: 1000; display: flex; align-items: center; justify-content: center; padding: 24px 64px; background: rgba(30,6,12,.92); }
+.lightboxFigure { margin: 0; max-width: min(1200px, 100%); }
+.lightboxFigure img { width: 100%; height: auto; max-height: 80vh; object-fit: contain; border-radius: 12px; }
+.lightboxFigure figcaption { margin-top: 12px; color: #f3e3c3; text-align: center; font: 500 .85rem/1.4 var(--font-inter), sans-serif; }
+.lightboxClose, .lightboxNav { position: absolute; display: grid; place-items: center; width: 44px; height: 44px; border: 0; border-radius: 50%; background: rgba(255,249,239,.14); color: #fff; cursor: pointer; transition: background .2s ease; }
+.lightboxClose:hover, .lightboxNav:hover { background: rgba(217,155,43,.8); }
+.lightboxClose { top: 18px; right: 18px; }
+.lightboxNav { top: 50%; transform: translateY(-50%); }
+.lightboxPrev { left: 14px; }
+.lightboxNext { right: 14px; }
+@media (max-width: 1100px) { .galleryGrid { grid-template-columns: repeat(2, 1fr); grid-auto-rows: 200px; } }
+@media (max-width: 680px) { .gallerySection { padding: 36px 14px 44px; } .galleryGrid { grid-template-columns: repeat(2, 1fr); grid-auto-rows: 140px; gap: 10px; } .galleryItem { border-radius: 12px; } .lightbox { padding: 60px 12px 24px; } .lightboxNav { top: auto; bottom: 14px; transform: none; } }
+@media (max-width: 760px) { .facilityBody h3 { min-height: 0; } }
+
+.galleryMoreWrap { display: flex; justify-content: center; margin-top: 28px; }
+.galleryMore { display: inline-flex; align-items: center; gap: 8px; padding: 13px 28px; border: 0; border-radius: 999px; background: var(--maroon); color: #fff; cursor: pointer; font: 800 .75rem/1 var(--font-inter), sans-serif; letter-spacing: .1em; text-transform: uppercase; box-shadow: 0 6px 18px rgba(82,22,35,.25); transition: transform .2s ease, background .2s ease; }
+.galleryMore:hover { background: #3b0f19; transform: translateY(-2px); }
+.galleryMore:focus-visible { outline: 3px solid var(--gold); outline-offset: 3px; }
+
+/* Phone: same stacked hero as Living the Gita (text first, photo below with soft top blend) */
+@media (max-width: 760px) {
+  .referenceHero { display: flex; flex-direction: column; min-height: 0; background: #2e0907; }
+  .heroTextOverlay { order: 1; width: 100%; margin: 0; padding: 32px 20px 20px; }
+  .heroMedia { order: 2; position: relative; inset: auto; z-index: 0; width: 100%; aspect-ratio: 3 / 2; -webkit-mask-image: linear-gradient(to bottom, transparent 0%, #000 24%); mask-image: linear-gradient(to bottom, transparent 0%, #000 24%); }
+  .heroImage { object-position: 62% center; }
+  .heroShade { display: none; }
+  .heroButtons { margin-top: 22px; }
 }

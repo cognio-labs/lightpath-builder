@@ -2,6 +2,7 @@ import Image from "next/image";
 import { ArrowRight, BookOpen, Building2, Flower2, HeartHandshake, Landmark, Leaf, Medal, Sparkles, Star, UsersRound } from "lucide-react";
 import { DonationForm } from "@/components/donation/DonationForm";
 import styles from "./nirman-sewa.module.css";
+import { ConstructionGallery } from "./ConstructionGallery";
 
 const plannedFacilities = [
   { title: "Temple & Prayer Halls", description: "A serene space for meditation, reflection, spiritual learning, and gatherings.", image: "/images/nirman-sewa/facility-temple-human.webp", icon: Landmark },
@@ -93,5 +94,6 @@ Your contribution will help develop Sakshi Dham International in Vrindavan, a sp
         </div>
       </section>
     </div>
+    <ConstructionGallery />
   </div>;
 }

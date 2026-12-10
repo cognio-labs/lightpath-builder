@@ -181,7 +181,7 @@ export default function AnnapurnaSewaPage() {
 
       {/* Content Layer */}
       <div className="relative z-10 w-full max-w-[1440px] mx-auto px-5 sm:px-6 lg:px-8 py-10 sm:py-12 lg:py-16">
-        <div className="w-full md:w-[44%] lg:w-[42%] flex flex-col items-center md:items-start text-center md:text-left space-y-3.5">
+        <div className="w-full md:w-[44%] lg:w-[42%] flex flex-col items-start text-left space-y-3.5">
           <h1 className="font-serif text-3xl sm:text-4xl lg:text-[48px] font-extrabold leading-[1.08] tracking-wide text-white uppercase">
             ANNAPURNA <span className="text-[#F5C75A]">SEWA</span>
           </h1>
@@ -195,8 +195,8 @@ export default function AnnapurnaSewaPage() {
             <strong className="text-[#F5C75A] font-semibold">no child goes to bed hungry</strong>, your support today is a priceless contribution towards a healthier, brighter future for underprivileged children.
           </p>
 
-          <div className="pt-2 flex flex-col items-center md:items-start gap-2.5">
-            <div className="flex flex-wrap items-center justify-center md:justify-start gap-3">
+          <div className="pt-2 flex flex-col items-start gap-2.5">
+            <div className="flex flex-wrap items-center justify-start gap-3">
             <button
               type="button"
               onClick={goToDonation}
@@ -225,16 +225,11 @@ export default function AnnapurnaSewaPage() {
 
       {/* Mobile Image — attached seamlessly below text */}
       <div className="w-full md:hidden relative z-10">
-        <div
-          className="absolute inset-x-0 top-0 h-12 pointer-events-none z-10"
-          style={{
-            background: "linear-gradient(to bottom, #34070D 0%, transparent 100%)",
-          }}
-        />
         <img
           src="/images/annapurna-sewa/annapurna-hero-real-serving.jpg"
           alt="Sadguru Sakshi Shree serving nutritious meals to school children during Annapurna Sewa"
           className="w-full h-auto object-cover block"
+          style={{ WebkitMaskImage: "linear-gradient(to bottom, transparent 0%, #000 24%)", maskImage: "linear-gradient(to bottom, transparent 0%, #000 24%)" }}
         />
       </div>
     </section>

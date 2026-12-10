@@ -179,16 +179,11 @@ export default function LivingTheGita() {
 
         {/* Mobile Photo (below text with smooth top blend) */}
         <div className="w-full md:hidden relative z-10">
-          <div
-            className="absolute inset-x-0 top-0 h-12 pointer-events-none z-10"
-            style={{
-              background: "linear-gradient(to bottom, #2E0907 0%, transparent 100%)",
-            }}
-          />
           <img
             src="/images/prachar-prasar-auditorium.png"
             alt="Sadguru Sakshi Shree addressing a massive audience at the Living the Gita Movement auditorium"
             className="w-full h-auto object-cover block"
+            style={{ WebkitMaskImage: "linear-gradient(to bottom, transparent 0%, #000 24%)", maskImage: "linear-gradient(to bottom, transparent 0%, #000 24%)" }}
           />
         </div>
       </section>

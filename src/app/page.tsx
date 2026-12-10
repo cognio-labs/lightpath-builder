@@ -104,6 +104,11 @@ export default async function Page() {
             -moz-osx-font-smoothing: grayscale;
             text-rendering: optimizeLegibility;
           }
+          @media (min-width: 1024px) {
+            .hero-main-title {
+              font-size: clamp(30px, 3.4vw, 54px);
+            }
+          }
           .hero-tagline {
             font-family: 'Cormorant Garamond', Georgia, serif;
             color: rgba(93, 59, 54, 0.95);
@@ -267,8 +272,8 @@ export default async function Page() {
 
               {/* Main Heading */}
               <h1 className="hero-main-title">
-                <span className="block text-[#521623] lg:whitespace-nowrap">Awaken the Divine Within,</span>
-                <span className="block text-[#B8860B] lg:whitespace-nowrap">Transform the World Around.</span>
+                <span className="block text-[#521623] xl:whitespace-nowrap">Awaken the Divine Within,</span>
+                <span className="block text-[#B8860B] xl:whitespace-nowrap">Transform the World Around.</span>
               </h1>
 
               {/* Subheading / Tagline */}

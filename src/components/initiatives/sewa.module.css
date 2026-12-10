@@ -824,6 +824,8 @@ section.faq .faqGrid {
   }
 
   .heroMobileMedia img {
+    -webkit-mask-image: linear-gradient(to bottom, transparent 0%, #000 24%);
+    mask-image: linear-gradient(to bottom, transparent 0%, #000 24%);
     display: block;
     width: 100%;
     height: auto;
