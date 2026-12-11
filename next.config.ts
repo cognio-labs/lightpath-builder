@@ -10,10 +10,11 @@ const nextConfig: NextConfig = {
     ignoreBuildErrors: true,
   },
   images: {
-    formats: ["image/avif", "image/webp"],
+    // One output format and fewer widths means far fewer transformations and cache writes.
+    formats: ["image/webp"],
     minimumCacheTTL: 31536000,
-    deviceSizes: [360, 480, 640, 750, 828, 1080, 1200, 1600, 1920, 2048, 2560, 3840],
-    imageSizes: [32, 48, 64, 96, 128, 256, 320, 384, 512, 768],
+    deviceSizes: [480, 640, 828, 1080, 1200, 1920],
+    imageSizes: [32, 64, 128, 256, 384, 640],
     qualities: [75, 85],
     remotePatterns: [
       {

@@ -8,7 +8,7 @@ export const TYPEFLO_ORIGIN = "https://science-divine.typeflo.io";
 const API = `${TYPEFLO_ORIGIN}/api/headless/content`;
 
 /** Seconds before cached Typeflo data (and the blog pages built from it) refresh. */
-export const TYPEFLO_REVALIDATE = 300;
+export const TYPEFLO_REVALIDATE = 3600;
 
 // 50 posts ≈ 700 KB per response, safely under the 2 MB per-entry fetch cache limit.
 const PAGE_SIZE = 50;
@@ -103,6 +103,8 @@ async function api<T>(path: string, { allowNotAcceptable = false }: { allowNotAc
     const res = await fetch(`${API}${path}`, {
       headers: { Authorization: `Bearer ${key}` },
       next: { revalidate: TYPEFLO_REVALIDATE, tags: ["typeflo"] },
+      // A hung Typeflo call keeps a paid function instance open until the 300 s default timeout.
+      signal: AbortSignal.timeout(20_000),
     });
     // The API answers 404 for "No posts found for the specified filters".
     if (res.status === 404) return null;
@@ -257,27 +259,80 @@ function toBlogPost(p: TfPost & { slug: string; title: string }, { categories, a
   };
 }
 
-/**
- * Listing data for every published post (content stripped to keep it light).
- * The finished list (~700 KB) is cached across requests, so listings don't
- * re-process ~1,000 full posts on every visit.
- */
+/** Listing-sized copy of every published post: no body, no SEO extras, short excerpt. */
+async function buildSummaries(): Promise<TypefloBlogPost[]> {
+  const [raw, lookups] = await Promise.all([getRawPosts(), getLookups()]);
+  return raw.map((p) => {
+    const post = toBlogPost(p as TfPost & { slug: string; title: string }, lookups);
+    return {
+      ...post,
+      excerpt: post.excerpt.slice(0, 200),
+      content: "",
+      contentHtml: "",
+      seoTitle: "",
+      seoDescription: "",
+    };
+  });
+}
+
+// The full list is ~1,400 posts (> 2 MB as one entry), and Next's data cache
+// silently refuses entries over 2 MB. When that happened every request rebuilt
+// the list from ~23 MB of Typeflo JSON, which is what burned the function
+// GB-hours. Store it in small chunks instead so each entry is well under the limit.
+const SUMMARY_CHUNK_SIZE = 250;
+
+const getSummaryChunk = unstable_cache(
+  async (index: number) => {
+    const all = await buildSummaries();
+    // Throwing keeps unstable_cache from storing an empty list when Typeflo is down.
+    if (all.length === 0) throw new Error("Typeflo returned no posts");
+    return {
+      total: all.length,
+      items: all.slice(index * SUMMARY_CHUNK_SIZE, (index + 1) * SUMMARY_CHUNK_SIZE),
+    };
+  },
+  ["typeflo-post-summaries-v2"],
+  { revalidate: TYPEFLO_REVALIDATE, tags: ["typeflo"] },
+);
+
+/** Listing data for every published post, cached across requests in chunks. */
 export const getTypefloPostSummaries = sharedPerProcess(
-  unstable_cache(
-    async (): Promise<TypefloBlogPost[]> => {
-      const [raw, lookups] = await Promise.all([getRawPosts(), getLookups()]);
-      return raw.map((p) => ({
-        ...toBlogPost(p as TfPost & { slug: string; title: string }, lookups),
-        content: "",
-        contentHtml: "",
-      }));
-    },
-    ["typeflo-post-summaries-v1"],
-    { revalidate: TYPEFLO_REVALIDATE, tags: ["typeflo"] },
-  ),
-  // shorter than the data cache, so a process never serves a list older than ~5 min
+  async (): Promise<TypefloBlogPost[]> => {
+    try {
+      const first = await getSummaryChunk(0);
+      const chunkCount = Math.ceil(first.total / SUMMARY_CHUNK_SIZE);
+      const rest = await Promise.all(
+        Array.from({ length: Math.max(0, chunkCount - 1) }, (_, i) => getSummaryChunk(i + 1)),
+      );
+      return [first, ...rest].flatMap((c) => c.items);
+    } catch (err) {
+      console.warn("[typeflo] getTypefloPostSummaries failed — falling back to empty list:", err);
+      return [];
+    }
+  },
+  // shorter than the data cache, so a process never serves a list older than ~1 min
   60_000,
 );
+
+const getCachedSlugs = unstable_cache(
+  async () => {
+    const raw = await getRawPosts();
+    if (raw.length === 0) throw new Error("Typeflo returned no posts");
+    return raw.map((p) => p.slug as string);
+  },
+  ["typeflo-slugs-v1"],
+  { revalidate: TYPEFLO_REVALIDATE, tags: ["typeflo"] },
+);
+
+/** Slugs of the live posts (~80 KB), so a post page needn't load the whole listing. */
+export const getTypefloSlugs = cache(async (): Promise<Set<string>> => {
+  try {
+    return new Set(await getCachedSlugs());
+  } catch (err) {
+    console.warn("[typeflo] getTypefloSlugs failed — falling back to empty set:", err);
+    return new Set<string>();
+  }
+});
 
 export const getTypefloPost = cache(async (slug: string): Promise<TypefloBlogPost | null> => {
   const res = await api<{ data: TfPost[] }>(`/posts?slug=${encodeURIComponent(slug)}`);

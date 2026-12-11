@@ -6,7 +6,7 @@ import { getPublishedEvent } from "@/lib/events.server";
 import { eventStatus, formatEventDate, formatEventTime } from "@/lib/events";
 
 // Detail page for events added in /admin/events. Built-in events keep their own pages.
-export const revalidate = 300;
+export const revalidate = 3600;
 
 type Props = { params: Promise<{ slug: string }> };
 

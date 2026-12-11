@@ -20,9 +20,9 @@ interface PageProps {
   params: Promise<{ slug: string }>;
 }
 
-// Typeflo posts render on first visit and refresh at most every 5 minutes
+// Typeflo posts render on first visit and refresh at most hourly
 // (keep in sync with TYPEFLO_REVALIDATE in src/lib/typeflo.server.ts).
-export const revalidate = 300;
+export const revalidate = 3600;
 
 export async function generateStaticParams() {
   return getLegacySlugs().map((slug) => ({ slug }));
