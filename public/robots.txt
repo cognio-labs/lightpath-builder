@@ -1,3 +1,7 @@
+# Meta's AI-training crawler: heavy traffic, sends no visitors
+User-agent: meta-externalagent
+Disallow: /
+
 User-agent: *
 Allow: /
 

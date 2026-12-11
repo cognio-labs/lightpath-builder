@@ -6,6 +6,7 @@ import {
   getTypefloFaqs,
   getTypefloPost,
   getTypefloPostSummaries,
+  getTypefloSlugs,
   isTypefloConfigured,
   renderTypefloHtml,
   type FaqItem,
@@ -88,7 +89,7 @@ export const getPostPage = cache(async (slug: string): Promise<BlogPostPage | nu
   const legacy = getLegacyPosts().find((p) => p.slug === slug);
   // The cached Typeflo list says whether Typeflo has this slug; skip the API for
   // local-only posts (avoids ~100 lookups per build, which Typeflo rate-limits).
-  const onTypeflo = isTypefloConfigured() && (await getTypefloPostSummaries()).some((p) => p.slug === slug);
+  const onTypeflo = isTypefloConfigured() && (await getTypefloSlugs()).has(slug);
   // Also try unknown slugs, in case the post was published after the list was cached.
   if (onTypeflo || (!legacy && isTypefloConfigured())) {
     const post = await getTypefloPost(slug);

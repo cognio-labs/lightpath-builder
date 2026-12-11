@@ -32,7 +32,7 @@ import { MahotsavHomePopup } from "@/components/mahotsav/MahotsavHomePopup";
 
 
 
-export const revalidate = 300;
+export const revalidate = 3600;
 
 const HOME_BLOG_COUNT = 6;
 
