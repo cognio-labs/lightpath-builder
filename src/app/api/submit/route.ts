@@ -2,6 +2,7 @@ import { NextRequest, NextResponse } from "next/server";
 import { z } from "zod";
 import { createClient } from "@supabase/supabase-js";
 import type { Database } from "@/integrations/supabase/types";
+import { supabaseAdmin } from "@/integrations/supabase/client.server";
 
 const submissionSchema = z.object({
   type: z.enum(["book_session", "contact", "callback"]),
@@ -56,7 +57,8 @@ export async function POST(request: NextRequest) {
     const mustSave = source === "volunteer_page" || source === "event_registration";
 
     try {
-      const c = dbClient();
+      // Server-only: supabaseAdmin also handles the new sb_secret_ key format.
+      const c = process.env.SUPABASE_SERVICE_ROLE_KEY ? supabaseAdmin : dbClient();
       const { error } = await c.from("form_submissions").insert({
         type: data.type,
         name: data.name,
@@ -66,6 +68,7 @@ export async function POST(request: NextRequest) {
         meta: (data.meta as any) ?? null,
       });
       if (error) {
+        console.error("form_submissions insert failed:", error.code, error.message);
         if (mustSave) throw new Error("Registration could not be saved");
         console.warn("Supabase insert warning:", error.message);
       }
