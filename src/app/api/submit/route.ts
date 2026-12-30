@@ -19,9 +19,11 @@ const submissionSchema = z.object({
   meta: z.record(z.string(), z.unknown()).optional(),
 });
 
-function publicClient() {
+function dbClient() {
   const url = process.env.SUPABASE_URL || process.env.NEXT_PUBLIC_SUPABASE_URL;
+  // Server-only route: the service role key is a safe fallback and never reaches the browser.
   const key =
+    process.env.SUPABASE_SERVICE_ROLE_KEY ||
     process.env.SUPABASE_PUBLISHABLE_KEY ||
     process.env.NEXT_PUBLIC_SUPABASE_PUBLISHABLE_KEY;
   if (!url || !key) throw new Error("Supabase not configured");
@@ -49,8 +51,12 @@ export async function POST(request: NextRequest) {
     console.log(`Time: ${new Date().toISOString()}`);
     console.log("=======================================");
 
+    // Registrations must never report success unless they were actually saved.
+    const source = data.meta?.source;
+    const mustSave = source === "volunteer_page" || source === "event_registration";
+
     try {
-      const c = publicClient();
+      const c = dbClient();
       const { error } = await c.from("form_submissions").insert({
         type: data.type,
         name: data.name,
@@ -60,11 +66,11 @@ export async function POST(request: NextRequest) {
         meta: (data.meta as any) ?? null,
       });
       if (error) {
-        if (data.meta?.source === "volunteer_page") throw new Error("Volunteer registration could not be saved");
+        if (mustSave) throw new Error("Registration could not be saved");
         console.warn("Supabase insert warning:", error.message);
       }
     } catch (dbErr) {
-      if (data.meta?.source === "volunteer_page") {
+      if (mustSave) {
         return NextResponse.json({ error: "Registration is temporarily unavailable. Please try again or contact our team." }, { status: 503 });
       }
       console.warn("Database storage skipped (not configured or offline):", dbErr);

@@ -1,146 +1,134 @@
-import React from "react";
+import Image from "next/image";
 import Link from "next/link";
-import { PageHero } from "@/components/PageHero";
-import { EVENTS } from "@/data/content";
-import { EVENT_CONFIG, PAGE_PATH } from "@/lib/mahotsav/event";
-import { Calendar, MapPin, ArrowRight } from "lucide-react";
+import { ArrowRight, Calendar, MapPin } from "lucide-react";
+import { ContactLocation } from "@/components/events/ContactLocation";
+import { Countdown } from "@/components/events/Countdown";
+import { PhotoGallery } from "@/components/events/PhotoGallery";
+import { RegistrationForm } from "@/components/events/RegistrationForm";
+import styles from "@/components/events/events.module.css";
+import { EVENTS, isEventOver } from "@/data/content";
+import { PAST_GATHERINGS } from "@/data/event-pages";
+import { eventStatus, formatEventDate, formatEventTime } from "@/lib/events";
+import { listPublishedEvents } from "@/lib/events.server";
 
-type EventCard = {
-  key: string;
-  title: string;
-  description: string;
-  date: string;
-  time: string;
-  location: string;
-  status: "Available Now" | "Completed";
-  image: string;
-  href: string;
-};
+// Hourly, so finished events move to "Previous" without a deploy.
+export const revalidate = 3600;
 
-// This page lists a single event: Shiksha Sewa Sankalp Mahotsav, which opens its
-// own page. Date, time and venue come from that page so the two never disagree.
-const mahotsav = EVENTS.find((e) => e.slug === "birthday-event")!;
-const cards: EventCard[] = [
-  {
-    key: mahotsav.slug,
-    title: EVENT_CONFIG.festivalName,
-    description: mahotsav.description,
-    date: EVENT_CONFIG.dateDisplay,
-    time: EVENT_CONFIG.startTime,
-    location: EVENT_CONFIG.venueLocation,
-    status: "Available Now",
-    image: mahotsav.image,
-    href: PAGE_PATH,
-  },
-];
+type Card = { slug: string; title: string; description: string; date: string; time: string; location: string; image: string; href: string; canRegister: boolean };
 
-export default function Page() {
+// Built-in events listed here. Older one-off pages stay reachable but are not listed.
+const builtIn = EVENTS.filter((e) => e.link === `/events/${e.slug}`);
+
+function Tile({ event: e, over }: { event: Card; over: boolean }) {
   return (
-    <>
-      <PageHero
-        eyebrow="Find the Events for Conscious Awakening"
-        title={
-          <>
-            Upcoming{" "}
-            <span
-              style={{
-                background: "linear-gradient(90deg, #521623, #D4AF37)",
-                WebkitBackgroundClip: "text",
-                backgroundClip: "text",
-                color: "transparent",
-              }}
-            >
-              Events
-            </span>
-          </>
-        }
-        subtitle="Join us at enriching events, where we seamlessly blend learning with inspiration, to foster growth and build lasting connections."
-      />
+    <article className={styles.tile}>
+      <Link href={e.href} className={styles.tileImage} aria-label={e.title} tabIndex={-1}>
+        {/* Uploaded admin images may live on any host, so only local ones are optimised. */}
+        {e.image.startsWith("/") ? (
+          <Image src={e.image} alt={e.title} fill quality={85} sizes="(max-width: 700px) 100vw, 420px" />
+        ) : (
+          <img src={e.image} alt={e.title} loading="lazy" />
+        )}
+      </Link>
+      <div className={styles.tileBody}>
+        <span className={styles.badge}>{over ? "Completed" : "Upcoming"}</span>
+        <p className={styles.tileDate}><Calendar size={14} /> {e.time ? `${e.date}  |  ${e.time}` : e.date}</p>
+        <h3>{e.title}</h3>
+        {e.description && <p>{e.description}</p>}
+        {e.location && <p className={styles.tileVenue}><MapPin size={14} /> {e.location}</p>}
+        <div className={styles.tileActions}>
+          <Link href={e.href} className={styles.ghost}>{over ? "Know More" : "View Details"}</Link>
+          {(over || e.canRegister) && (
+            <Link href={`${e.href}#${over ? "gallery" : "register"}`} className={styles.primary}>
+              {over ? "View Gallery" : "Register Now"} <ArrowRight size={14} />
+            </Link>
+          )}
+        </div>
+      </div>
+    </article>
+  );
+}
 
-      {/* Events Grid Section */}
-      <section className="section-pad bg-gradient-to-b from-[#FFFDF9] to-white">
-        <div className="container-page">
-          <div className="mb-10 text-center">
-            <span className="text-xs uppercase font-bold tracking-[0.2em] text-[#8B6914] block mb-1">
-              DISCOVER OUR GATHERINGS
-            </span>
-            <h2 className="font-serif text-3xl sm:text-4xl font-bold text-[#521623]">
-              Upcoming Events &amp; Retreats
-            </h2>
-          </div>
+export default async function Page() {
+  // Events added from /admin/events are listed alongside the built-in ones.
+  const admin = (await listPublishedEvents()).map((e) => ({
+    over: eventStatus(e) === "Completed",
+    card: {
+      slug: e.slug, title: e.title, description: e.subtitle || e.description, date: formatEventDate(e.starts_at),
+      time: formatEventTime(e.starts_at), location: e.location ?? "", image: e.image_url, href: `/events/${e.slug}`, canRegister: false,
+    },
+  }));
+  const all = [
+    ...builtIn.map((e) => ({ over: isEventOver(e), card: { ...e, href: e.link, canRegister: true } as Card })),
+    ...admin,
+  ];
+  const upcoming = all.filter((e) => !e.over).map((e) => e.card);
+  const previous = all.filter((e) => e.over).map((e) => e.card);
+  const next = builtIn.find((e) => !isEventOver(e));
 
-          <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
-            {cards.map((e) => (
-              <div
-                key={e.key}
-                className="card-premium rounded-3xl overflow-hidden flex flex-col justify-between transition-all duration-300 hover:-translate-y-2 group"
-                style={{
-                  background: "#FFFFFF",
-                  border: "1px solid rgba(212,175,55,0.3)",
-                  boxShadow: "0 14px 36px rgba(82,22,35,0.06)",
-                }}
-              >
-                <div>
-                  {/* Event Thumbnail */}
-                  <div className="relative aspect-[16/9] overflow-hidden bg-amber-50">
-                    <img loading="lazy" decoding="async"
-                      src={e.image}
-                      alt={e.title}
-                      className="w-full h-full object-cover object-center group-hover:scale-105 transition-transform duration-500"
-                    />
-                    <div className="absolute top-3 left-3 z-10">
-                      <span
-                        className={`inline-block px-3 py-1 rounded-full text-[11px] font-bold tracking-wider shadow-sm uppercase ${
-                          e.status === "Completed"
-                            ? "bg-slate-900/85 text-slate-200 border border-slate-700"
-                            : "bg-amber-400/90 text-slate-950 border border-amber-300"
-                        }`}
-                      >
-                        {e.status}
-                      </span>
-                    </div>
-                  </div>
-
-                  {/* Details */}
-                  <div className="p-6 space-y-3">
-                    <h3 className="font-serif font-bold text-[#521623] text-xl leading-tight group-hover:text-[#B8860B] transition-colors">
-                      {e.title}
-                    </h3>
-
-                    <p className="text-xs sm:text-sm text-gray-600 leading-relaxed line-clamp-3">
-                      {e.description}
-                    </p>
-
-                    <div className="pt-3 space-y-2.5 text-xs font-medium text-gray-600 border-t border-amber-100">
-                      <div className="flex items-center gap-2 text-[#521623] font-semibold">
-                        <Calendar size={14} className="text-[#8B6914] shrink-0" />
-                        <span>{e.date} &nbsp;|&nbsp; {e.time}</span>
-                      </div>
-                      {e.location && (
-                        <div className="flex items-start gap-2 text-gray-500">
-                          <MapPin size={14} className="text-[#8B6914] shrink-0 mt-0.5" />
-                          <span className="line-clamp-2">{e.location}</span>
-                        </div>
-                      )}
-                    </div>
-                  </div>
-                </div>
-
-                <div className="px-6 pb-6 pt-2">
-                  <Link
-                    href={e.href}
-                    className="w-full py-3 rounded-full border border-amber-300/80 bg-amber-50/80 hover:bg-[#521623] text-[#521623] hover:text-white font-bold text-xs sm:text-sm transition-all flex items-center justify-center gap-2 shadow-xs cursor-pointer"
-                  >
-                    <span>{e.status === "Completed" ? "Event Recap" : "Learn More & Register"}</span>
-                    <ArrowRight size={15} />
-                  </Link>
-                </div>
-              </div>
-            ))}
+  return (
+    <div className={styles.page}>
+      <section className={`${styles.hero} ${styles.heroDark} ${styles.landing}`}>
+        <div className={styles.heroFull}>
+          <Image src="/mahotsav/images/gallery/glimpse-1.jpg" alt="" fill priority sizes="100vw" className={styles.heroImage} />
+          <div className={styles.heroShade} />
+        </div>
+        <div className={`container-page ${styles.heroContent}`}>
+          <span className={styles.pill}>✦ Jagen Aur Jagayen!</span>
+          <h1>Moments of Wisdom, Spirituality &amp; Divine Togetherness</h1>
+          <p>Discover upcoming celebrations, spiritual gatherings and transformative experiences with Sadguru Sakshi Shree.</p>
+          {next && <p className={`${styles.when} ${styles.next}`}><Calendar size={18} /> Next: {next.title}, {next.date}</p>}
+          <div className={styles.actions}>
+            <a href="#upcoming" className={styles.primary}>Explore Upcoming Events</a>
+            <a href="#past" className={styles.ghost}>Explore Past Events</a>
           </div>
         </div>
       </section>
 
-    </>
+      {next && "startsAt" in next && next.startsAt && (
+        <div className="container-page"><Countdown target={next.startsAt} /></div>
+      )}
+
+      <section id="upcoming" className={`container-page ${styles.section} ${styles.anchor}`}>
+        <header className={styles.center}>
+          <span className={styles.eyebrow}>Discover our gatherings</span>
+          <h2>Upcoming Events</h2>
+        </header>
+        <div className={styles.tiles}>{upcoming.map((e) => <Tile key={e.slug} event={e} over={false} />)}</div>
+      </section>
+
+      <section id="past" className={`${styles.tinted} ${styles.anchor}`}>
+        <div className={`container-page ${styles.section}`}>
+          <header className={styles.center}>
+            <span className={styles.eyebrow}>Relive our gatherings</span>
+            <h2>Previous Events</h2>
+          </header>
+          <div className={styles.tiles}>{previous.map((e) => <Tile key={e.slug} event={e} over />)}</div>
+        </div>
+      </section>
+
+      <section id="gallery" className={`container-page ${styles.section}`}>
+        <header className={styles.center}>
+          <span className={styles.eyebrow}>Photo Gallery</span>
+          <h2>Glimpses from past gatherings</h2>
+        </header>
+        <PhotoGallery photos={PAST_GATHERINGS} />
+      </section>
+
+      {upcoming.length > 0 && next && (
+        <section id="register" className={`${styles.tinted} ${styles.anchor}`}>
+          <div className={`container-page ${styles.section} ${styles.split}`}>
+            <div>
+              <span className={styles.eyebrow}>Registration</span>
+              <h2>Reserve your place</h2>
+              <p>Choose an event and share your details to confirm your participation.</p>
+            </div>
+            <RegistrationForm events={upcoming.filter((e) => e.canRegister).map((e) => ({ slug: e.slug, name: `${e.title} (${e.date})` }))} />
+          </div>
+        </section>
+      )}
+
+      <ContactLocation />
+    </div>
   );
 }

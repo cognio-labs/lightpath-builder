@@ -17,6 +17,38 @@ export interface NewsMediaItem {
 
 const NEWS_MEDIA_ITEMS: NewsMediaItem[] = [
   {
+    outlet: "Lok Bharti",
+    date: "December 2026",
+    headline: "Daily meditation is essential for a happy life",
+    image: "/images/media/lok-bharti-daily-meditation.webp",
+    width: 1080,
+    height: 668,
+  },
+  {
+    outlet: "Dainik Bhaskar",
+    date: "December 2026",
+    headline: "A birthday turned into a festival of seva: pledge to educate 1008 children",
+    image: "/images/media/dainik-bhaskar-janmotsav-seva.webp",
+    width: 1080,
+    height: 617,
+  },
+  {
+    outlet: "Uday Bhoomi",
+    date: "December 2026",
+    headline: "Shiksha Sewa Sankalp Mahotsav takes up the education of 1008 children",
+    image: "/images/media/uday-bhoomi-shiksha-sankalp.webp",
+    width: 1600,
+    height: 1091,
+  },
+  {
+    outlet: "Virat Vaibhav",
+    date: "December 16, 2026",
+    headline: "Janmotsav celebrated as seva, with a pledge to educate 1008 children",
+    image: "/images/media/virat-vaibhav-janmotsav-seva.webp",
+    width: 1355,
+    height: 667,
+  },
+  {
     outlet: "Dainik Bhaskar",
     date: "September 29, 2026",
     headline: "Global launch of 'Living the Gita Movement' at Bharat Mandapam",
@@ -135,18 +167,16 @@ export function NewsCarouselSection() {
               className="card-premium block rounded-2xl overflow-hidden bg-white border border-amber-200/80 shadow-sm hover:shadow-lg active:scale-[0.99] transition-all duration-300 group flex-none cursor-pointer text-left focus:outline-none focus-visible:ring-2 focus-visible:ring-[#B8860B]"
               style={{ width: "calc(25% - 18px)", minWidth: "220px" }}
             >
-              {/* Image — same aspect-[4/3] as leader cards */}
-              <div className="aspect-[4/3] bg-[#FAF7F2] relative overflow-hidden flex items-center justify-center p-2">
-                <div className="relative w-full h-full overflow-hidden rounded-lg">
-                  <Image
-                    src={news.image}
-                    alt={`${news.outlet}, ${news.headline}`}
-                    fill
-                    quality={85}
-                    sizes="(max-width: 640px) calc(100vw - 48px), (max-width: 1024px) 46vw, 23vw"
-                    className="object-contain transition-transform duration-500 ease-out group-hover:scale-105"
-                  />
-                </div>
+              {/* Card shows a same-size 16:10 thumbnail; the lightbox shows the full clipping. */}
+              <div className="aspect-[16/10] bg-white relative overflow-hidden">
+                <Image
+                  src={news.image.replace("/media/", "/media/thumbs/")}
+                  alt={`${news.outlet}, ${news.headline}`}
+                  fill
+                  quality={85}
+                  sizes="(max-width: 640px) calc(100vw - 48px), (max-width: 1024px) 46vw, 23vw"
+                  className="object-cover object-top transition-transform duration-500 ease-out group-hover:scale-105"
+                />
                 <span
                   aria-hidden="true"
                   className="absolute bottom-2.5 right-2.5 inline-flex items-center gap-1 rounded-full bg-black/70 text-white px-2.5 py-1 text-[11px] font-medium opacity-85 sm:opacity-0 sm:group-hover:opacity-100 sm:group-focus-visible:opacity-100 transition-opacity duration-200 shadow-sm pointer-events-none"

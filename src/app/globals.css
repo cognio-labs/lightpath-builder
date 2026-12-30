@@ -1671,6 +1671,12 @@ main .ps-root img { height: revert-layer; }
 main .ps-root :is(a, button) { min-height: revert-layer; }
 main .ps-root :is(h1, h2, h3) { font-size: revert-layer; }
 
+/* Same hand-back for the Hari Milan event page (the Google AI Studio design). */
+main .hms-root p { max-width: revert-layer; }
+main .hms-root img { height: revert-layer; }
+main .hms-root :is(a, button) { min-height: revert-layer; }
+main .hms-root :is(h1, h2, h3) { font-size: revert-layer; }
+
 
 body:has(.annapurna-redesign) .site-quick-actions {
   display: none;

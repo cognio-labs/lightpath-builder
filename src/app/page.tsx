@@ -19,13 +19,13 @@ import ExclusiveContentCard from "@/components/ExclusiveContentCard";
 import MarqueeTestimonials from "@/components/ui/marquee-card";
 import {
   EVENTS,
+  isEventOver,
   TESTIMONIALS,
   TESTIMONIAL_VIDEOS,
   SOCIALS,
 } from "@/data/content";
 import { ArrowRight, Calendar, MapPin, Clock, Heart, BookOpen, Users, User, Mail, MessageCircle, CheckCircle2 } from "lucide-react";
 import { Facebook, Youtube, Instagram, Linkedin } from "@/components/SocialIcons";
-import { MahotsavHomePopup } from "@/components/mahotsav/MahotsavHomePopup";
 
 
 
@@ -72,7 +72,6 @@ export default async function Page() {
   return (
     <>
       {/* Announcement popup for Shiksha Sewa Sankalp Mahotsav (big poster, then bottom-right reminder) */}
-      <MahotsavHomePopup />
 
       {/* ════════════════════════════════════
           HERO SECTION ,  DIVINE LIVING REDESIGN
@@ -828,7 +827,7 @@ export default async function Page() {
           </div>
 
           {(() => {
-            const upcomingEvents = EVENTS.filter((event) => event.status === "Available Now").slice(0, 3);
+            const upcomingEvents = EVENTS.filter((event) => !isEventOver(event)).slice(0, 3);
             const gridClass =
               upcomingEvents.length === 1
                 ? "grid grid-cols-1 max-w-md mx-auto gap-6"
@@ -910,7 +909,7 @@ export default async function Page() {
                         href={e.link}
                         className="w-full py-2.5 rounded-full border border-amber-300/80 bg-amber-50/70 hover:bg-[#521623] text-[#521623] hover:text-white font-bold text-xs sm:text-sm transition-all flex items-center justify-center gap-1.5 shadow-xs"
                       >
-                        <span>{e.link === "/contact" ? "Enquire About Registration" : "Learn More & Register"}</span>
+                        <span>{e.link === "/contact" ? "Enquire About Registration" : "View Details"}</span>
                         <ArrowRight size={14} />
                       </Link>
                     </div>

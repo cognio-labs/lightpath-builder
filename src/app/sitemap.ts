@@ -1,3 +1,4 @@
+import { EVENTS } from "@/data/content";
 import { MetadataRoute } from "next";
 import { getAllPostSummaries } from "@/lib/blog.server";
 
@@ -19,6 +20,7 @@ const P09_PATHS = [
   "/book-session",
   "/donation",
   "/events",
+  ...EVENTS.filter((e) => e.link === `/events/${e.slug}`).map((e) => e.link),
 ];
 
 // Priority 0.8 — Solutions and practices

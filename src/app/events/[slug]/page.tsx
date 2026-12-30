@@ -4,14 +4,27 @@ import { notFound } from "next/navigation";
 import { ArrowLeft, ArrowRight, Calendar, Clock, MapPin } from "lucide-react";
 import { getPublishedEvent } from "@/lib/events.server";
 import { eventStatus, formatEventDate, formatEventTime } from "@/lib/events";
+import { EventTemplate } from "@/components/events/EventTemplate";
+import { EVENTS } from "@/data/content";
 
-// Detail page for events added in /admin/events. Built-in events keep their own pages.
+// Built-in events (src/data/content.ts) use the shared template; any other slug
+// is looked up among the events added in /admin/events.
+const findBuiltIn = (slug: string) => EVENTS.find((e) => e.slug === slug && e.link === `/events/${slug}`);
 export const revalidate = 3600;
 
 type Props = { params: Promise<{ slug: string }> };
 
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const { slug } = await params;
+  const builtIn = findBuiltIn(slug);
+  if (builtIn) {
+    return {
+      title: `${builtIn.title} | Science Divine Foundation`,
+      description: builtIn.description,
+      alternates: { canonical: builtIn.link },
+      openGraph: { title: builtIn.title, description: builtIn.description, url: builtIn.link, images: [{ url: builtIn.image }] },
+    };
+  }
   const event = await getPublishedEvent(slug);
   if (!event) return { title: "Event not found | Science Divine Foundation" };
   const description = (event.subtitle || event.description).slice(0, 160);
@@ -25,6 +38,8 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
 
 export default async function EventPage({ params }: Props) {
   const { slug } = await params;
+  const builtIn = findBuiltIn(slug);
+  if (builtIn) return <EventTemplate event={builtIn} />;
   const event = await getPublishedEvent(slug);
   if (!event) notFound();
 

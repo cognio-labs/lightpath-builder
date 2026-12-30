@@ -690,15 +690,91 @@ export const COURSES = [
 
 export const EVENTS = [
   {
+    slug: "nav-varsh-mahotsav-2027",
+    startsAt: "2027-01-03T10:00:00+05:30",
+    endsAt: "2027-01-03T23:59:59+05:30",
+    title: "New Year Festival 2027 (नव वर्ष महोत्सव)",
+    description: "नव वर्ष का शुभारंभ करें गुरुदेव के दिव्य आशीर्वाद, सत्संग और आध्यात्मिक ऊर्जा के साथ। ध्यान एवं प्रवचन, व्यक्तिगत आशीर्वाद एवं भोजन प्रसाद।",
+    date: "3rd January 2027",
+    time: "10:00 AM",
+    location: "Siddha Sudarshan Sakshi Dham, 9 Avantika, Chiranjeev Vihar, Ghaziabad 201002",
+    status: "Available Now" as const,
+    image: "/images/events/nav-varsh-mahotsav-2027-card.jpg",
+    link: "/events/nav-varsh-mahotsav-2027",
+  },
+  {
+    slug: "vasant-mahotsav-2027",
+    startsAt: "2027-02-07T10:00:00+05:30",
+    endsAt: "2027-02-07T23:59:59+05:30",
+    title: "Vasant Mahotsav",
+    description: "Join Sakshi Shree for a session of meditation, satsang and divine blessings. Full program details will be shared soon.",
+    date: "7th February 2027",
+    time: "10:00 AM",
+    location: "Siddha Sudarshan Sakshi Dham, 9 Avantika, Chiranjeev Vihar, Ghaziabad 201002",
+    status: "Available Now" as const,
+    image: "/images/events/vasant-mahotsav-2027-v4.jpg",
+    link: "/events/vasant-mahotsav-2027",
+  },
+  {
+    slug: "hari-milan-samaroh-2027",
+    startsAt: "2027-03-07T10:00:00+05:30",
+    endsAt: "2027-03-07T23:59:59+05:30",
+    title: "Holi Milan Samaroh",
+    description: "Join Sakshi Shree for a session of meditation, satsang and divine blessings. Full program details will be shared soon.",
+    date: "7th March 2027",
+    time: "10:00 AM",
+    location: "Siddha Sudarshan Sakshi Dham, 9 Avantika, Chiranjeev Vihar, Ghaziabad 201002",
+    status: "Available Now" as const,
+    image: "/images/events/hari-milan-samaroh-2027-v6.jpg",
+    link: "/events/hari-milan-samaroh-2027",
+  },
+  {
+    slug: "rashtrayog-dhyan-karyakram-2027",
+    startsAt: "2027-04-04T10:00:00+05:30",
+    endsAt: "2027-04-04T23:59:59+05:30",
+    title: "Rashtrayog Evam Dhyan Ka Adbhut Karyakram",
+    description: "A spiritually enriching gathering of Yoga, meditation and divine wisdom with Sadguru Sakshi Shree, for a peaceful, positive and purposeful life.",
+    date: "4th April 2027",
+    time: "10:00 AM",
+    location: "Siddha Sudarshan Sakshi Dham, 9 Avantika, Chiranjeev Vihar, Ghaziabad 201002",
+    status: "Available Now" as const,
+    image: "/images/events/rashtrayog-dhyan-karyakram-2027-v4.jpg",
+    link: "/events/rashtrayog-dhyan-karyakram-2027",
+  },
+  {
+    slug: "sakshi-sadhana-retreat-april-2027",
+    startsAt: "2027-04-23T00:00:00+05:30",
+    endsAt: "2027-04-25T23:59:59+05:30",
+    title: "Sakshi Sadhana Retreat",
+    description: "Step away from the rush of daily life. Spend three peaceful days amid the hills of Mount Abu in meditation, satsang and the divine presence of Sadguru Sakshi Shree.",
+    date: "23rd - 25th April 2027",
+    time: "",
+    location: "Mount Abu",
+    status: "Available Now" as const,
+    image: "/images/events/sakshi-sadhana-retreat-april-2027-v3.jpg",
+    link: "/events/sakshi-sadhana-retreat-april-2027",
+  },
+  {
+    slug: "sakshi-sadhana-retreat-december-2026",
+    title: "Sakshi Sadhana Retreat",
+    description: "The three-day Sakshi Sadhana Retreat with Sadguru Sakshi Shree, held on 23, 24 and 25 December 2026.",
+    date: "23rd - 25th December 2026",
+    time: "",
+    location: "",
+    status: "Completed" as const,
+    image: "/images/events/sakshi-sadhana-retreat-december-2026-v3.jpg",
+    link: "/events/sakshi-sadhana-retreat-december-2026",
+  },
+  {
     slug: "shiksha-sewa-sankalp-mahotsav-2026",
     title: "Shiksha Sewa Sankalp Mahotsav",
     description: "Join the Science Divine Foundation gathering on 13 December 2026 for a powerful session of Meditation, Pravachan & Divine Blessings with Sadguru Sakshi Shree.",
     date: "13th December 2026",
     time: "9:30 AM",
     location: "Siddha Sudarshan Sakshi Dham, Ghaziabad",
-    status: "Available Now" as const,
+    status: "Completed" as const,
     image: "/images/events/shiksha-sewa-sankalp-mahotsav-2026.jpg",
-    link: "/shiksha-sewa-sankalp-mahotsav",
+    link: "/events/shiksha-sewa-sankalp-mahotsav-2026",
   },
   {
     slug: "birthday-event",
@@ -767,6 +843,11 @@ export const EVENTS = [
     link: "/sunday-event-3-may",
   },
 ];
+
+/** True once an event is over, so it leaves "Upcoming" on its own. */
+export function isEventOver(event: (typeof EVENTS)[number], now = Date.now()) {
+  return event.status === "Completed" || ("endsAt" in event && now > Date.parse(event.endsAt));
+}
 
 export const TESTIMONIALS = [
   {
