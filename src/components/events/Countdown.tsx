@@ -3,7 +3,7 @@
 import * as React from "react";
 import styles from "./events.module.css";
 
-export function Countdown({ target }: { target: string }) {
+export function Countdown({ target, label }: { target: string; label?: string }) {
   // null on the server and first paint, so the markup always matches on hydration.
   const [left, setLeft] = React.useState<number | null>(null);
 
@@ -25,11 +25,12 @@ export function Countdown({ target }: { target: string }) {
   ];
 
   return (
-    <div className={styles.countdown} role="timer" aria-label="Time left until the event">
-      {parts.map(([label, value]) => (
-        <div key={label}>
+    <div className={styles.countdown} role="timer" aria-label={label ? `${label} countdown` : "Time left until the event"}>
+      {label && <p className={styles.countdownLabel}>{label}</p>}
+      {parts.map(([unit, value]) => (
+        <div key={unit} className={styles.countdownCell}>
           <strong>{value === null ? "--" : String(value).padStart(2, "0")}</strong>
-          <span>{label}</span>
+          <span>{unit}</span>
         </div>
       ))}
     </div>

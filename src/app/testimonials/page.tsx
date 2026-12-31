@@ -27,7 +27,7 @@ export default function Page() {
         }
         subtitle="Real people. Real transformations. In their own words."
       />
-      <section className="py-12 bg-[#FAF7F2] border-b border-amber-200/60 overflow-hidden">
+      <section className="section-pad bg-[#FAF7F2] border-b border-amber-200/60 overflow-hidden">
         <h2 className="sr-only">Written testimonials</h2>
         <MarqueeTestimonials />
       </section>

@@ -162,7 +162,7 @@ export default function HomePage() {
             aria-hidden="true"
           />
 
-          <div className="mh-hero-grid relative mx-auto grid max-w-[1200px] grid-cols-1 items-end gap-4 px-4 pt-6 sm:px-6 sm:pt-8 lg:grid-cols-12 lg:items-center lg:gap-8 lg:py-10">
+          <div className="mh-hero-grid relative grid container-site grid-cols-1 items-end gap-4 pt-6 sm:pt-8 lg:grid-cols-12 lg:items-center lg:gap-8 lg:py-10">
             {/* Left Copy */}
             <div className="relative z-10 pb-2 lg:col-span-7 lg:self-center lg:max-w-[40rem] lg:py-6">
               <div className="flex flex-wrap items-center gap-2.5">
@@ -277,7 +277,7 @@ export default function HomePage() {
 
         {/* LIVE BHAJAN CLUBBING SPOTLIGHT (incorporates user's 2nd uploaded image) */}
         <section
-          className="relative overflow-hidden py-10 text-[#FDF8EF] sm:py-12"
+          className="relative overflow-hidden section-pad text-[#FDF8EF]"
           style={{
             backgroundColor: "#2B0A0C",
             backgroundImage: `radial-gradient(ellipse 40% 60% at 28% 50%, rgba(212,150,53,0.22), rgba(43,10,12,0) 70%), radial-gradient(ellipse 45% 55% at 78% 45%, rgba(122,27,31,0.55), rgba(43,10,12,0) 70%), ${NOTES_PATTERN}, linear-gradient(180deg, #2B0A0C 0%, #430A0D 50%, #2B0A0C 100%)`,
@@ -297,7 +297,7 @@ export default function HomePage() {
             style={{ clipPath: "polygon(46% 0, 54% 0, 100% 100%, 0 100%)" }}
             aria-hidden="true"
           />
-          <div className="relative mx-auto grid max-w-6xl grid-cols-1 items-center gap-7 px-4 sm:gap-10 sm:px-6 lg:grid-cols-12 lg:gap-12">
+          <div className="relative grid container-site grid-cols-1 items-center gap-7 sm:gap-10 lg:grid-cols-12 lg:gap-12">
             <div className="lg:col-span-6">
               {/* Wider than the poster's natural ratio at the same height as before:
                   a thin strip of the top/bottom is cropped instead of stretching. */}
@@ -376,7 +376,7 @@ export default function HomePage() {
 
         {/* A CELEBRATION FILLED WITH LOVE & JOY */}
         <section
-          className="mh-invite-section relative overflow-hidden py-10 sm:py-12"
+          className="mh-invite-section relative overflow-hidden section-pad"
           style={{
             backgroundColor: "#F8EEDC",
             backgroundImage: `radial-gradient(ellipse 60% 55% at 50% 50%, rgba(253,248,239,0.92), rgba(253,248,239,0) 75%), ${LOTUS_PATTERN}`,
@@ -390,7 +390,7 @@ export default function HomePage() {
           <div className="pointer-events-none absolute -bottom-48 -right-40 h-[30rem] w-[30rem] rounded-full border border-[#D49635]/25" aria-hidden="true" />
           <div className="pointer-events-none absolute -bottom-36 -right-28 h-[22rem] w-[22rem] rounded-full border border-dashed border-[#D49635]/30" aria-hidden="true" />
 
-          <div className="relative mx-auto grid max-w-6xl grid-cols-1 items-center gap-8 px-4 sm:px-6 lg:grid-cols-12 lg:gap-14">
+          <div className="relative grid container-site grid-cols-1 items-center gap-8 lg:grid-cols-12 lg:gap-14">
             {/* Left: heading + opening quote */}
             <div className="text-center lg:col-span-5 lg:text-left">
               <div className="mh-invite-img relative mx-auto h-[360px] w-full max-w-[360px] sm:h-[400px] sm:max-w-[400px] lg:mx-0 lg:h-[440px] lg:max-w-[420px]">
@@ -474,7 +474,7 @@ export default function HomePage() {
         {/* CELEBRATION SCHEDULE */}
         <section
           id="schedule"
-          className="relative scroll-mt-20 overflow-hidden py-10 sm:py-12 text-[#FDF8EF]"
+          className="relative scroll-mt-20 overflow-hidden section-pad text-[#FDF8EF]"
           style={{
             backgroundColor: "#2B0A0C",
             backgroundImage: `radial-gradient(ellipse 70% 60% at 50% 0%, rgba(122,27,31,0.9), rgba(43,10,12,0) 70%), radial-gradient(ellipse 50% 40% at 50% 100%, rgba(212,150,53,0.18), rgba(43,10,12,0) 70%), ${JAALI_PATTERN}`,
@@ -488,7 +488,7 @@ export default function HomePage() {
           <div className="pointer-events-none absolute -bottom-44 -left-40 h-[28rem] w-[28rem] rounded-full border border-[#F2C97D]/15" aria-hidden="true" />
           <div className="pointer-events-none absolute -bottom-32 -left-28 h-[21rem] w-[21rem] rounded-full border border-dashed border-[#F2C97D]/20" aria-hidden="true" />
 
-          <div className="relative mx-auto max-w-6xl px-4 sm:px-6">
+          <div className="relative container-site">
             <div className="mx-auto max-w-2xl text-center">
               <span className="inline-flex items-center gap-2 rounded-full border border-[#F2C97D]/40 bg-[#FDF8EF]/10 px-4 py-1.5 text-[11px] font-bold uppercase tracking-[0.2em] text-[#F2C97D]">
                 <Sparkles className="h-3.5 w-3.5" />
@@ -521,7 +521,7 @@ export default function HomePage() {
         {/* PREVIOUS EVENT GLIMPSES (GALLERY SECTION) */}
         <section
           id="glimpses"
-          className="relative scroll-mt-20 overflow-hidden py-10 sm:py-12"
+          className="relative scroll-mt-20 overflow-hidden section-pad"
           style={{
             backgroundColor: "#FBF3E4",
             backgroundImage: `radial-gradient(ellipse 65% 50% at 50% 38%, rgba(255,252,246,0.95), rgba(255,252,246,0) 72%), linear-gradient(180deg, rgba(246,231,204,0.0) 0%, rgba(242,201,125,0.22) 100%), ${RANGOLI_PATTERN}`,
@@ -534,7 +534,7 @@ export default function HomePage() {
           <div className="pointer-events-none absolute -left-24 top-1/3 h-80 w-80 rounded-full bg-[#F2C97D]/30 blur-3xl" aria-hidden="true" />
           <div className="pointer-events-none absolute -right-24 bottom-10 h-80 w-80 rounded-full bg-[#7A1B1F]/10 blur-3xl" aria-hidden="true" />
 
-          <div className="relative mx-auto max-w-6xl px-4 sm:px-6">
+          <div className="relative container-site">
             <div className="mx-auto max-w-2xl text-center">
               <span className="inline-flex items-center gap-2 rounded-full border border-[#D49635]/40 bg-[#FFFCF6]/80 px-4 py-1.5 text-[11px] font-bold uppercase tracking-[0.2em] text-[#9A6213]">
                 <Sparkles className="h-3.5 w-3.5" />
@@ -560,11 +560,11 @@ export default function HomePage() {
         {/* ABOUT SADGURU SAKSHI SHREE & SCIENCE DIVINE FOUNDATION */}
         <section
           id="about"
-          className="relative scroll-mt-20 bg-[#F6ECDA]/45 py-10 sm:py-12"
+          className="relative scroll-mt-20 bg-[#F6ECDA]/45 section-pad"
           style={{ backgroundImage: MANDALA_PATTERN, backgroundSize: "80px 80px" }}
         >
           <Toran scallop="#EBD3A6" />
-          <div className="mx-auto max-w-6xl px-4 sm:px-6">
+          <div className=" container-site">
             <div className="grid grid-cols-1 items-center gap-10 lg:grid-cols-12">
               <div className="lg:col-span-6">
                 <span className="inline-block rounded-full bg-[#5E1216] px-3.5 py-1 text-[11px] font-bold uppercase tracking-[0.16em] text-[#F2C97D]">
@@ -635,11 +635,11 @@ export default function HomePage() {
         {/* CELEBRATE WITH FAMILY + EVENT DETAILS */}
         <section
           id="venue"
-          className="relative scroll-mt-20 py-10 sm:py-12"
+          className="relative scroll-mt-20 section-pad"
           style={{ backgroundImage: DOT_PATTERN, backgroundSize: "22px 22px" }}
         >
           <Toran scallop="#EBD3A6" />
-          <div className="mx-auto grid max-w-6xl grid-cols-1 gap-8 px-4 sm:px-6 lg:grid-cols-12">
+          <div className=" grid container-site grid-cols-1 gap-8 lg:grid-cols-12">
             <div className="flex flex-col justify-center rounded-3xl border border-[#E8D8BC] bg-[#FFFCF6] p-6 shadow-xs sm:p-10 lg:col-span-6">
               <span className="text-xs font-bold uppercase tracking-[0.18em] text-[#9A6213]">
                 Family Invitation
@@ -740,7 +740,7 @@ export default function HomePage() {
         </section>
 
         {/* MID-PAGE INVITATION BANNER */}
-        <section className="mx-auto max-w-6xl px-4 pb-8 sm:px-6">
+        <section className=" container-site pb-8">
           <div className="relative overflow-hidden rounded-[2rem] border border-[#D49635]/60 bg-gradient-to-r from-[#F6ECDA] via-[#FDF8EF] to-[#F6ECDA] px-5 py-10 text-center shadow-sm sm:px-12 sm:py-12">
             <SacredDivider label="One Day • One Celebration" />
             <h2 className="font-mahotsav-display text-3xl font-bold text-[#5E1216] sm:text-5xl">
@@ -769,7 +769,7 @@ export default function HomePage() {
         {/* FAQ SECTION */}
         <section
           id="faq"
-          className="relative scroll-mt-20 overflow-hidden py-10 sm:py-12"
+          className="relative scroll-mt-20 overflow-hidden section-pad"
           style={{
             backgroundColor: "#FBF3E4",
             backgroundImage:

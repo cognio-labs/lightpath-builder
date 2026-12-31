@@ -75,7 +75,6 @@ export function LotusEmblem({ className = "h-8 w-8" }: { className?: string }) {
 export function SacredDivider({ label }: { label?: string }) {
   return (
     <div className="flex items-center justify-center gap-4 my-4" aria-hidden="true">
-      <span className="h-[1px] w-16 sm:w-28 bg-gradient-to-r from-transparent to-[#D49635]" />
       <span className="flex items-center gap-2 text-[#9A6213]">
         <svg viewBox="0 0 24 24" className="h-4 w-4 fill-current">
           <path d="M12 2L14.5 9.5L22 12L14.5 14.5L12 22L9.5 14.5L2 12L9.5 9.5L12 2Z" />
@@ -86,7 +85,6 @@ export function SacredDivider({ label }: { label?: string }) {
           </span>
         ) : null}
       </span>
-      <span className="h-[1px] w-16 sm:w-28 bg-gradient-to-l from-transparent to-[#D49635]" />
     </div>
   );
 }

@@ -180,7 +180,7 @@ export default function Page() {
     <>
       {/* Hero */}
       <section
-        className="relative overflow-hidden py-10 sm:py-12"
+        className="relative overflow-hidden section-pad"
         style={{ background: "linear-gradient(135deg, #FFFBF0 0%, #FFF8E7 60%, #FFFFFF 100%)" }}
       >
         {/* Decorative gold orbs */}
@@ -343,17 +343,6 @@ export default function Page() {
                       el.style.borderColor = "#E5E7EB";
                     }}
                   >
-                    <div
-                      style={{
-                        position: "absolute",
-                        top: 0,
-                        left: 0,
-                        right: 0,
-                        height: "3px",
-                        background: "linear-gradient(90deg, #4B101B, #D4AF37)",
-                        zIndex: 2,
-                      }}
-                    />
                     {a.image && (
                       <div className="relative aspect-[16/10] overflow-hidden bg-amber-50/40">
                         <img

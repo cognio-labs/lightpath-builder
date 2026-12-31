@@ -16,7 +16,7 @@ const ICONS: Record<ClarityIconName, typeof Signpost> = {
 
 export default function ClaritySigns() {
   return (
-    <section id="clarity" className="relative isolate overflow-hidden bg-cream-200 py-10 sm:py-12">
+    <section id="clarity" className="relative isolate overflow-hidden bg-cream-200 section-pad">
       <div
         aria-hidden
         className="pointer-events-none absolute inset-0"

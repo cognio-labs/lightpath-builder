@@ -68,16 +68,14 @@ export const metadata: Metadata = {
     "Awaken your true potential with Science Divine Movement. Sound Body, Sound Mind, Self-Realization through meditation and spiritual guidance by Sakshi Shree.",
   authors: [{ name: "Science Divine Foundation" }],
   alternates: {
-    // Self-referencing canonical for the root layout (child pages override this)
-    canonical: "/",
+    // "./" resolves to each page's own path; a fixed "/" made every page without
+    // its own canonical point at the homepage.
+    canonical: "./",
   },
   openGraph: {
     type: "website",
     siteName: "Science Divine Foundation",
-    url: "/",
-    title: "Science Divine Foundation | Sound Body, Sound Mind, Self Realization",
-    description:
-      "Awaken your true potential with Science Divine Movement. Meditation and spiritual guidance by enlightened master Sakshi Shree.",
+    url: "./",
     images: [
       {
         url: "/images/science-divine-og.png",

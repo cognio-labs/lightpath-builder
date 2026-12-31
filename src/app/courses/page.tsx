@@ -15,7 +15,7 @@ export default function Page() {
   return (
     <div className="bg-[#FFFDF9] text-[#521623] min-h-screen">
       {/* ── Hero Section ── */}
-      <section className="relative overflow-hidden py-10 sm:py-12 px-4 sm:px-6 bg-gradient-to-b from-[#FFFDF9] via-[#FAF6EE] to-[#FFFDF9] border-b border-[#E8C969]/40">
+      <section className="relative overflow-hidden section-pad px-4 sm:px-6 bg-gradient-to-b from-[#FFFDF9] via-[#FAF6EE] to-[#FFFDF9] border-b border-[#E8C969]/40">
         {/* Soft Ambient Radial Glow */}
         <div
           className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[800px] h-[400px] pointer-events-none rounded-full blur-[130px] opacity-35"
@@ -49,8 +49,8 @@ export default function Page() {
       </section>
 
       {/* ── Courses Cards Grid Section ── */}
-      <section className="py-10 sm:py-12 px-4 sm:px-6 bg-[#FAF8F5]">
-        <div className="max-w-[1200px] mx-auto">
+      <section className="section-pad bg-[#FAF8F5]">
+        <div className="container-site">
           {/* Section Subtitle */}
           <div className="flex flex-col sm:flex-row sm:items-end justify-between gap-4 mb-10 pb-4 border-b border-[#E8C969]/30">
             <div>
@@ -72,8 +72,8 @@ export default function Page() {
       </section>
 
       {/* ── Testimonials Section ── */}
-      <section className="py-10 sm:py-12 px-4 sm:px-6 bg-[#FFFDF9] border-t border-[#E8C969]/30">
-        <div className="max-w-[1200px] mx-auto">
+      <section className="section-pad bg-[#FFFDF9] border-t border-[#E8C969]/30">
+        <div className="container-site">
           <div className="text-center max-w-2xl mx-auto mb-12 space-y-2">
             <span className="text-xs font-bold uppercase tracking-[0.2em] text-[#B8860B] block">
               Graduates Speak

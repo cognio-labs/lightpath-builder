@@ -169,8 +169,8 @@ export function Registration() {
   ];
 
   return (
-    <section id="details" className="py-20 sm:py-28 bg-[#F2EDE3] border-y border-[#E2D7C5] scroll-mt-20">
-      <div className="max-w-[1200px] mx-auto px-5 sm:px-8">
+    <section id="details" className="section-pad bg-[#F2EDE3] border-y border-[#E2D7C5] scroll-mt-20">
+      <div className="container-site">
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-14 items-start">
           <div className="lg:col-span-5">
             <p className="text-sm font-medium text-[#8F4F08] mb-3">Event Details</p>

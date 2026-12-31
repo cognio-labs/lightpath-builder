@@ -134,7 +134,7 @@
   grid-template-columns: repeat(4, 1fr);
   background: #fff9ee;
   border-bottom: 1px solid #eadcc6;
-  padding: 28px max(24px, calc((100% - 1320px) / 2));
+  padding: var(--section-space) max 24px, calc((100% - 1320px) / 2);
 }
 .pillar {
   display: flex;
@@ -167,7 +167,7 @@
   display: grid;
   grid-template-columns: minmax(0, 1.35fr) minmax(0, 1fr);
   gap: clamp(16px, 2.2vw, 26px);
-  padding: 36px max(20px, calc((100% - 1340px) / 2));
+  padding: var(--section-space) max 20px, calc((100% - 1340px) / 2);
   background: radial-gradient(circle at 7% 20%, #f7e4c977, transparent 24%), #fffaf1;
   align-items: stretch;
 }
@@ -418,7 +418,7 @@
 }
 
 .supportSection, .stories, .help {
-  padding: 36px max(24px, calc((100% - 1320px) / 2));
+  padding: var(--section-space) max 24px, calc((100% - 1320px) / 2);
   background: #fffaf1;
   border-top: 1px solid #edddc5;
 }
@@ -494,7 +494,7 @@
 }
 
 .impact {
-  padding: 44px max(24px, calc((100% - 1200px) / 2));
+  padding: var(--section-space) max 24px, calc((100% - 1200px) / 2);
   color: #fff;
   background: linear-gradient(135deg, #2b080a 0%, #440e14 50%, #1e0508 100%);
 }
@@ -547,7 +547,7 @@
   font-size: 12.5px;
 }
 .stories {
-  padding-bottom: 30px;
+  padding-bottom: var(--section-space);
 }
 .storyGrid {
   display: grid;
@@ -591,7 +591,7 @@
 }
 
 .help {
-  padding-top: 24px;
+  padding-top: var(--section-space);
 }
 .helpGrid {
   display: grid;
@@ -794,7 +794,7 @@
   .intro {
     grid-template-columns: 1fr;
     gap: 20px;
-    padding: 28px 16px;
+    padding: var(--section-space) 16px var(--section-space) 16px;
   }
   .introText, .introPhoto, .contribution {
     grid-column: 1;

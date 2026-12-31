@@ -123,7 +123,7 @@ export default function SolutionPageTemplate({ solution }: { solution: SolutionD
           style={{ background: "radial-gradient(circle, #521623, transparent 70%)" }}
         />
 
-        <div className="max-w-[1200px] w-full mx-auto relative z-10">
+        <div className="container-site relative z-10">
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
             <div className="lg:col-span-7 space-y-5 sm:space-y-6">
               {/* Breadcrumb */}
@@ -229,7 +229,7 @@ export default function SolutionPageTemplate({ solution }: { solution: SolutionD
           2. NAVIGATION TABS BAR (Articles, Quotes, Videos)
       ────────────────────────────────────────────────────────── */}
       <section id="explore" className="w-full bg-white border-b border-[#E5E7EB]">
-        <div className="max-w-[1200px] mx-auto px-4 sm:px-6">
+        <div className="container-site">
           <div style={{ display: "flex", gap: "4px", overflowX: "auto", paddingTop: "8px" }} className="scrollbar-none">
             {TABS.map((t) => (
               <button
@@ -261,8 +261,8 @@ export default function SolutionPageTemplate({ solution }: { solution: SolutionD
       {/* ──────────────────────────────────────────────────────────
           3. TAB CONTENT (Articles / Quotes / Videos)
       ────────────────────────────────────────────────────────── */}
-      <section className="w-full bg-white py-10 sm:py-12">
-        <div className="max-w-[1200px] mx-auto px-4 sm:px-6">
+      <section className="w-full bg-white section-pad">
+        <div className="container-site">
         {contentTab === "articles" && (
           <div className="space-y-10 animate-fade-in">
             <SectionHeading
@@ -284,7 +284,6 @@ export default function SolutionPageTemplate({ solution }: { solution: SolutionD
                     key={i}
                     className="rounded-2xl bg-white border border-[#E5E7EB] hover:border-[#D4AF37] hover:shadow-xl hover:-translate-y-1.5 transition-all duration-300 overflow-hidden flex flex-col group relative"
                   >
-                    <div className="h-1 bg-gradient-to-r from-[#521623] via-[#D4AF37] to-[#521623]" />
                     <div className="relative aspect-[16/10] overflow-hidden bg-amber-50/40">
                       {a.href ? (
                         <a
@@ -477,8 +476,8 @@ export default function SolutionPageTemplate({ solution }: { solution: SolutionD
       {/* â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•
           2. KEY BENEFITS SECTION
       â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â• */}
-      <section className="w-full bg-white section-pad px-4 sm:px-6">
-        <div className="max-w-[1200px] mx-auto">
+      <section className="w-full bg-white section-pad">
+        <div className="container-site">
         <div className="text-center max-w-2xl mx-auto mb-8 md:mb-12 space-y-3">
           <span className="text-xs uppercase font-bold tracking-[0.25em] text-[#C79A2E]">
             TRANSFORMATIVE BENEFITS
@@ -535,8 +534,8 @@ export default function SolutionPageTemplate({ solution }: { solution: SolutionD
       </section>
 
       {/* 3. SYMPTOMS & COMMON CHALLENGES */}
-      <section className="w-full section-pad px-4 sm:px-6 bg-white border-y border-[#E5E7EB]">
-        <div className="max-w-[1200px] mx-auto">
+      <section className="w-full section-pad bg-white border-y border-[#E5E7EB]">
+        <div className="container-site">
           <div className="grid lg:grid-cols-12 gap-10 items-center">
             <div className="lg:col-span-5 space-y-4">
               <span className="text-xs uppercase font-bold tracking-[0.25em] text-[#C79A2E]">
@@ -575,7 +574,7 @@ export default function SolutionPageTemplate({ solution }: { solution: SolutionD
       {/* ———————————————————————————————————
           5. EXPERT MASTER WISDOM & QUOTE
       , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , ,  */}
-      <section className="py-10 sm:py-12 px-6 bg-gradient-to-r from-[#521623] via-[#3D0E18] to-[#521623] text-white relative overflow-hidden">
+      <section className="section-pad px-6 bg-gradient-to-r from-[#521623] via-[#3D0E18] to-[#521623] text-white relative overflow-hidden">
         <div
           className="absolute inset-0 opacity-15 pointer-events-none bg-cover bg-center"
           style={{ backgroundImage: "url('/images/about-section-bg.webp')" }}
@@ -599,7 +598,7 @@ export default function SolutionPageTemplate({ solution }: { solution: SolutionD
       {/* ———————————————————————————————————
           6. FAQ SECTION & HEALTH DISCLAIMER
       , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , ,  */}
-      <section className="w-full bg-white py-10 sm:py-12 px-6">
+      <section className="w-full bg-white section-pad px-6">
         <div className="max-w-[1000px] mx-auto">
         <div className="text-center max-w-2xl mx-auto mb-8 md:mb-12 space-y-3">
           <span className="text-xs uppercase font-bold tracking-[0.25em] text-[#C79A2E]">
@@ -651,7 +650,7 @@ export default function SolutionPageTemplate({ solution }: { solution: SolutionD
       {/* ———————————————————————————————————
           7. STRONG CALL TO ACTION BANNER
       , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , ,  */}
-      <section className="py-10 sm:py-12 px-6 bg-gradient-to-r from-[#521623] via-[#3D0E18] to-[#521623] text-white text-center">
+      <section className="section-pad px-6 bg-gradient-to-r from-[#521623] via-[#3D0E18] to-[#521623] text-white text-center">
         <div className="max-w-4xl mx-auto space-y-6">
           <h2 className="font-serif text-3xl md:text-5xl font-bold tracking-tight text-white">
             Begin Your Transformation Today

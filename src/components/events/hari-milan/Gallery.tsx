@@ -31,8 +31,8 @@ export function Gallery() {
   const arrow = "inline-flex items-center justify-center w-11 h-11 rounded-md border border-white/25 text-[#FAF8F4] hover:bg-white/15 transition-colors cursor-pointer";
 
   return (
-    <section id="gallery" className="py-20 sm:py-28 bg-[#FAF8F4] scroll-mt-20">
-      <div className="max-w-[1200px] mx-auto px-5 sm:px-8">
+    <section id="gallery" className="section-pad bg-[#FAF8F4] scroll-mt-20">
+      <div className="container-site">
         <div className="flex flex-col sm:flex-row sm:items-end justify-between gap-6 mb-12">
           <div>
             <p className="text-sm font-medium text-[#8F4F08] mb-3">From our past gatherings</p>

@@ -1,10 +1,12 @@
 import { MapPin, Navigation, Phone } from "lucide-react";
 import styles from "./events.module.css";
 
-export const PHONES = ["98118 47375", "93508 13125", "98911 78105", "96432 86759"];
+export const PHONES = ["98118 47375", "93508 13125"];
 export const VENUE = "9, Avantika, Chiranjiv Vihar, Ghaziabad, Uttar Pradesh 201002";
 const PLACE = encodeURIComponent(`Siddha Sudarshan Sakshi Dham, ${VENUE}`);
 export const MAPS_URL = `https://www.google.com/maps/search/?api=1&query=${PLACE}`;
+
+export const MAP_EMBED_URL = `https://www.google.com/maps?q=${PLACE}&output=embed`;
 
 /** showVenue is false for events held elsewhere, so the Dham map isn't shown as their venue. */
 export function ContactLocation({ showVenue = true }: { showVenue?: boolean }) {
@@ -27,7 +29,7 @@ export function ContactLocation({ showVenue = true }: { showVenue?: boolean }) {
         )}
       </div>
       {showVenue && (
-        <iframe className={styles.map} src={`https://www.google.com/maps?q=${PLACE}&output=embed`} title="Map to Siddha Sudarshan Sakshi Dham" loading="lazy" />
+        <iframe className={styles.map} src={MAP_EMBED_URL} title="Map to Siddha Sudarshan Sakshi Dham" loading="lazy" />
       )}
     </section>
   );

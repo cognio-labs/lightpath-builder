@@ -499,6 +499,14 @@ html.dark footer {
 }
 
 /* ── Layout utilities ───────────────────────────── */
+:root {
+  --page-width: min(100% - 2rem, 75rem);
+  --section-space: 2rem;
+}
+@media (min-width: 768px) {
+  :root { --section-space: 3rem; }
+}
+
 @utility container-page {
   max-width: 75rem;
   margin-inline: auto;
@@ -524,13 +532,7 @@ html.dark footer {
 }
 
 @utility section-pad {
-  padding-block: 2rem;
-  @media (min-width: 768px) {
-    padding-block: 2.5rem;
-  }
-  @media (min-width: 1280px) {
-    padding-block: 3rem;
-  }
+  padding-block: var(--section-space);
 }
 
 /* ── Gold border card ───────────────────────────── */
@@ -969,7 +971,7 @@ main [style*="color:#081A36"] {
 /* Consistent 2026 layout widths and section rhythm across every route. */
 .container-page,
 .container-site {
-  width: min(100% - 2rem, 75rem);
+  width: var(--page-width);
   max-width: 75rem;
   padding-inline: 0;
 }
@@ -1021,7 +1023,7 @@ main :is(.rounded-2xl, .rounded-3xl) {
 @media (max-width: 1023px) {
   .container-page,
   .container-site {
-    width: min(100% - 2rem, 75rem);
+    width: var(--page-width);
   }
 
   main section {
@@ -1030,9 +1032,6 @@ main :is(.rounded-2xl, .rounded-3xl) {
 }
 
 @media (max-width: 767px) {
-  .section-pad {
-    padding-block: 1.75rem;
-  }
 
   main h1 {
     font-size: clamp(2rem, 10vw, 3rem);

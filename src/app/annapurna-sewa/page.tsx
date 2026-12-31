@@ -180,7 +180,7 @@ export default function AnnapurnaSewaPage() {
       </div>
 
       {/* Content Layer */}
-      <div className="relative z-10 w-full max-w-[1440px] mx-auto px-5 sm:px-6 lg:px-8 py-10 sm:py-12 lg:py-16">
+      <div className="relative z-10 container-site py-10 sm:py-12 lg:py-16">
         <div className="w-full md:w-[44%] lg:w-[42%] flex flex-col items-start text-left space-y-3.5">
           <h1 className="font-serif text-3xl sm:text-4xl lg:text-[48px] font-extrabold leading-[1.08] tracking-wide text-white uppercase">
             ANNAPURNA <span className="text-[#F5C75A]">SEWA</span>
@@ -276,8 +276,8 @@ export default function AnnapurnaSewaPage() {
     {/* ══════════════════════════════════════════════════════
         GLIMPSES OF ANNAPURNA SEWA, Clickable Photo Gallery
     ══════════════════════════════════════════════════════ */}
-    <section className="py-10 sm:py-14 px-4 sm:px-6 lg:px-8 bg-[#FFFDF8] border-y border-[#EBDCC5]" id="seva-gallery">
-      <div className="max-w-[1200px] mx-auto">
+    <section className="section-pad bg-[#FFFDF8] border-y border-[#EBDCC5]" id="seva-gallery">
+      <div className="container-site">
         <div className="text-center max-w-3xl mx-auto mb-8 sm:mb-10 space-y-2">
           <p className="text-xs font-bold tracking-[0.22em] text-[#B07640] uppercase">
             MOMENTS OF COMPASSION
@@ -390,8 +390,8 @@ export default function AnnapurnaSewaPage() {
     {/* ══════════════════════════════════════════════════════
         WHAT YOUR SUPPORT PROVIDES, Exact 1:1 Replicate of User's Image 2
     ══════════════════════════════════════════════════════ */}
-    <section className="py-10 sm:py-12 px-4 sm:px-6 lg:px-8 bg-[#FFF9EE]" id="what-we-provide">
-      <div className="max-w-[1200px] mx-auto">
+    <section className="section-pad bg-[#FFF9EE]" id="what-we-provide">
+      <div className="container-site">
         <div className="text-center max-w-3xl mx-auto mb-10 sm:mb-12 space-y-2">
           <h2 className="font-serif text-2xl sm:text-3xl md:text-4xl font-extrabold text-[#741E23] tracking-wide uppercase">
             WHAT YOUR SUPPORT PROVIDES

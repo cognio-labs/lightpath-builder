@@ -244,8 +244,6 @@ export function EventTemplate({ event }: { event: (typeof EVENTS)[number] }) {
           {!over && page.closing?.paragraphs.map((p) => <p key={p}>{p}</p>)}
           <p className={styles.signature}>With the Divine Blessings of<br /><b>Sadguru Sakshi Shree</b></p>
           {!over && <a href="#register" className={styles.primary}>Register Now</a>}
-          <p>Science Divine Foundation<br /><em>A Flagship Initiative of Science Divine Foundation</em></p>
-          <p className={styles.motto}>Jagen Aur Jagayen!</p>
         </div>
       </section>
     </div>

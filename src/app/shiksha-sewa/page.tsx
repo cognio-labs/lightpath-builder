@@ -296,8 +296,8 @@ export default function ShikshaSewaPage() {
       {/* ══════════════════════════════════════════════════════
           3. OUR VISION SECTION
       ══════════════════════════════════════════════════════ */}
-      <section id="vision" className="py-10 sm:py-12 bg-[#FFFDF9] relative">
-        <div className="max-w-[1200px] mx-auto px-4 sm:px-6 lg:px-8">
+      <section id="vision" className="section-pad bg-[#FFFDF9] relative">
+        <div className="container-site">
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 sm:gap-12 lg:gap-16 items-center">
             {/* Left Text */}
             <div className="lg:col-span-6 space-y-4 sm:space-y-6">
@@ -349,16 +349,14 @@ export default function ShikshaSewaPage() {
       {/* ══════════════════════════════════════════════════════
           4. OUR APPROACH SECTION
       ══════════════════════════════════════════════════════ */}
-      <section id="approach" className="py-10 sm:py-12 bg-[#FAF6F0] relative">
-        <div className="max-w-[1200px] mx-auto px-4 sm:px-6 lg:px-8">
+      <section id="approach" className="section-pad bg-[#FAF6F0] relative">
+        <div className="container-site">
           {/* Section Header */}
           <div className="text-center max-w-3xl mx-auto mb-10 sm:mb-16 space-y-2.5 sm:space-y-3">
             <div className="inline-flex items-center justify-center gap-3">
-              <span className="w-8 sm:w-10 h-[1.5px] bg-[#B07640]" />
               <span className="text-xs sm:text-sm font-bold tracking-[0.22em] text-[#B07640] uppercase">
                 OUR APPROACH
               </span>
-              <span className="w-8 sm:w-10 h-[1.5px] bg-[#B07640]" />
             </div>
             <h2 className="font-serif text-2xl sm:text-4xl lg:text-[42px] font-bold text-[#4A0E17] tracking-tight">
               Holistic Development for a Brighter Future
@@ -385,7 +383,6 @@ export default function ShikshaSewaPage() {
                 <h3 className="font-serif text-2xl font-bold tracking-wider text-[#F7DFB0] uppercase">
                   EDUCATION
                 </h3>
-                <div className="w-16 h-[1.5px] bg-[#E8B86D]/60 my-3" />
                 <p className="text-sm text-white/90 leading-relaxed font-normal">
                   Providing access to quality schools, transportation and learning materials for life, especially to those children who live in Jhuggi Jhopadi&apos;s and never see the inside of a classroom.
                 </p>
@@ -409,7 +406,6 @@ export default function ShikshaSewaPage() {
                 <h3 className="font-serif text-2xl font-bold tracking-wider text-[#4A0E17] uppercase">
                   VOCATION
                 </h3>
-                <div className="w-16 h-[1.5px] bg-[#B07640]/50 my-3" />
                 <p className="text-sm text-[#4B3222] leading-relaxed font-normal">
                   Age-appropriate skills development preparing children for self-reliance and dignified livelihoods.
                 </p>
@@ -433,7 +429,6 @@ export default function ShikshaSewaPage() {
                 <h3 className="font-serif text-2xl font-bold tracking-wider text-[#F7DFB0] uppercase">
                   MEDITATION
                 </h3>
-                <div className="w-16 h-[1.5px] bg-[#E8B86D]/60 my-3" />
                 <p className="text-sm text-white/90 leading-relaxed font-normal">
                   Mind power techniques that develop focus, emotional resilience, and inner strength.
                 </p>
@@ -460,8 +455,8 @@ export default function ShikshaSewaPage() {
       {/* ══════════════════════════════════════════════════════
           5. THE CHALLENGE SECTION
       ══════════════════════════════════════════════════════ */}
-      <section className="py-10 sm:py-12 bg-[#FFFDF9] relative">
-        <div className="max-w-[1200px] mx-auto px-4 sm:px-6 lg:px-8">
+      <section className="section-pad bg-[#FFFDF9] relative">
+        <div className="container-site">
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 sm:gap-10 items-center">
             {/* Column 1: The Challenge List (Left) */}
             <div className="lg:col-span-4 space-y-5 sm:space-y-6">
@@ -525,16 +520,14 @@ export default function ShikshaSewaPage() {
       {/* ══════════════════════════════════════════════════════
           6. OUR ACHIEVEMENTS SECTION
       ══════════════════════════════════════════════════════ */}
-      <section id="achievements" className="py-10 sm:py-12 bg-[#FAF6F0] relative">
-        <div className="max-w-[1200px] mx-auto px-4 sm:px-6 lg:px-8">
+      <section id="achievements" className="section-pad bg-[#FAF6F0] relative">
+        <div className="container-site">
           {/* Section Header */}
           <div className="text-center mb-8 sm:mb-14">
             <div className="inline-flex items-center justify-center gap-3">
-              <span className="w-8 sm:w-10 h-[1.5px] bg-[#B07640]" />
               <span className="text-xs sm:text-sm font-bold tracking-[0.22em] text-[#B07640] uppercase">
                 OUR ACHIEVEMENTS
               </span>
-              <span className="w-8 sm:w-10 h-[1.5px] bg-[#B07640]" />
             </div>
           </div>
 
@@ -566,8 +559,8 @@ export default function ShikshaSewaPage() {
       {/* ══════════════════════════════════════════════════════
           7. JOIN OUR MOVEMENT / DONATION SECTION
       ══════════════════════════════════════════════════════ */}
-      <section id="donate" className="py-6 sm:py-8 bg-[#FAF6F0] relative">
-        <div className="max-w-[1200px] mx-auto px-3 sm:px-6 lg:px-8">
+      <section id="donate" className="section-pad bg-[#FAF6F0] relative">
+        <div className="container-site">
           {/* Main Deep Maroon Banner Card */}
           <div className="rounded-[28px] bg-[#4E0E18] text-white shadow-2xl relative overflow-hidden border border-amber-900/30 p-3.5 sm:p-5">
             {/* Background Glow */}
@@ -597,21 +590,6 @@ export default function ShikshaSewaPage() {
                       </span>
                     </h2>
 
-                    {/* Decorative Maroon Brush Stroke */}
-                    <svg
-                      viewBox="0 0 220 14"
-                      fill="none"
-                      xmlns="http://www.w3.org/2000/svg"
-                      className="w-36 sm:w-44 h-2.5 mx-auto sm:mx-0 text-[#7B1120]"
-                      aria-hidden="true"
-                    >
-                      <path
-                        d="M3 10C58 2 145 2 217 8"
-                        stroke="currentColor"
-                        strokeWidth="3.5"
-                        strokeLinecap="round"
-                      />
-                    </svg>
 
                     <p className="text-xs sm:text-sm text-[#3D2520] font-medium leading-relaxed max-w-sm mx-auto sm:mx-0">
                       Let&apos;s empower children with education, skills and hope.
@@ -693,9 +671,9 @@ export default function ShikshaSewaPage() {
       <section
         id="shiksha-gallery"
         aria-labelledby="shiksha-gallery-title"
-        className="relative bg-gradient-to-b from-[#FFFDF8] via-[#FFF7E8] to-[#FFFDF8] py-12 sm:py-16"
+        className="relative bg-gradient-to-b from-[#FFFDF8] via-[#FFF7E8] to-[#FFFDF8] section-pad"
       >
-        <div className="max-w-[1200px] mx-auto px-4 sm:px-6 lg:px-8">
+        <div className="container-site">
           <div className="text-center max-w-2xl mx-auto mb-8 sm:mb-10">
             <p className="text-[11px] sm:text-xs font-bold tracking-[0.25em] text-[#A76C12] uppercase">
               Moments That Matter

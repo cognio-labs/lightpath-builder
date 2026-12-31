@@ -18,8 +18,11 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const { slug } = await params;
   const builtIn = findBuiltIn(slug);
   if (builtIn) {
+    // Repeat editions share a name, so the month and year in the slug keep titles unique.
+    const [, month, year] = builtIn.slug.match(/-([a-z]+)-(\d{4})$/) ?? [];
+    const edition = month && !builtIn.title.includes(year) ? ` ${month[0].toUpperCase()}${month.slice(1)} ${year}` : "";
     return {
-      title: `${builtIn.title} | Science Divine Foundation`,
+      title: `${builtIn.title}${edition} | Science Divine Foundation`,
       description: builtIn.description,
       alternates: { canonical: builtIn.link },
       openGraph: { title: builtIn.title, description: builtIn.description, url: builtIn.link, images: [{ url: builtIn.image }] },
@@ -49,7 +52,7 @@ export default async function EventPage({ params }: Props) {
 
   return (
     <div className="bg-gradient-to-b from-[#FFFDF9] to-white">
-      <section className="container-page py-10 sm:py-12">
+      <section className="container-page section-pad">
         <Link href="/events" className="mb-6 inline-flex items-center gap-1.5 text-sm font-semibold text-[#8B6914] hover:text-[#521623]">
           <ArrowLeft size={15} /> All events
         </Link>
@@ -115,7 +118,7 @@ export default async function EventPage({ params }: Props) {
       </section>
 
       {event.description && (
-        <section className="container-page pb-12">
+        <section className="container-page pb-8 md:pb-12">
           <div className="max-w-3xl">
             <h2 className="mb-4 font-serif text-2xl font-bold text-[#521623]">About this event</h2>
             <div className="space-y-4 text-[15px] leading-relaxed text-gray-700">
@@ -128,7 +131,7 @@ export default async function EventPage({ params }: Props) {
       )}
 
       {event.gallery.length > 0 && (
-        <section className="container-page pb-10 sm:pb-12">
+        <section className="container-page pb-8 md:pb-12">
           <h2 className="mb-5 font-serif text-2xl font-bold text-[#521623]">{upcoming ? "Glimpses" : "Event Recap"}</h2>
           <div className="grid grid-cols-2 gap-3 sm:grid-cols-3 lg:grid-cols-4">
             {event.gallery.map((url) => (

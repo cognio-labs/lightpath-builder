@@ -8,6 +8,7 @@ export const metadata: Metadata = {
     title: "Book a Personal Session | Science Divine Foundation",
     description: "Learn about personal sessions with Sakshi Shree and how to book.",
     url: "/personal-session",
+    images: ["/images/science-divine-og.png"],
   },
 };
 

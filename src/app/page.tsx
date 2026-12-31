@@ -498,7 +498,7 @@ export default async function Page() {
       {/* ════════════════════════════════════
           SOUND BODY, SOUND MIND, SELF REALIZATION
       ════════════════════════════════════ */}
-      <section className="relative z-20 py-6 sm:py-8 md:py-10 lg:py-12 bg-[#FFFDF9] w-full">
+      <section className="relative z-20 section-pad bg-[#FFFDF9] w-full">
         <div className="container-page">
           <div className="grid grid-cols-1 md:grid-cols-3 gap-6 sm:gap-7 lg:gap-8 w-full">
             {FEATURE_CARDS.map((p) => (
@@ -554,7 +554,7 @@ export default async function Page() {
       {/* ════════════════════════════════════
           SAKSHI SHREE QUOTE SECTION
       ════════════════════════════════════ */}
-      <section className="relative pt-8 sm:pt-10 md:pt-12 pb-10 sm:pb-12 overflow-hidden bg-gradient-to-br from-[#FFFDF9] via-[#FFF8EB] to-[#FFF4DE] border-y border-amber-200/60">
+      <section className="relative pt-8 sm:pt-10 md:pt-12 pb-8 md:pb-12 overflow-hidden bg-gradient-to-br from-[#FFFDF9] via-[#FFF8EB] to-[#FFF4DE] border-y border-amber-200/60">
         {/* Background Ambient Radial Glow */}
         <div
           className="absolute top-1/2 left-1/4 -translate-y-1/2 -translate-x-1/2 w-[600px] h-[600px] rounded-full pointer-events-none opacity-50"

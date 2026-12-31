@@ -1,7 +1,7 @@
 export default function Loading() {
   return (
     <div className="min-h-[65vh] bg-[#fffdf9] px-4 py-12 sm:px-6" role="status" aria-live="polite">
-      <div className="mx-auto w-full max-w-6xl animate-pulse">
+      <div className=" container-site animate-pulse">
         <div className="mb-5 h-3 w-28 rounded-full bg-amber-200/70" />
         <div className="h-10 w-full max-w-2xl rounded-xl bg-[#521623]/10 sm:h-14" />
         <div className="mt-4 h-4 w-full max-w-xl rounded bg-slate-200" />

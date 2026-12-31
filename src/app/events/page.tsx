@@ -74,7 +74,6 @@ export default async function Page() {
           <div className={styles.heroShade} />
         </div>
         <div className={`container-page ${styles.heroContent}`}>
-          <span className={styles.pill}>✦ Jagen Aur Jagayen!</span>
           <h1>Moments of Wisdom, Spirituality &amp; Divine Togetherness</h1>
           <p>Discover upcoming celebrations, spiritual gatherings and transformative experiences with Sadguru Sakshi Shree.</p>
           {next && <p className={`${styles.when} ${styles.next}`}><Calendar size={18} /> Next: {next.title}, {next.date}</p>}
@@ -86,7 +85,7 @@ export default async function Page() {
       </section>
 
       {next && "startsAt" in next && next.startsAt && (
-        <div className="container-page"><Countdown target={next.startsAt} /></div>
+        <div className="container-page"><Countdown target={next.startsAt} label="Next Event" /></div>
       )}
 
       <section id="upcoming" className={`container-page ${styles.section} ${styles.anchor}`}>

@@ -8,6 +8,7 @@ export const metadata: Metadata = {
     title: "Design Your Destiny | Science Divine Foundation",
     description: "Explore the Design Your Destiny course by Science Divine Foundation.",
     url: "/design-your-destiny",
+    images: ["/images/science-divine-og.png"],
   },
 };
 

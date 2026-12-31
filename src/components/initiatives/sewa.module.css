@@ -118,11 +118,11 @@
 
 .visionSection {
   display: grid;
-  max-width: 1536px;
+  width: var(--page-width);
   margin-inline: auto;
   grid-template-columns: minmax(0, 1.36fr) minmax(17rem, 1fr);
   gap: clamp(1rem, 2vw, 1.5rem);
-  padding: clamp(2rem, 5vw, 4.5rem) clamp(1rem, 4vw, 4rem) clamp(2rem, 4vw, 3.5rem);
+  padding: var(--section-space) 0;
 }
 
 .visionCard,
@@ -288,20 +288,20 @@
 }
 
 .container {
-  width: min(100%, 1440px);
+  width: var(--page-width);
   margin-inline: auto;
 }
 
 .support,
 .involved,
 .faq {
-  padding: clamp(2.25rem, 5vw, 3.75rem) clamp(1rem, 3.5vw, 3.5rem);
+  padding: var(--section-space) clamp(1rem, 3.5vw, 3.5rem) var(--section-space) clamp(1rem, 3.5vw, 3.5rem);
   text-align: center;
 }
 
 .support {
-  padding-top: clamp(1.75rem, 3vw, 2.75rem);
-  padding-bottom: clamp(2.5rem, 5vw, 4.5rem);
+  padding-top: var(--section-space);
+  padding-bottom: var(--section-space);
   background: #f5e9d5;
 }
 
@@ -346,8 +346,8 @@
 }
 
 .involved {
-  padding-top: clamp(2.75rem, 5vw, 4rem);
-  padding-bottom: 2rem;
+  padding-top: var(--section-space);
+  padding-bottom: var(--section-space);
 }
 
 .actionCard {
@@ -383,8 +383,8 @@
 }
 
 .faq {
-  padding-top: 2.5rem;
-  padding-bottom: 3.25rem;
+  padding-top: var(--section-space);
+  padding-bottom: var(--section-space);
 }
 
 .faq h2 {
@@ -417,7 +417,7 @@
 }
 
 .closing {
-  padding: clamp(2.75rem, 6vw, 4.5rem) 1.25rem clamp(2.5rem, 5vw, 3.75rem);
+  padding: var(--section-space) 1.25rem var(--section-space) 1.25rem;
   color: #fff7e8;
   background-color: var(--sewa-deep);
   background-position: center;
@@ -490,7 +490,7 @@
   }
 
   .visionSection {
-    padding: 2rem 1rem;
+    padding: var(--section-space) 1rem var(--section-space) 1rem;
   }
 
   .visionCopy {
@@ -847,7 +847,7 @@ section.faq .faqGrid {
 
 /* Gallery (Swasthya Sewa) */
 .gallerySection {
-  padding: 3.5rem 1.25rem 4rem;
+  padding: var(--section-space) 1.25rem var(--section-space) 1.25rem;
   background: linear-gradient(180deg, #fffdf8 0%, #fff6e4 100%);
 }
 
@@ -1066,7 +1066,7 @@ section.faq .faqGrid {
 
 @media (min-width: 900px) {
   .gallerySection {
-    padding: 4.5rem 2rem 5rem;
+    padding: var(--section-space) 2rem var(--section-space) 2rem;
   }
 
   .galleryGrid {

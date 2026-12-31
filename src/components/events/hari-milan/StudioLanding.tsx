@@ -5,7 +5,7 @@ import Image from "next/image";
 import { ArrowDownRight, Phone } from "lucide-react";
 import { PHONES } from "@/components/events/ContactLocation";
 import { cormorantGaramond } from "@/app/fonts";
-import { ABOUT_IMAGE, EVENT, HERO_IMAGE, HIGHLIGHTS, REASONS } from "./content";
+import { ABOUT_IMAGE, EVENT, HIGHLIGHTS, REASONS } from "./content";
 import { Countdown } from "./Countdown";
 import { Gallery } from "./Gallery";
 import { Lotus } from "./Lotus";
@@ -32,42 +32,38 @@ export function StudioLanding() {
     <div className={`${cormorantGaramond.variable} ${dmSans.variable} ${devanagari.variable} hms-root font-sans leading-normal bg-[#FAF8F4] text-[#1F1B16]`} style={fontOverrides}>
       <style>{printCss}</style>
 
-      <section className="relative bg-[#1B140E]">
-        <div className="relative min-h-[82vh] max-h-[820px] flex items-end overflow-hidden">
-          <Image src={HERO_IMAGE} alt="Serene sacred ashram courtyard and lotus pavilion illuminated by morning diyas at sunrise" fill preload sizes="100vw" className="object-cover object-center" />
-          <div aria-hidden="true" className="absolute inset-0 bg-gradient-to-t from-[#16100A]/92 via-[#1C140C]/55 to-[#16100A]/30" />
-          <div className="relative z-10 w-full max-w-[1200px] mx-auto px-5 sm:px-8 pt-16 pb-12 sm:pb-16 lg:pb-20">
-            <div className="max-w-3xl">
-              <p className="flex flex-wrap items-center gap-x-2.5 gap-y-1 text-sm sm:text-base font-medium tracking-[0.03em] text-[#F2D3A0] mb-4">
-                <span className="whitespace-nowrap">{EVENT.guru}</span>
-                <span aria-hidden="true" className="text-[#D8B478]">·</span>
-                <span className="whitespace-nowrap">{EVENT.foundation}</span>
-              </p>
-              <h1 className="text-[#FAF8F4]">
-                <span lang="hi" className="block [font-family:var(--font-deva),serif] font-semibold leading-[1.18] text-[clamp(2.6rem,6vw,4.5rem)]">
+      <section className="relative bg-[#FCF1DD]">
+        <div className="relative overflow-hidden bg-gradient-to-br from-[#FFF9EE] via-[#FDF2DC] to-[#F7E4C0] flex flex-col-reverse lg:block">
+          <div aria-hidden="true" className="hidden lg:block absolute inset-0 bg-[radial-gradient(circle_at_75%_55%,rgba(218,162,68,0.24),transparent_42%)] pointer-events-none" />
+          <div className="relative z-10 container-site pt-4 pb-6 lg:py-7 lg:min-h-[max(26rem,30vw)] lg:flex lg:items-center">
+            <div className="text-center lg:text-left max-w-xl">
+              <h1 className="text-[#6B1022]">
+                <span lang="hi" className="block [font-family:var(--font-deva),serif] font-bold leading-[1.18] text-[clamp(2.4rem,4.6vw,4.25rem)]">
                   होली मिलन <span className="block sm:inline">समारोह</span>
                 </span>
-                <span className="block font-display font-medium italic lining-nums text-[#F7EAD2] text-[clamp(1.75rem,3.4vw,2.75rem)] leading-[1.15] mt-2">{EVENT.title}</span>
+                <span className="block font-display font-semibold italic lining-nums text-[#8A4A0C] text-[clamp(1.75rem,3.2vw,2.75rem)] leading-[1.15] mt-2">{EVENT.title}</span>
               </h1>
-              <p className="mt-5 text-base sm:text-lg text-[#ECE4D8] leading-relaxed max-w-2xl">{EVENT.tagline}</p>
-              <div className="mt-6 flex flex-wrap items-center gap-x-4 gap-y-2 text-sm sm:text-base text-[#FAF8F4]/95 font-medium tabular-nums">
+              <p className="mt-4 text-base sm:text-lg font-medium text-[#3D1A14] leading-relaxed">{EVENT.tagline}</p>
+              <div className="mt-5 flex flex-wrap items-center justify-center lg:justify-start gap-x-4 gap-y-1 text-sm sm:text-base font-semibold text-[#4A1A10] tabular-nums">
                 <span>{EVENT.dateLabel}</span>
-                <span aria-hidden="true" className="text-[#E5B873]">·</span>
+                <span aria-hidden="true" className="text-[#B86B14]">·</span>
                 <span>{EVENT.timeLabel}</span>
-                <span aria-hidden="true" className="text-[#E5B873] hidden sm:inline">·</span>
-                <span className="text-[#E8DCC8] font-normal">{EVENT.venueName}, Ghaziabad</span>
+                <span className="basis-full">{EVENT.venueName}, Ghaziabad</span>
               </div>
-              <div className="mt-8 flex flex-wrap items-center gap-6">
+              <div className="mt-7 flex flex-wrap items-center justify-center lg:justify-start gap-6">
                 <a href="#register" className="inline-flex items-center justify-center px-7 py-3.5 text-sm sm:text-base font-medium rounded-md bg-[#B86B14] text-white hover:bg-[#9E590D] transition-colors whitespace-nowrap">Register Now</a>
-                <a href="#about" className="inline-flex items-center gap-1.5 py-2 text-sm sm:text-base font-medium text-[#FAF8F4] border-b border-[#FAF8F4]/50 hover:border-[#F2D3A0] hover:text-[#F2D3A0] transition-colors whitespace-nowrap">
+                <a href="#about" className="inline-flex items-center gap-1.5 py-2 text-sm sm:text-base font-semibold text-[#6B1022] border-b border-[#6B1022]/50 hover:border-[#B86B14] hover:text-[#B86B14] transition-colors whitespace-nowrap">
                   Explore Event <ArrowDownRight className="w-4 h-4" aria-hidden="true" />
                 </a>
               </div>
             </div>
           </div>
+          <div className="relative aspect-[4/3] sm:aspect-[16/10] lg:aspect-auto lg:absolute lg:inset-0 pointer-events-none">
+            <Image src="/images/guru/sakshi-shree-sunset.png" alt="Sadguru Sakshi Shree" width={773} height={606} loading="eager" unoptimized sizes="(max-width: 1023px) 100vw, 45vw" className="absolute bottom-0 left-1/2 -translate-x-1/2 h-[92%] w-auto max-w-none lg:left-[75%]" />
+          </div>
         </div>
         <div className="bg-[#F2EDE3] border-b border-[#DDD2BE]">
-          <div className="max-w-[1200px] mx-auto px-5 sm:px-8 py-6 grid grid-cols-1 md:grid-cols-12 gap-6 items-center">
+          <div className="container-site py-3 grid grid-cols-1 md:grid-cols-12 gap-6 items-center">
             <div className="md:col-span-5 flex flex-wrap items-baseline gap-x-6 gap-y-2">
               <div>
                 <p className="text-xs text-[#6B6256] mb-0.5">Date</p>
@@ -86,8 +82,8 @@ export function StudioLanding() {
         </div>
       </section>
 
-      <section id="about" className="py-20 sm:py-28 bg-[#FAF8F4] scroll-mt-20">
-        <div className="max-w-[1200px] mx-auto px-5 sm:px-8 grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-16 items-stretch">
+      <section id="about" className="section-pad bg-[#FAF8F4] scroll-mt-20">
+        <div className="container-site grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-16 items-stretch">
           <div className="lg:col-span-6 flex flex-col justify-center">
             <p className="text-sm font-medium text-[#8F4F08] mb-3">About the Event</p>
             <h2 className={`${heading} text-[clamp(2rem,3.6vw,3rem)] text-[#1F1B16]`}>Celebrate the Power of Devotion and Divine Togetherness</h2>
@@ -110,22 +106,22 @@ export function StudioLanding() {
         </div>
       </section>
 
-      <section id="highlights" className="py-20 sm:py-28 bg-[#F2EDE3] border-y border-[#E2D7C5] scroll-mt-20">
-        <div className="max-w-[1200px] mx-auto px-5 sm:px-8">
+      <section id="highlights" className="section-pad bg-[#F2EDE3] border-y border-[#E2D7C5] scroll-mt-20">
+        <div className="container-site">
           <div className="max-w-2xl mb-14">
             <p className="text-sm font-medium text-[#8F4F08] mb-3">Event Highlights</p>
             <h2 className={`${heading} text-[clamp(2rem,3.6vw,3rem)] text-[#1F1B16]`}>Experience a Beautiful Gathering of Spirituality &amp; Togetherness</h2>
           </div>
           <div className="grid grid-cols-1 md:grid-cols-12 gap-8 lg:gap-10">
             {HIGHLIGHTS.map((h) => (
-              <article key={h.index} className={`group flex flex-col bg-[#FAF8F4] rounded-lg overflow-hidden border border-[#E2D7C5] ${h.featured ? "md:col-span-7" : "md:col-span-5"}`}>
-                <div className="relative h-[260px] sm:h-[300px] lg:h-[320px] w-full overflow-hidden bg-[#E5DBCA]">
-                  <Image src={h.image} alt={h.alt} fill sizes="(max-width: 768px) 100vw, 680px" className="object-cover transition-transform duration-500 ease-out group-hover:scale-[1.03]" />
-                </div>
-                <div className="p-6 sm:p-8 flex flex-col flex-1">
-                  <span className="text-xs font-medium text-[#8F4F08] tabular-nums mb-2">{h.index}</span>
-                  <h3 className="font-display text-2xl sm:text-[1.75rem] font-semibold leading-tight text-[#1F1B16]">{h.title}</h3>
-                  <p className="mt-3 text-[0.975rem] leading-relaxed text-[#524A40] max-w-[46ch]">{h.description}</p>
+              <article key={h.index} className={`group relative isolate flex min-h-[400px] sm:min-h-[440px] items-end overflow-hidden rounded-[1.75rem] border border-[#C79B59]/60 bg-[#2A140C] shadow-[0_24px_50px_-18px_rgba(74,28,25,0.45)] transition-transform duration-500 hover:-translate-y-1.5 ${h.featured ? "md:col-span-7" : "md:col-span-5"}`}>
+                <Image src={h.image} alt={h.alt} fill sizes="(max-width: 768px) 100vw, 680px" className="-z-20 object-cover transition-transform duration-700 ease-out group-hover:scale-[1.06]" />
+                <div aria-hidden="true" className="absolute inset-0 -z-10 bg-gradient-to-t from-[#1E0A05] via-[#2A0F08]/55 via-45% to-transparent" />
+                <div aria-hidden="true" className="pointer-events-none absolute inset-3 rounded-[1.25rem] border border-[#F2D3A0]/45 transition-colors duration-500 group-hover:border-[#F2D3A0]/90" />
+                <span className="absolute right-6 top-6 grid h-12 w-12 place-items-center rounded-full border border-[#F2D3A0]/70 bg-[#2A0F08]/60 font-display text-xl font-semibold text-[#F8E2A0] tabular-nums backdrop-blur-sm">{h.index}</span>
+                <div className="p-7 sm:p-9">
+                  <h3 className="font-display text-[1.75rem] sm:text-[2.1rem] font-semibold leading-tight !text-[#FFF6E4]">{h.title}</h3>
+                  <p className="mt-2 text-base leading-relaxed text-[#F1E4CF] max-w-[44ch]">{h.description}</p>
                 </div>
               </article>
             ))}
@@ -133,8 +129,8 @@ export function StudioLanding() {
         </div>
       </section>
 
-      <section className="py-20 sm:py-24 bg-[#FAF8F4]">
-        <div className="max-w-[1200px] mx-auto px-5 sm:px-8 grid grid-cols-1 lg:grid-cols-12 gap-12 items-start">
+      <section className="section-pad bg-[#FAF8F4]">
+        <div className="container-site grid grid-cols-1 lg:grid-cols-12 gap-12 items-start">
           <div className="lg:col-span-5">
             <p className="text-sm font-medium text-[#8F4F08] mb-3">Why Join Us?</p>
             <h2 className={`${heading} text-[clamp(2rem,3.4vw,2.75rem)] text-[#1F1B16]`}>Welcome New Beginnings</h2>
@@ -155,13 +151,12 @@ export function StudioLanding() {
       <Registration />
       <Gallery />
 
-      <section id="contact" className="py-20 sm:py-28 bg-[#4A1C19] text-[#FAF8F4]">
+      <section id="contact" className="section-pad bg-[#4A1C19] text-[#FAF8F4]">
         <div className="max-w-3xl mx-auto px-5 sm:px-8 text-center">
           <Lotus className="w-12 h-9 text-[#E5B873] mx-auto mb-6" />
           <p className="text-sm sm:text-base text-[#EED9B5] font-medium mb-1.5">With the Divine Blessings of</p>
           <p className="font-display text-2xl sm:text-3xl font-medium italic text-[#FAF8F4]">{EVENT.guru}</p>
-          <div aria-hidden="true" className="w-16 h-px bg-[#C79B59]/60 mx-auto my-8" />
-          <h2 className={`${heading} text-[clamp(2.1rem,4vw,3.25rem)] !text-[#FAF8F4]`}>Come Together in Divine Grace</h2>
+          <h2 className={`${heading} mt-8 text-[clamp(2.1rem,4vw,3.25rem)] !text-[#FAF8F4]`}>Come Together in Divine Grace</h2>
           <p className="mt-5 text-base sm:text-lg leading-relaxed text-[#EFE6D8] max-w-2xl mx-auto">Let this Holi Milan Samaroh be an opportunity to embrace positivity, discover inner peace and experience the beauty of spiritual togetherness.</p>
           <p className="mt-6 font-display italic text-xl sm:text-2xl text-[#F2D3A0]">Your Presence Will Make This Celebration More Special!</p>
           <a href="#register" className="mt-10 inline-flex items-center justify-center px-8 py-3.5 text-sm sm:text-base font-medium rounded-md bg-[#FAF8F4] text-[#351210] hover:bg-[#F5EBD9] transition-colors whitespace-nowrap">Register Now</a>

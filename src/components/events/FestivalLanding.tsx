@@ -1,6 +1,6 @@
 import Image from "next/image";
-import { ArrowRight, BookOpen, Calendar, Check, Clock, Flower2, HandHeart, Info, MapPin, Navigation, Phone, Users } from "lucide-react";
-import { MAPS_URL, PHONES, VENUE } from "./ContactLocation";
+import { ArrowRight, BookOpen, Calendar, Check, Clock, Flower2, HandHeart, Info, MapPin, Navigation, Users } from "lucide-react";
+import { MAPS_URL, VENUE } from "./ContactLocation";
 import { RegistrationForm } from "./RegistrationForm";
 import styles from "./festival.module.css";
 
@@ -20,7 +20,7 @@ export type FestivalContent = {
   tagline: string;
   intro: string[];
   about: { heading: string; paragraphs: string[]; quote: string; photo: string; photoAlt: string };
-  highlights: { title: string; text: string; image: string; alt: string }[];
+  highlights: { title: string; text: string; image?: string; alt?: string }[];
   why: { lead: string; reasons: string[]; quote: string };
   final: { heading: string; paragraphs: string[] };
 };
@@ -96,10 +96,12 @@ export function FestivalLanding({ content: c }: { content: FestivalContent }) {
           {c.highlights.map((h, i) => {
             const Icon = ICONS[i];
             return (
-            <article key={h.title} className={styles.card}>
-              <div className={styles.cardPhoto}>
-                <Image src={h.image} alt={h.alt} fill sizes="(max-width: 600px) 100vw, (max-width: 1000px) 50vw, 300px" />
-              </div>
+            <article key={h.title} className={h.image ? styles.card : `${styles.card} ${styles.textCard}`}>
+              {h.image && (
+                <div className={styles.cardPhoto}>
+                  <Image src={h.image} alt={h.alt ?? ""} fill sizes="(max-width: 600px) 100vw, (max-width: 1000px) 50vw, 300px" />
+                </div>
+              )}
               <span className={styles.badge}><Icon size={24} aria-hidden="true" /></span>
               <span className={styles.number}>{String(i + 1).padStart(2, "0")}</span>
               <h3>{h.title}</h3>
@@ -111,7 +113,8 @@ export function FestivalLanding({ content: c }: { content: FestivalContent }) {
       </section>
 
       <section className={`${styles.wrap} ${styles.columns}`}>
-        <div>
+        <div className={styles.whyCard}>
+          <span className={styles.seal}><Flower2 size={24} aria-hidden="true" /></span>
           <h2>Why Should You Join Us?</h2>
           <p className={styles.lead}>{c.why.lead}</p>
           <ul className={styles.reasons}>
@@ -119,26 +122,35 @@ export function FestivalLanding({ content: c }: { content: FestivalContent }) {
               <li key={r}><span><Check size={13} aria-hidden="true" /></span>{r}</li>
             ))}
           </ul>
-          <p className={styles.quote}>{c.why.quote}</p>
+          <p className={styles.whyQuote}>{c.why.quote}</p>
         </div>
         <div className={styles.details}>
+          <span className={styles.seal}><Calendar size={24} aria-hidden="true" /></span>
           <h2>Event Details</h2>
           <p className={styles.lead}>Save the Date – Be a Part of This Divine Celebration!</p>
           <dl>
-            <dt><Calendar size={18} aria-hidden="true" /> Event:</dt><dd>{c.name}</dd>
-            <dt><Calendar size={18} aria-hidden="true" /> Date:</dt><dd>{c.day}, {c.date}</dd>
-            <dt><Clock size={18} aria-hidden="true" /> Time:</dt><dd>10:00 AM Onwards</dd>
-            <dt><MapPin size={18} aria-hidden="true" /> Venue:</dt><dd>Siddha Sudarshan Sakshi Dham<br />{VENUE}</dd>
+            {[
+              { Icon: Flower2, label: "Event", value: c.name },
+              { Icon: Calendar, label: "Date", value: `${c.day}, ${c.date}` },
+              { Icon: Clock, label: "Time", value: "10:00 AM Onwards" },
+              { Icon: MapPin, label: "Venue", value: `Siddha Sudarshan Sakshi Dham, ${VENUE}` },
+            ].map(({ Icon, label, value }) => (
+              <div key={label}>
+                <dt><Icon size={18} aria-hidden="true" /><span className="sr-only">{label}</span></dt>
+                <dd><small aria-hidden="true">{label}</small>{value}</dd>
+              </div>
+            ))}
           </dl>
           <a href={MAPS_URL} target="_blank" rel="noopener noreferrer" className={styles.button}>
             <Navigation size={16} /> Get Directions
           </a>
         </div>
         <div id="register" className={styles.register}>
-          <h2>Celebrate {c.shortName} with Us!</h2>
-          <p>Join us for a beautiful spiritual gathering in the divine presence of Sadguru Sakshi Shree.</p>
-          <p>Reserve your presence and become a part of {c.name}.</p>
-          <RegistrationForm compact events={[{ slug: c.slug, name: c.name }]} />
+          <div className={styles.registerHead}>
+            <h2>Celebrate {c.shortName} with Us!</h2>
+            <p>Reserve your presence in the divine company of Sadguru Sakshi Shree.</p>
+          </div>
+          <RegistrationForm compact icons events={[{ slug: c.slug, name: c.name }]} />
           <p className={styles.token}><Info size={15} aria-hidden="true" /> Please arrive on time to collect your token.</p>
         </div>
       </section>
@@ -168,21 +180,6 @@ export function FestivalLanding({ content: c }: { content: FestivalContent }) {
         </div>
       </section>
 
-      <div className={styles.strip}>
-        <div className={`${styles.wrap} ${styles.stripInner}`}>
-          <p>
-            <b>Science Divine Foundation</b><br />A Flagship Initiative of Science Divine Foundation
-          </p>
-          <p className={styles.phones}>
-            <span>For Registration &amp; Event Enquiries:</span>
-            <Phone size={16} aria-hidden="true" />
-            {PHONES.map((p) => (
-              <a key={p} href={`tel:+91${p.replace(" ", "")}`}>{p}</a>
-            ))}
-          </p>
-          <p className={styles.motto}>Jagen Aur Jagayen!</p>
-        </div>
-      </div>
     </div>
   );
 }

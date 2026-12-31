@@ -11,6 +11,7 @@ export const metadata: Metadata = {
     title: "Stress Solution & Relief | Science Divine",
     description: "Explore meditation and breathwork practices for managing stress.",
     url: "/stress",
+    images: ["/images/science-divine-og.png"],
   },
 };
 

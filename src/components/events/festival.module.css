@@ -2,8 +2,8 @@
 .page h1, .page h2, .page h3 { font-family: var(--font-serif); color: var(--maroon); font-weight: 700; line-height: 1.2; }
 .page h2 { font-size: clamp(1.4rem, 2.2vw, 1.9rem); margin-bottom: 0.4rem; }
 .page p { margin-bottom: 0.7rem; }
-.wrap { width: min(1240px, 100% - 2rem); margin-inline: auto; }
-.page > section.wrap { padding-top: 3.2rem; scroll-margin-top: 90px; }
+.wrap { width: var(--page-width); margin-inline: auto; }
+.page > section.wrap { padding-top: var(--section-space); scroll-margin-top: 90px; }
 
 .hero { position: relative; isolation: isolate; overflow: hidden; background: #ffe9a6; }
 .flowers { object-fit: cover; z-index: -2; }
@@ -33,7 +33,6 @@
 .about h2, .about .kicker { text-align: center; }
 .page .kicker, .page .title { display: flex; align-items: center; justify-content: center; gap: 0.8rem; font-family: var(--font-serif); color: var(--maroon); font-weight: 700; }
 .kicker { font-size: 1.15rem; }
-.kicker::before, .kicker::after, .title::before, .title::after { content: ""; width: 3.5rem; height: 2px; flex: none; background: linear-gradient(90deg, transparent, var(--gold), transparent); }
 .page .quote { font-family: var(--font-serif); font-style: italic; font-weight: 700; color: var(--maroon); margin-top: 1rem; }
 .aboutPhoto { position: relative; aspect-ratio: 4 / 3; border-radius: 1.2rem; overflow: hidden; border: 1px solid rgba(217, 163, 40, 0.5); box-shadow: 0 14px 34px rgba(122, 24, 16, 0.12); }
 .aboutPhoto img { object-fit: cover; }
@@ -72,7 +71,7 @@
 .glimpses img { object-fit: cover; transition: transform 0.5s; }
 .glimpses a:hover img { transform: scale(1.08); }
 
-.final { position: relative; isolation: isolate; overflow: hidden; margin-top: 3.2rem; padding-block: 2.8rem; text-align: center; }
+.final { position: relative; isolation: isolate; overflow: hidden; margin-top: 3.2rem; padding-block: var(--section-space) var(--section-space); text-align: center; }
 .finalInner { display: grid; grid-template-columns: 2fr 1fr; gap: 2rem; align-items: center; }
 .final .button { text-transform: none; font-size: 0.95rem; }
 .page .blessing { font-family: var(--font-serif); font-weight: 700; color: var(--maroon); font-size: 1.1rem; }
@@ -143,13 +142,57 @@
 
 @media (max-width: 800px) {
   .heroInner { display: flex; flex-direction: column; align-items: center; min-height: 0; padding-top: 0; text-align: center; }
-  .guru { order: -1; align-self: center; width: 100%; max-width: 520px; height: auto; aspect-ratio: 773 / 568; margin-top: 0.8rem; }
+  .guru { order: -1; align-self: center; width: 100%; max-width: 520px; height: auto; aspect-ratio: 773 / 568; margin-top: 1.4rem; -webkit-mask-image: linear-gradient(180deg, #000 68%, transparent 99%); mask-image: linear-gradient(180deg, #000 68%, transparent 99%); }
   .heroText { padding-top: 0.8rem; }
   .intro { margin-inline: auto; }
   .actions { justify-content: center; }
   .wash { background: rgba(255, 249, 230, 0.86); }
 }
 @media (max-width: 480px) {
+  .actions { flex-wrap: nowrap; gap: 0.5rem; }
+  .actions a { flex: 1 1 0; gap: 0.3rem; padding: 0.75rem 0.4rem; font-size: 0.74rem; white-space: nowrap; }
+  .actions svg { width: 14px; height: 14px; flex: none; }
   .page .when p { padding: 0 0.7rem; gap: 0.45rem; font-size: 0.86rem; }
 }
 
+
+/* A highlight without a photo: centre its words in the card. */
+.textCard { justify-content: center; padding-block: 1.5rem; }
+.textCard .badge { margin-top: 0; }
+
+/* Why / Details / Register: three matched cards of equal height. */
+.columns { align-items: stretch; gap: 1.4rem; margin-top: 1.5rem; }
+.whyCard, .details, .register { position: relative; display: flex; flex-direction: column; border-radius: 1.6rem; box-shadow: 0 24px 50px rgba(110, 36, 16, 0.12); }
+.whyCard, .details { padding: 2rem 1.6rem; text-align: center; }
+.whyCard { background: linear-gradient(180deg, #fffdf7, #fff4d8); border: 1px solid rgba(200, 164, 93, 0.55); }
+.whyCard::before, .details::before { content: ""; position: absolute; inset: 0.55rem; border: 1px solid rgba(200, 164, 93, 0.45); border-radius: 1.15rem; pointer-events: none; }
+.seal { display: grid; place-items: center; width: 3.4rem; height: 3.4rem; margin: 0 auto 0.8rem; border-radius: 50%; background: linear-gradient(135deg, #f8e2a0, #c8a45d); color: #3f1409; }
+.whyCard .reasons { display: grid; gap: 0.2rem; text-align: left; }
+.whyCard .reasons li { margin: 0; padding: 0.65rem 0; border-bottom: 1px dashed rgba(200, 164, 93, 0.5); }
+.whyCard .reasons li:last-child { border-bottom: 0; }
+.page .whyQuote { margin: auto 0 0; padding: 0.9rem 1rem; border-radius: 1rem; background: var(--maroon); color: #f8e2a0; font-family: var(--font-serif); font-style: italic; font-weight: 700; }
+.details { border: 0; background: radial-gradient(ellipse at 50% 0%, #9a3d1b, #5a1c0c 45%, #2f0c05); color: #f4eee3; padding-inline: 1.6rem; }
+.page .details h2 { color: #fff; }
+.details .lead { color: #f3dc9e; }
+.details dl { display: grid; grid-template-columns: 1fr; gap: 0.6rem; margin-bottom: 1.4rem; }
+.details dl div { display: flex; gap: 0.8rem; align-items: center; padding: 0.7rem 0.8rem; border-radius: 1rem; background: rgba(255, 255, 255, 0.07); border: 1px solid rgba(248, 226, 160, 0.22); text-align: left; }
+.details dt { display: grid; place-items: center; flex: none; align-self: center; width: 2.5rem; height: 2.5rem; border-radius: 50%; background: rgba(248, 226, 160, 0.16); }
+.details dt svg { color: #f8e2a0; }
+.details dd { font-weight: 600; line-height: 1.4; }
+.details dd small { display: block; font-size: 0.66rem; letter-spacing: 0.18em; text-transform: uppercase; color: #e3c583; }
+.details .button { position: relative; margin-top: auto; align-self: center; background: linear-gradient(135deg, #f8e2a0, #c8a45d); border-color: #f3dc9e; color: #3f1409; }
+.register { padding: 0 0 1.2rem; overflow: hidden; background: #fffdf7; }
+.registerHead { padding: 1.5rem 1.2rem 1.1rem; background: linear-gradient(135deg, #8a3218, #4a1509); }
+.page .registerHead h2 { color: #fff; }
+.page .registerHead p { margin: 0; font-size: 0.9rem; color: #f3e3c4; }
+.page .register form, .page .register [role="status"] { margin: 1rem 1.2rem 0.8rem; }
+.page .register input { padding-block: 0.75rem; border-radius: 0.8rem; background: #fffaf0; }
+.page .register button { justify-self: stretch; padding-block: 0.9rem; border-radius: 99px; }
+.register .token { margin-top: auto; }
+@media (max-width: 1000px) {
+  .register { grid-column: 1 / -1; }
+  .details { padding-right: 1.6rem; }
+}
+@media (max-width: 600px) {
+  .details { padding-inline: 1.3rem; }
+}

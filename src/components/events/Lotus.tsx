@@ -12,17 +12,3 @@ export function Lotus({ className }: { className?: string }) {
     </svg>
   );
 }
-
-/** Dark silhouette of a person meditating in lotus pose; decorative only. */
-export function Meditator({ className }: { className?: string }) {
-  return (
-    <svg className={className} viewBox="0 0 200 190" aria-hidden="true" focusable="false" fill="currentColor">
-      <circle cx="100" cy="30" r="17" />
-      <path d="M82 54Q100 47 118 54L123 110Q100 119 77 110Z" />
-      <path d="M81 60Q56 92 48 132M119 60Q144 92 152 132" fill="none" stroke="currentColor" strokeWidth="12" strokeLinecap="round" />
-      <circle cx="48" cy="139" r="7" />
-      <circle cx="152" cy="139" r="7" />
-      <path d="M10 160Q34 124 100 120Q166 124 190 160Q170 184 100 186Q30 184 10 160Z" />
-    </svg>
-  );
-}

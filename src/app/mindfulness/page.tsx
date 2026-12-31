@@ -129,7 +129,6 @@ export default function Page() {
                   onMouseEnter={e => { const el = e.currentTarget as HTMLElement; el.style.transform = "translateY(-6px)"; el.style.boxShadow = "0 16px 40px rgba(75,16,27,0.12)"; el.style.borderColor = "#4B101B"; }}
                   onMouseLeave={e => { const el = e.currentTarget as HTMLElement; el.style.transform = "translateY(0)"; el.style.boxShadow = "0 2px 12px rgba(0,0,0,0.04)"; el.style.borderColor = "#E5E7EB"; }}
                 >
-                  <div style={{ position: "absolute", top: 0, left: 0, right: 0, height: "3px", background: "linear-gradient(90deg, #4B101B, #D4AF37)", borderRadius: "20px 20px 0 0" }} />
                   <div style={{ display: "flex", alignItems: "center", gap: "10px", marginBottom: "14px" }}>
                     <span style={{ background: "rgba(75,16,27,0.1)", color: "#4B101B", fontSize: "11px", fontWeight: 700, padding: "4px 10px", borderRadius: "100px", textTransform: "uppercase", letterSpacing: "0.05em" }}>{a.tag}</span>
                     <span style={{ color: "#9CA3AF", fontSize: "12px" }}>{a.readTime} read</span>

@@ -19,8 +19,8 @@ export default function SolutionBenefits({ topic, cards }: { topic: string; card
   const displayTitle = topic.toLowerCase().includes("solution") ? topic : `${topic} Solution`;
 
   return (
-    <section className="w-full bg-white section-pad px-4 sm:px-6">
-      <div className="max-w-[1280px] mx-auto">
+    <section className="w-full bg-white section-pad">
+      <div className="container-site">
         <div className="text-center max-w-2xl mx-auto mb-8 md:mb-12 space-y-3">
           <span className="text-xs uppercase font-bold tracking-[0.25em] text-[#C79A2E]">
             TRANSFORMATIVE BENEFITS

@@ -2,7 +2,7 @@
 .page h1, .page h2, .page h3 { font-family: var(--font-serif); color: var(--wine); font-weight: 700; line-height: 1.2; }
 .page h2 { font-size: clamp(1.4rem, 2.3vw, 1.95rem); }
 .page p { margin-bottom: 0.65rem; max-width: none; }
-.wrap { width: min(1200px, 100% - 2rem); margin-inline: auto; }
+.wrap { width: var(--page-width); margin-inline: auto; }
 .cover { object-fit: cover; z-index: -2; }
 
 .button, .outline { display: inline-flex; align-items: center; justify-content: center; gap: 0.5rem; padding: 0.8rem 1.8rem; border-radius: 99px; font-weight: 700; text-transform: uppercase; font-size: 0.88rem; border: 1px solid var(--wine); transition: transform 0.25s, box-shadow 0.25s; }
@@ -20,7 +20,6 @@
 .page .heroText h1 { font-size: clamp(2.6rem, min(5.2vw, 9.5vh), 4.8rem); line-height: 1.22; text-shadow: 0 3px 0 #fff; }
 .heroText h1 span { display: block; }
 .page .heroText h1 .ruled { display: flex; align-items: center; justify-content: center; gap: 1rem; }
-.ruled::before, .ruled::after { content: ""; width: 5.5rem; height: 2px; background: linear-gradient(90deg, transparent, var(--gold), transparent); }
 .page .heroText h2 { font-size: clamp(1.4rem, min(2.5vw, 4.5vh), 2.2rem); margin: 0.2rem 0 0.6rem; }
 .page .ribbon { display: inline-block; padding: 0.5rem 1.3rem; border-radius: 99px; border: 1px solid var(--gold); background: var(--wine); color: #fff; font-family: var(--font-serif); font-style: italic; font-weight: 700; font-size: clamp(0.85rem, 1.25vw, 1.05rem); margin-bottom: 0.9rem; }
 .when { display: flex; justify-content: center; flex-wrap: wrap; gap: 0.8rem; margin-bottom: 1rem; }
@@ -34,7 +33,6 @@
 .page .title { justify-content: center; }
 .kicker { font-size: 1.15rem; }
 .kicker svg, .title svg, .duo h2 svg, .registerBand h2 svg { color: var(--gold); flex: none; }
-.kicker::before, .kicker::after, .title::before, .title::after { content: ""; width: 3rem; height: 2px; background: linear-gradient(90deg, transparent, var(--gold), transparent); }
 
 .about { display: grid; grid-template-columns: 1fr 1.05fr; gap: 2.5rem; align-items: center; padding-block: 1.6rem; scroll-margin-top: 90px; }
 .page .about h2 { margin-bottom: 0.8rem; }
@@ -97,13 +95,12 @@
 
 .closing { position: relative; isolation: isolate; overflow: hidden; padding-block: 2.4rem; text-align: center; }
 .closing .wash { position: absolute; inset: 0; z-index: -1; background: linear-gradient(rgba(255, 244, 244, 0.93) 55%, rgba(253, 222, 228, 0.6)); }
-.closingInner { display: grid; grid-template-columns: 0.8fr 2fr 1fr; gap: 1.5rem; align-items: center; }
+.closingInner { display: grid; grid-template-columns: 2fr 1fr; gap: 1.5rem; align-items: center; }
 .page .blessing { justify-self: center; transform: rotate(-4deg); padding: 0.9rem 1.2rem; border-radius: 0.7rem; border: 2px solid var(--gold); background: var(--wine); color: #fff; font-family: var(--font-serif); font-weight: 700; }
 .blessing b { display: block; font-size: 1.2rem; }
 .contact { border-left: 1px solid rgba(216, 165, 72, 0.7); padding-left: 1.2rem; font-size: 0.9rem; }
 .page .phones { display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: 0.2rem 0.9rem; font-weight: 700; font-size: 1.05rem; color: var(--wine); }
 .page .motto { display: flex; align-items: center; justify-content: center; gap: 1rem; margin: 0; padding: 0.9rem; background: linear-gradient(90deg, var(--deep), var(--wine), var(--deep)); color: #fbd37a; font-family: var(--font-serif); font-weight: 700; font-size: 1.45rem; }
-.motto::before, .motto::after { content: ""; width: clamp(2rem, 10vw, 8rem); height: 2px; background: linear-gradient(90deg, transparent, #fbd37a, transparent); }
 
 @media (prefers-reduced-motion: no-preference) {
   .heroText > * { animation: rise 0.8s ease both; }
@@ -315,15 +312,6 @@
 .page.hari .heroText h1 .ruled {
   gap: 0.85rem;
 }
-.hari .ruled::before,
-.hari .ruled::after {
-  width: clamp(2.5rem, 6vw, 5.2rem);
-  height: 2px;
-  background: linear-gradient(90deg, transparent, #d89d3e 50%, #f5d482);
-}
-.hari .ruled::after {
-  background: linear-gradient(270deg, transparent, #d89d3e 50%, #f5d482);
-}
 .page.hari .heroText h2 {
   font-size: clamp(1.3rem, min(2.3vw, 4vh), 2rem);
   color: #9e2d49;
@@ -441,8 +429,6 @@
 .lotusRow, .kicker svg:not([viewBox]) { display: none; }
 .warm .kicker svg, .warm .title svg, .trio h2 svg { color: inherit; }
 .warm .quote { display: flex; align-items: center; gap: 0.8rem; }
-.warm .quote::before, .warm .quote::after { content: ""; flex: none; width: 2.2rem; height: 2px; background: var(--gold); }
-.warm .quote::after { flex: 1; max-width: 6rem; }
 .page.warm .sub, .page.warm .lead { font-family: inherit; font-style: normal; font-weight: 700; color: var(--wine); }
 .page.warm .lead { font-size: 1.05rem; }
 .page.warm .card h3 { font-family: inherit; font-size: 1.02rem; color: var(--ink); }
@@ -451,7 +437,6 @@
 .warm .trio dt { gap: 0.4rem; }
 .warm .trio .formCard { background: linear-gradient(#ffeae4, #fdd8d4); border: 2px solid #eaa7a2; box-shadow: 0 10px 24px rgba(124, 29, 12, 0.12); }
 .page.warm .trio .formCard h2 { font-size: 1.3rem; }
-.warm .trio .formCard h2 + p::after { content: ""; display: block; width: 4.5rem; height: 2px; margin: 0.5rem auto 0; background: linear-gradient(90deg, transparent, #e39a1b, transparent); }
 .warm .trio .formCard input { border-color: #ecc6c0; }
 
 .glimpseRow { position: relative; }
@@ -484,4 +469,8 @@
 @media (max-width: 1050px) and (min-width: 801px) {
   .warm .silhouette { width: 14vw; right: 0.5rem; }
   .warm .heroText { padding-right: 12vw; }
+}
+
+@media (max-width: 800px) {
+  .page .closing { padding-bottom: 5rem; }
 }

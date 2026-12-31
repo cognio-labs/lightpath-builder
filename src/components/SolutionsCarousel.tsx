@@ -96,7 +96,7 @@ export default function SolutionsCarousel() {
 
   return (
     <section
-      className="w-full relative overflow-hidden pt-6 pb-12 bg-white text-[#4E1321] border-b border-amber-100/80"
+      className="w-full relative overflow-hidden pt-6 pb-8 md:pb-12 bg-white text-[#4E1321] border-b border-amber-100/80"
       aria-label="Wellness Solutions Navigation Carousel"
     >
       {/* Soft Ambient Radial Wash */}
@@ -108,7 +108,7 @@ export default function SolutionsCarousel() {
         }}
       />
 
-      <div className="max-w-[1200px] w-full mx-auto px-4 sm:px-6 relative z-10">
+      <div className="container-site relative z-10">
         {/* Section Header */}
         <div className="text-center max-w-3xl mx-auto mb-8 space-y-3">
           <div className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-[#FFFDF7] border border-[#D4AF37]/40 shadow-sm">

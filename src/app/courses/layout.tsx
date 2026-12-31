@@ -8,6 +8,7 @@ export const metadata: Metadata = {
     title: "Courses | Science Divine Foundation",
     description: "Explore Science Divine Foundation courses in meditation and personal growth.",
     url: "/courses",
+    images: ["/images/science-divine-og.png"],
   },
 };
 

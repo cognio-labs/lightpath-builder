@@ -73,8 +73,8 @@ export default function Page() {
       {/* ════════════════════════════════════
           BALANCED, COMPACT, CENTERED LANDSCAPE CONTACT CARD
       ════════════════════════════════════ */}
-      <section className="section-pad bg-gradient-to-b from-[#FFFDF8] via-[#FFF9EE] to-[#FFFDF8] py-6 sm:py-10 overflow-hidden relative">
-        <div className="container-page max-w-6xl mx-auto px-4">
+      <section className="section-pad bg-gradient-to-b from-[#FFFDF8] via-[#FFF9EE] to-[#FFFDF8] section-pad overflow-hidden relative">
+        <div className="container-page container-site">
           <div className="bg-[#FFFDF9]/98 backdrop-blur-md rounded-3xl border border-amber-300/70 shadow-[0_20px_50px_rgba(82,22,35,0.10)] overflow-hidden flex flex-col lg:flex-row relative items-stretch">
 
             {/* Right Content Area: Form on Top + Tagline + 1-Line Info Cards Below */}
@@ -264,7 +264,7 @@ export default function Page() {
       {/* ════════════════════════════════════
           GOOGLE MAP LOCATION SECTION
       ════════════════════════════════════ */}
-      <section className="pb-12 bg-white">
+      <section className="pb-8 md:pb-12 bg-white">
         <div className="container-page max-w-5xl mx-auto px-4">
           <div className="card-premium rounded-2xl p-4 sm:p-6 border border-amber-200/70 shadow-lg overflow-hidden space-y-4">
             <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-3">

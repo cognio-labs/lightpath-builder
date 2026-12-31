@@ -136,7 +136,7 @@ main .mahotsav-root .mh-hero-portrait img {
  */
 @media (min-width: 640px) {
   .mahotsav-root .mh-invite-section {
-    padding-block: 3.5rem;
+    padding-block: var(--section-space) var(--section-space);
   }
 }
 /* Portrait box keeps the picture's own proportions, so the glow behind the head lines up at every size. */
@@ -153,7 +153,7 @@ main .mahotsav-root .mh-hero-portrait img {
 }
 @media (min-width: 1024px) {
   .mahotsav-root .mh-invite-section {
-    padding-block: 3rem;
+    padding-block: var(--section-space) var(--section-space);
   }
   .mahotsav-root .mh-invite-img {
     width: calc(100% + 3rem);

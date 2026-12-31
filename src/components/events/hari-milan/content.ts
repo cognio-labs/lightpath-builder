@@ -21,7 +21,7 @@ export const EVENT = {
   foundation: "Science Divine Foundation",
 };
 
-export const HERO_IMAGE = `${art}/hero.jpg`;
+export const HERO_IMAGE = "/images/events/rashtrayog-temple-lake.webp";
 export const ABOUT_IMAGE = `${photos}/glimpse-4.jpg`;
 
 export const HIGHLIGHTS = [

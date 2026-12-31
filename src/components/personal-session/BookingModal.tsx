@@ -81,7 +81,6 @@ export function BookingModal({ open, onClose, source }: { open: boolean; onClose
             exit={reduce ? { opacity: 0 } : { opacity: 0, y: 16, scale: 0.97 }}
             transition={{ duration: 0.3, ease: [0.22, 1, 0.36, 1] }}
           >
-            <span aria-hidden className="block h-1 bg-gradient-to-r from-gold-300 via-gold-500 to-gold-300" />
 
             <button
               type="button"

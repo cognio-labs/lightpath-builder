@@ -45,8 +45,8 @@ const content: FestivalContent = {
     {
       "title": "Inspirational Satsang",
       "text": "Immerse yourself in uplifting spiritual teachings and meaningful insights from Sadguru Sakshi Shree.",
-      "image": "/mahotsav/images/gallery/glimpse-1.jpg",
-      "alt": "Gurudev addressing a large gathering"
+      "image": "/mahotsav/images/gallery/glimpse-6.jpg",
+      "alt": "Devotees at a satsang"
     },
     {
       "title": "Gurudev’s Divine Blessings",
@@ -55,8 +55,8 @@ const content: FestivalContent = {
       "alt": "Devotees receiving blessings from Gurudev"
     },
     {
-      "title": "Spiritual Togetherness",
-      "text": "Celebrate this special gathering with family and loved ones in an atmosphere of positivity, devotion and togetherness.",
+      "title": "Bhojan Prasad",
+      "text": "Sit together with fellow devotees and relish the sacred Bhojan Prasad, served with love, seva and Gurudev’s blessings.",
       "image": "/mahotsav/images/gallery/glimpse-5.jpg",
       "alt": "Devotees sharing prasad together"
     }

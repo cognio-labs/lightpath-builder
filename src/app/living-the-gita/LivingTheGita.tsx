@@ -138,7 +138,7 @@ export default function LivingTheGita() {
         </div>
 
         {/* Left Text Content (selectable & copyable) */}
-        <div className="relative z-10 max-w-[1320px] mx-auto px-5 sm:px-8 lg:px-12 py-12 sm:py-16 lg:py-20">
+        <div className="relative z-10 container-site py-12 sm:py-16 lg:py-20">
           <div className="w-full md:w-[46%] lg:w-[45%] flex flex-col items-start text-left space-y-4 select-text">
             <p className="text-[11px] sm:text-xs font-semibold tracking-[0.22em] text-[#E6BC6A] uppercase">
               TIMELESS WISDOM | STRONGER SOCIETY | BRIGHTER TOMORROW
@@ -156,7 +156,6 @@ export default function LivingTheGita() {
             </p>
 
             {/* Decorative Gold Line */}
-            <div className="w-56 h-[1px] bg-gradient-to-r from-[#E6BC6A]/80 via-[#E6BC6A]/40 to-transparent my-1" />
 
             <div className="pt-1 flex flex-wrap items-center gap-3">
               <a
