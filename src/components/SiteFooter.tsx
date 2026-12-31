@@ -3,6 +3,7 @@ import Link from "next/link";
 import Image from "next/image";
 import { Mail, Phone, MapPin } from "lucide-react";
 import { Facebook, Youtube, Instagram, Linkedin, Twitter } from "@/components/SocialIcons";
+import { RAZORPAY_DONATION_LINK } from "@/lib/payment-links";
 import { LOGO_URL, SOCIALS, COURSES } from "@/data/content";
 
 export function SiteFooter() {
@@ -50,12 +51,16 @@ export function SiteFooter() {
               { to: "/courses", label: "Courses" },
               { to: "/blog", label: "Blog & Articles" },
               { to: "/subscribe-to-our-newsletter", label: "Newsletter" },
-              { to: "/donation", label: "Donate" },
+              { to: RAZORPAY_DONATION_LINK, label: "Donate" },
               { to: "/book-session", label: "Book Personal Session" },
               { to: "/shop", label: "Shop" },
             ].map((l) => (
               <li key={l.to}>
-                <Link href={l.to} className="inline-flex min-h-11 items-center hover:text-amber-300 transition-colors">
+                <Link
+                  href={l.to}
+                  className="inline-flex min-h-11 items-center hover:text-amber-300 transition-colors"
+                  {...(l.to.startsWith("https://") ? { target: "_blank", rel: "noopener noreferrer" } : {})}
+                >
                   {l.label}
                 </Link>
               </li>

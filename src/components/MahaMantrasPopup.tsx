@@ -78,7 +78,7 @@ export function MahaMantrasPopup() {
         <div className="absolute top-0 left-0 right-0 h-[2.5px] bg-amber-950/40 z-30">
           <div
             key={progressKey}
-            className="h-full bg-gradient-to-r from-[#FDE68A] via-[#521623] to-[#D97706]"
+            className="h-full w-full origin-left bg-gradient-to-r from-[#FDE68A] via-[#521623] to-[#D97706]"
             style={{
               animation: "shrinkBar 10s linear forwards",
             }}
@@ -87,8 +87,8 @@ export function MahaMantrasPopup() {
 
         <style>{`
           @keyframes shrinkBar {
-            from { width: 100%; }
-            to { width: 0%; }
+            from { transform: scaleX(1); }
+            to { transform: scaleX(0); }
           }
         `}</style>
 

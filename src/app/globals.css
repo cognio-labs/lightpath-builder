@@ -1007,6 +1007,7 @@ main iframe[src*="youtu.be"] {
 
 .nav-dropdown,
 .nav-drawer,
+.nav-dropdown,
 .nav-accordion {
   animation: nav-reveal 160ms ease-out both;
 }

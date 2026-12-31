@@ -3,8 +3,8 @@
 import React, { useState, useEffect } from "react";
 import Link from "next/link";
 import Image from "next/image";
+import { RAZORPAY_DONATION_LINK } from "@/lib/payment-links";
 import { usePathname } from "next/navigation";
-import { AnimatePresence, motion, useReducedMotion } from "framer-motion";
 import {
   Menu,
   X,
@@ -77,7 +77,6 @@ const getSolutionIcon = (slug: string) => {
 
 export function SiteNav() {
   const pathname = usePathname();
-  const prefersReducedMotion = useReducedMotion();
   const [open, setOpen] = useState(false);
   const [scrolled, setScrolled] = useState(false);
   const [activeDropdown, setActiveDropdown] = useState<string | null>(null);
@@ -125,12 +124,6 @@ export function SiteNav() {
     setActiveDropdown(null);
   }, [pathname]);
 
-  const menuTransition = prefersReducedMotion
-    ? { duration: 0 }
-    : { type: "spring" as const, stiffness: 380, damping: 30, mass: 0.7 };
-  const buttonHover = prefersReducedMotion ? {} : { y: -1 };
-  const buttonTap = prefersReducedMotion ? {} : { scale: 0.97 };
-
   return (
     <header
       onMouseLeave={() => {
@@ -177,10 +170,8 @@ export function SiteNav() {
               setHoveredNav("about");
             }}
           >
-            <motion.button
-              whileHover={buttonHover}
-              whileTap={buttonTap}
-              className={`flex items-center gap-1 px-2.5 2xl:px-3.5 py-2 text-xs 2xl:text-sm font-semibold rounded-full transition-colors cursor-pointer relative z-10 whitespace-nowrap ${
+            <button
+              className={`flex items-center gap-1 px-2.5 2xl:px-3.5 py-2 text-xs 2xl:text-sm font-semibold rounded-full transition hover:-translate-y-px active:scale-[0.97] cursor-pointer relative z-10 whitespace-nowrap ${
                 pathname.startsWith("/about") || activeDropdown === "about"
                   ? "text-[#521623] bg-amber-100/70"
                   : "text-[#521623] hover:text-[#B8860B] hover:bg-amber-100/50"
@@ -194,16 +185,10 @@ export function SiteNav() {
                   activeDropdown === "about" ? "rotate-180" : ""
                 }`}
               />
-            </motion.button>
-
-            <AnimatePresence initial={false}>
+            </button>
             {activeDropdown === "about" && (
-                <motion.div
-                  initial={{ opacity: 0, y: 10, scale: 0.96 }}
-                  animate={{ opacity: 1, y: 0, scale: 1 }}
-                  exit={{ opacity: 0, y: 6, scale: 0.98 }}
-                  transition={menuTransition}
-                  className="absolute top-full left-0 pt-2 z-50 w-72"
+                <div
+                  className="nav-dropdown absolute top-full left-0 pt-2 z-50 w-72"
                 >
                   <div className="bg-[#FFF8E8] rounded-2xl shadow-[0_20px_50px_-10px_rgba(82,22,35,0.18),0_0_20px_rgba(212,175,55,0.12)] border border-amber-300/40 p-2 space-y-1">
                     {aboutLinks.map((item) => {
@@ -229,9 +214,8 @@ export function SiteNav() {
                       );
                     })}
                   </div>
-                </motion.div>
+                </div>
             )}
-            </AnimatePresence>
           </div>
 
           {/* Solutions Mega Menu */}
@@ -242,10 +226,8 @@ export function SiteNav() {
               setHoveredNav("solutions");
             }}
           >
-            <motion.button
-              whileHover={buttonHover}
-              whileTap={buttonTap}
-              className={`flex items-center gap-1 px-2.5 2xl:px-3.5 py-2 text-xs 2xl:text-sm font-semibold rounded-full transition-colors cursor-pointer relative z-10 whitespace-nowrap ${
+            <button
+              className={`flex items-center gap-1 px-2.5 2xl:px-3.5 py-2 text-xs 2xl:text-sm font-semibold rounded-full transition hover:-translate-y-px active:scale-[0.97] cursor-pointer relative z-10 whitespace-nowrap ${
                 pathname.startsWith("/get-solutions-for") || activeDropdown === "solutions"
                   ? "text-[#521623] bg-amber-100/70"
                   : "text-[#521623] hover:text-[#B8860B] hover:bg-amber-100/50"
@@ -259,16 +241,10 @@ export function SiteNav() {
                   activeDropdown === "solutions" ? "rotate-180" : ""
                 }`}
               />
-            </motion.button>
-
-            <AnimatePresence initial={false}>
+            </button>
             {activeDropdown === "solutions" && (
-                <motion.div
-                  initial={{ opacity: 0, y: 10, scale: 0.96 }}
-                  animate={{ opacity: 1, y: 0, scale: 1 }}
-                  exit={{ opacity: 0, y: 6, scale: 0.98 }}
-                  transition={menuTransition}
-                  className="absolute top-full -left-20 pt-2 z-50 w-[580px]"
+                <div
+                  className="nav-dropdown absolute top-full -left-20 pt-2 z-50 w-[580px]"
                 >
                   <div className="bg-[#FFF8E8] rounded-2xl shadow-[0_24px_60px_-12px_rgba(82,22,35,0.22),0_0_25px_rgba(212,175,55,0.15)] border border-amber-300/40 p-5 space-y-4 relative overflow-hidden">
                     <div className="absolute -top-12 -right-12 w-40 h-40 rounded-full bg-amber-400/15 blur-2xl pointer-events-none" />
@@ -319,9 +295,8 @@ export function SiteNav() {
                       })}
                     </div>
                   </div>
-                </motion.div>
+                </div>
             )}
-            </AnimatePresence>
           </div>
 
           {/* Practices Dropdown */}
@@ -332,10 +307,8 @@ export function SiteNav() {
               setHoveredNav("practices");
             }}
           >
-            <motion.button
-              whileHover={buttonHover}
-              whileTap={buttonTap}
-              className={`flex items-center gap-1 px-2.5 2xl:px-3.5 py-2 text-xs 2xl:text-sm font-semibold rounded-full transition-colors cursor-pointer relative z-10 whitespace-nowrap ${
+            <button
+              className={`flex items-center gap-1 px-2.5 2xl:px-3.5 py-2 text-xs 2xl:text-sm font-semibold rounded-full transition hover:-translate-y-px active:scale-[0.97] cursor-pointer relative z-10 whitespace-nowrap ${
                 activeDropdown === "practices"
                   ? "text-[#521623] bg-amber-100/70"
                   : "text-[#521623] hover:text-[#B8860B] hover:bg-amber-100/50"
@@ -349,16 +322,10 @@ export function SiteNav() {
                   activeDropdown === "practices" ? "rotate-180" : ""
                 }`}
               />
-            </motion.button>
-
-            <AnimatePresence initial={false}>
+            </button>
             {activeDropdown === "practices" && (
-                <motion.div
-                  initial={{ opacity: 0, y: 10, scale: 0.96 }}
-                  animate={{ opacity: 1, y: 0, scale: 1 }}
-                  exit={{ opacity: 0, y: 6, scale: 0.98 }}
-                  transition={menuTransition}
-                  className="absolute top-full left-0 pt-2 z-50 w-72"
+                <div
+                  className="nav-dropdown absolute top-full left-0 pt-2 z-50 w-72"
                 >
                   <div className="bg-[#FFF8E8] rounded-2xl shadow-[0_20px_50px_-10px_rgba(82,22,35,0.18),0_0_20px_rgba(212,175,55,0.12)] border border-amber-300/40 p-2.5 space-y-1">
                     {practiceLinks.map((item) => {
@@ -385,9 +352,8 @@ export function SiteNav() {
                       );
                     })}
                   </div>
-                </motion.div>
+                </div>
             )}
-            </AnimatePresence>
           </div>
 
           {/* Direct Nav Links */}
@@ -403,10 +369,8 @@ export function SiteNav() {
               setHoveredNav("initiatives");
             }}
           >
-            <motion.button
-              whileHover={buttonHover}
-              whileTap={buttonTap}
-              className={`flex items-center gap-1 px-2.5 2xl:px-3.5 py-2 text-xs 2xl:text-sm font-semibold rounded-full transition-colors cursor-pointer relative z-10 whitespace-nowrap ${
+            <button
+              className={`flex items-center gap-1 px-2.5 2xl:px-3.5 py-2 text-xs 2xl:text-sm font-semibold rounded-full transition hover:-translate-y-px active:scale-[0.97] cursor-pointer relative z-10 whitespace-nowrap ${
                 pathname.startsWith("/initiatives") || activeDropdown === "initiatives"
                   ? "text-[#521623] bg-amber-100/70"
                   : "text-[#521623] hover:text-[#B8860B] hover:bg-amber-100/50"
@@ -420,16 +384,10 @@ export function SiteNav() {
                   activeDropdown === "initiatives" ? "rotate-180" : ""
                 }`}
               />
-            </motion.button>
-
-            <AnimatePresence initial={false}>
+            </button>
             {activeDropdown === "initiatives" && (
-                <motion.div
-                  initial={{ opacity: 0, y: 10, scale: 0.96 }}
-                  animate={{ opacity: 1, y: 0, scale: 1 }}
-                  exit={{ opacity: 0, y: 6, scale: 0.98 }}
-                  transition={menuTransition}
-                  className="absolute top-full left-0 pt-2 z-50 w-80"
+                <div
+                  className="nav-dropdown absolute top-full left-0 pt-2 z-50 w-80"
                 >
                   <div className="bg-[#FFF8E8] rounded-2xl shadow-[0_20px_50px_-10px_rgba(82,22,35,0.18),0_0_20px_rgba(212,175,55,0.12)] border border-amber-300/40 p-2 space-y-1">
                     {/* All Initiatives button placed at the top */}
@@ -471,9 +429,8 @@ export function SiteNav() {
                       );
                     })}
                   </div>
-                </motion.div>
+                </div>
             )}
-            </AnimatePresence>
           </div>
 
           <NavItem href="/contact" label="Contact" pathname={pathname} />
@@ -490,12 +447,14 @@ export function SiteNav() {
           </Link>
 
           {/* Donate Button */}
-          <Link
-            href="/donation"
+          <a
+            href={RAZORPAY_DONATION_LINK}
+            target="_blank"
+            rel="noopener noreferrer"
             className="hidden md:inline-flex items-center justify-center bg-gradient-to-r from-[#521623] to-[#3B0F19] hover:from-[#3B0F19] hover:to-[#2A0A12] text-[#FFFDF5] border border-amber-400/40 rounded-full px-2.5 xl:px-3 2xl:px-5 py-2.5 text-[11px] xl:text-xs 2xl:text-sm font-bold transition-all shadow-md hover:shadow-lg hover:scale-105 active:scale-95 cursor-pointer whitespace-nowrap"
           >
             Donate
-          </Link>
+          </a>
 
           {/* Book Session Button */}
           <Link
@@ -506,51 +465,22 @@ export function SiteNav() {
           </Link>
 
           {/* Mobile Hamburger Menu Toggle */}
-          <motion.button
-            whileHover={buttonHover}
-            whileTap={buttonTap}
-            className="xl:hidden rounded-full w-11 h-11 flex items-center justify-center bg-amber-50 hover:bg-amber-100 text-[#521623] border border-amber-200 shadow-xs transition-colors cursor-pointer"
+          <button
+            className="xl:hidden rounded-full w-11 h-11 flex items-center justify-center bg-amber-50 hover:bg-amber-100 text-[#521623] border border-amber-200 shadow-xs transition hover:-translate-y-px active:scale-[0.97] cursor-pointer"
             onClick={() => setOpen(!open)}
             aria-label="Toggle navigation menu"
             aria-expanded={open}
           >
-            <AnimatePresence initial={false} mode="wait">
-              {open ? (
-                <motion.span
-                  key="close"
-                  initial={{ opacity: 0, rotate: -90, scale: 0.8 }}
-                  animate={{ opacity: 1, rotate: 0, scale: 1 }}
-                  exit={{ opacity: 0, rotate: 90, scale: 0.8 }}
-                  transition={{ duration: prefersReducedMotion ? 0 : 0.16 }}
-                >
-                  <X size={22} />
-                </motion.span>
-              ) : (
-                <motion.span
-                  key="menu"
-                  initial={{ opacity: 0, rotate: 90, scale: 0.8 }}
-                  animate={{ opacity: 1, rotate: 0, scale: 1 }}
-                  exit={{ opacity: 0, rotate: -90, scale: 0.8 }}
-                  transition={{ duration: prefersReducedMotion ? 0 : 0.16 }}
-                >
-                  <Menu size={22} />
-                </motion.span>
-              )}
-            </AnimatePresence>
-          </motion.button>
+            {open ? <X size={22} /> : <Menu size={22} />}
+          </button>
         </div>
 
       </div>
 
       {/* Mobile Drawer Menu */}
-      <AnimatePresence initial={false}>
       {open && (
-          <motion.div
-            initial={{ opacity: 0, y: -12 }}
-            animate={{ opacity: 1, y: 0 }}
-            exit={{ opacity: 0, y: -8 }}
-            transition={menuTransition}
-            className="xl:hidden fixed left-0 right-0 top-[76px] bottom-0 z-[9999] bg-white overflow-y-auto border-t border-amber-200/80 shadow-2xl"
+          <div
+            className="nav-drawer xl:hidden fixed left-0 right-0 top-[76px] bottom-0 z-[9999] bg-white overflow-y-auto border-t border-amber-200/80 shadow-2xl"
           >
             <div className="container-page py-6 px-4 flex flex-col gap-3 pb-24">
               
@@ -664,13 +594,15 @@ export function SiteNav() {
               <Link href="/volunteer" onClick={() => setOpen(false)} className="px-4 py-3 rounded-2xl bg-amber-50/70 font-bold text-base text-[#521623]">Join as a Volunteer</Link>
               {/* Mobile CTA Buttons */}
               <div className="flex flex-col gap-3 pt-4 border-t border-amber-200/80 mt-2">
-                <Link
-                  href="/donation"
+                <a
+                  href={RAZORPAY_DONATION_LINK}
+                  target="_blank"
+                  rel="noopener noreferrer"
                   onClick={() => setOpen(false)}
                   className="w-full bg-[#521623] text-white rounded-full py-3.5 text-center font-bold text-base shadow-md"
                 >
                   Donate Now
-                </Link>
+                </a>
                 <Link
                   href="/book-session"
                   onClick={() => setOpen(false)}
@@ -681,9 +613,8 @@ export function SiteNav() {
               </div>
 
             </div>
-          </motion.div>
+          </div>
       )}
-      </AnimatePresence>
     </header>
   );
 }

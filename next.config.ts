@@ -74,6 +74,9 @@ const nextConfig: NextConfig = {
   },
   async redirects() {
     return [
+      // There is no donation page; old links and shared URLs go to the Razorpay page (see lib/payment-links.ts).
+      { source: "/donation", destination: "https://pages.razorpay.com/pl_RdFnZzHa9b4WmZ/view", permanent: false },
+
       { source: "/design-your-destiny-course/index.html", destination: "/design-your-destiny-course", permanent: true },
       { source: "/science-of-joyful-living-course/index.html", destination: "/science-of-joyful-living-course", permanent: true },
 
