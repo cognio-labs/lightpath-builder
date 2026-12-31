@@ -1,3 +1,4 @@
+import type { Metadata } from "next";
 import Link from "next/link";
 import Image from "next/image";
 
@@ -65,6 +66,17 @@ function LotusIcon({ size = 20, color = "#C9910B", className = "" }: { size?: nu
     </svg>
   );
 }
+
+// The root layout's "./" resolves to "/index" for this route in production, so set it here.
+export const metadata: Metadata = {
+  alternates: { canonical: "/" },
+  openGraph: {
+    type: "website",
+    siteName: "Science Divine Foundation",
+    url: "/",
+    images: [{ url: "/images/science-divine-og.png", width: 1200, height: 630, alt: "Science Divine logo" }],
+  },
+};
 
 export default async function Page() {
   const latestPosts = (await getAllPostSummaries()).slice(0, HOME_BLOG_COUNT);
